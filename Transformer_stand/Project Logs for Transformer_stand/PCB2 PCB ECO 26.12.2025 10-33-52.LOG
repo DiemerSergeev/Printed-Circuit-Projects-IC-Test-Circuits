@@ -1,0 +1,603 @@
+Change Component DesignItemId : Designator=C1 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C2 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C3 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C4 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C5 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C6 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C7 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C8 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C9 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C18 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C19 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C20 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C21 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C22 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C23 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C40 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C41 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C42 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C43 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C44 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C45 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C62 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C63 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C64 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C65 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C66 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C67 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C76_OPTO1 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C76_OPTO2 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C79 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C80 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C81 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=C82 Old DesignItemId=C0805 New DesignItemId=C0603
+Change Component DesignItemId : Designator=R3_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R3_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R4_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R4_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R5_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R5_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R6_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R6_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R7_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R7_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R8_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R8_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R9_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R9_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R10_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R10_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R13_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R13_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R14_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R14_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R15_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R15_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R16_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R16_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R19_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R19_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R20_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R20_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R21_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R21_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R22_OPTO1 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R22_OPTO2 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R27 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R28 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R29 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component DesignItemId : Designator=R30 Old DesignItemId=R0805 Yageo New DesignItemId=R0603 Yageo
+Change Component Footprint: Designator=C1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C3 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C4 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C5 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C6 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C7 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C8 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C9 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C18 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C19 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C20 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C21 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C22 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C23 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C40 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C41 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C42 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C43 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C44 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C45 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C62 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C63 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C64 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C65 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C66 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C67 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C76_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C76_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C79 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C80 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C81 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=C82 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R3_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R3_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R4_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R4_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R5_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R5_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R6_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R6_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R7_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R7_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R8_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R8_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R9_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R9_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R10_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R10_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R13_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R13_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R14_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R14_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R15_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R15_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R16_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R16_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R19_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R19_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R20_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R20_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R21_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R21_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R22_OPTO1 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R22_OPTO2 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R27 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R28 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R29 Old Footprint=0805 New Footprint=0603
+Change Component Footprint: Designator=R30 Old Footprint=0805 New Footprint=0603
+Change Component Designator: OldDesignator=K1_29 NewDesignator=K1_30
+Change Component Designator: OldDesignator=K1_30 NewDesignator=K1_31
+Change Component Designator: OldDesignator=K1_31 NewDesignator=K1_32
+Change Component Designator: OldDesignator=K1_32 NewDesignator=K1_33
+Change Component Designator: OldDesignator=K1_33 NewDesignator=K1_34
+Change Component Designator: OldDesignator=K1_34 NewDesignator=K1_35
+Change Component Designator: OldDesignator=K1_35 NewDesignator=K1_36
+Change Component Designator: OldDesignator=K1_36 NewDesignator=K1_29
+Change Component Designator: OldDesignator=R1_29 NewDesignator=R1_30
+Change Component Designator: OldDesignator=R1_30 NewDesignator=R1_31
+Change Component Designator: OldDesignator=R1_31 NewDesignator=R1_32
+Change Component Designator: OldDesignator=R1_32 NewDesignator=R1_33
+Change Component Designator: OldDesignator=R1_33 NewDesignator=R1_34
+Change Component Designator: OldDesignator=R1_34 NewDesignator=R1_35
+Change Component Designator: OldDesignator=R1_35 NewDesignator=R1_36
+Change Component Designator: OldDesignator=R1_36 NewDesignator=R1_29
+Change Component Designator: OldDesignator=R2_29 NewDesignator=R2_30
+Change Component Designator: OldDesignator=R2_30 NewDesignator=R2_31
+Change Component Designator: OldDesignator=R2_31 NewDesignator=R2_32
+Change Component Designator: OldDesignator=R2_32 NewDesignator=R2_33
+Change Component Designator: OldDesignator=R2_33 NewDesignator=R2_34
+Change Component Designator: OldDesignator=R2_34 NewDesignator=R2_35
+Change Component Designator: OldDesignator=R2_35 NewDesignator=R2_36
+Change Component Designator: OldDesignator=R2_36 NewDesignator=R2_29
+Change Component Designator: OldDesignator=VD1_29 NewDesignator=VD1_30
+Change Component Designator: OldDesignator=VD1_30 NewDesignator=VD1_31
+Change Component Designator: OldDesignator=VD1_31 NewDesignator=VD1_32
+Change Component Designator: OldDesignator=VD1_32 NewDesignator=VD1_33
+Change Component Designator: OldDesignator=VD1_33 NewDesignator=VD1_34
+Change Component Designator: OldDesignator=VD1_34 NewDesignator=VD1_35
+Change Component Designator: OldDesignator=VD1_35 NewDesignator=VD1_36
+Change Component Designator: OldDesignator=VD1_36 NewDesignator=VD1_29
+Change component parameters: Designator = "R3_OPTO1" ("R3"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\HJUEUMZU" ("\ARCVLPKI\OCLMJRFD\HJUEUMZU")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R3_OPTO2" ("R3"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\HJUEUMZU" ("\ARCVLPKI\VISUHXDL\HJUEUMZU")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4_OPTO1" ("R4"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\GTHVCQCR" ("\ARCVLPKI\OCLMJRFD\GTHVCQCR")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R4_OPTO2" ("R4"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\GTHVCQCR" ("\ARCVLPKI\VISUHXDL\GTHVCQCR")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5_OPTO1" ("R5"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\XTOHQJOA" ("\ARCVLPKI\OCLMJRFD\XTOHQJOA")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R5_OPTO2" ("R5"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\XTOHQJOA" ("\ARCVLPKI\VISUHXDL\XTOHQJOA")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6_OPTO1" ("R6"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\LLAZZPIY" ("\ARCVLPKI\OCLMJRFD\LLAZZPIY")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R6_OPTO2" ("R6"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\LLAZZPIY" ("\ARCVLPKI\VISUHXDL\LLAZZPIY")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7_OPTO1" ("R7"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\EJTMPTEG" ("\ARCVLPKI\OCLMJRFD\EJTMPTEG")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R7_OPTO2" ("R7"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\EJTMPTEG" ("\ARCVLPKI\VISUHXDL\EJTMPTEG")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R8_OPTO1" ("R8"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\GUEFRAXP" ("\ARCVLPKI\OCLMJRFD\GUEFRAXP")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R8_OPTO2" ("R8"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\GUEFRAXP" ("\ARCVLPKI\VISUHXDL\GUEFRAXP")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R9_OPTO1" ("R9"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\MXPEFDNQ" ("\ARCVLPKI\OCLMJRFD\MXPEFDNQ")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R9_OPTO2" ("R9"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\MXPEFDNQ" ("\ARCVLPKI\VISUHXDL\MXPEFDNQ")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R10_OPTO1" ("R10"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\XGWMLRQO" ("\ARCVLPKI\OCLMJRFD\XGWMLRQO")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R10_OPTO2" ("R10"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\XGWMLRQO" ("\ARCVLPKI\VISUHXDL\XGWMLRQO")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R13_OPTO1" ("R13"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\KYSCQOMN" ("\ARCVLPKI\OCLMJRFD\KYSCQOMN")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R13_OPTO2" ("R13"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\KYSCQOMN" ("\ARCVLPKI\VISUHXDL\KYSCQOMN")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R14_OPTO1" ("R14"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\VZJSRBOM" ("\ARCVLPKI\OCLMJRFD\VZJSRBOM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R14_OPTO2" ("R14"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\VZJSRBOM" ("\ARCVLPKI\VISUHXDL\VZJSRBOM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R15_OPTO1" ("R15"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\IDGCTDTM" ("\ARCVLPKI\OCLMJRFD\IDGCTDTM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R15_OPTO2" ("R15"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\IDGCTDTM" ("\ARCVLPKI\VISUHXDL\IDGCTDTM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R16_OPTO1" ("R16"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\LSMKRYTE" ("\ARCVLPKI\OCLMJRFD\LSMKRYTE")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R16_OPTO2" ("R16"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\LSMKRYTE" ("\ARCVLPKI\VISUHXDL\LSMKRYTE")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R19_OPTO1" ("R19"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\YCPMLCSR" ("\ARCVLPKI\OCLMJRFD\YCPMLCSR")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R19_OPTO2" ("R19"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\YCPMLCSR" ("\ARCVLPKI\VISUHXDL\YCPMLCSR")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R20_OPTO1" ("R20"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\MWAHRHMZ" ("\ARCVLPKI\OCLMJRFD\MWAHRHMZ")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R20_OPTO2" ("R20"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\MWAHRHMZ" ("\ARCVLPKI\VISUHXDL\MWAHRHMZ")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R21_OPTO1" ("R21"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\GCQYYHWU" ("\ARCVLPKI\OCLMJRFD\GCQYYHWU")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R21_OPTO2" ("R21"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\GCQYYHWU" ("\ARCVLPKI\VISUHXDL\GCQYYHWU")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R22_OPTO1" ("R22"); Footprint = "0805"; UniqueID = "\ARCVLPKI\OCLMJRFD\JJBKRLOM" ("\ARCVLPKI\OCLMJRFD\JJBKRLOM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R22_OPTO2" ("R22"); Footprint = "0805"; UniqueID = "\ARCVLPKI\VISUHXDL\JJBKRLOM" ("\ARCVLPKI\VISUHXDL\JJBKRLOM")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R27" ("R27"); Footprint = "0805"; UniqueID = "\ARCVLPKI\JNHQHGPK\FIKCYXGR" ("\ARCVLPKI\JNHQHGPK\FIKCYXGR")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R28" ("R28"); Footprint = "0805"; UniqueID = "\ARCVLPKI\JNHQHGPK\NRSJEKKZ" ("\ARCVLPKI\JNHQHGPK\NRSJEKKZ")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R29" ("R29"); Footprint = "0805"; UniqueID = "\ARCVLPKI\JNHQHGPK\BCPQDYZL" ("\ARCVLPKI\JNHQHGPK\BCPQDYZL")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "R30" ("R30"); Footprint = "0805"; UniqueID = "\ARCVLPKI\JNHQHGPK\PTIKNIPF" ("\ARCVLPKI\JNHQHGPK\PTIKNIPF")
+Change component parameters (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change Net Name : Old Net Name=A1_29 New Net Name=A1_30
+Change Net Name : Old Net Name=A1_32 New Net Name=A1_33
+Change Net Name : Old Net Name=A1_35 New Net Name=A1_36
+Change Net Name : Old Net Name=A1_36 New Net Name=A1_29
+Change Net Name : Old Net Name=A2_29 New Net Name=A2_30
+Change Net Name : Old Net Name=A2_30 New Net Name=A2_31
+Change Net Name : Old Net Name=A2_31 New Net Name=A2_32
+Change Net Name : Old Net Name=A2_33 New Net Name=A2_34
+Change Net Name : Old Net Name=A2_34 New Net Name=A2_35
+Change Net Name : Old Net Name=B1_30 New Net Name=B1_31
+Change Net Name : Old Net Name=B1_31 New Net Name=B1_32
+Change Net Name : Old Net Name=B1_33 New Net Name=B1_34
+Change Net Name : Old Net Name=B1_34 New Net Name=B1_35
+Change Net Name : Old Net Name=B2_29 New Net Name=B2_30
+Change Net Name : Old Net Name=B2_32 New Net Name=B2_33
+Change Net Name : Old Net Name=B2_35 New Net Name=B2_36
+Change Net Name : Old Net Name=B2_36 New Net Name=B2_29
+Change Net Name : Old Net Name=NetK1_29_8 New Net Name=NetK1_30_8
+Change Net Name : Old Net Name=NetK1_30_8 New Net Name=NetK1_31_8
+Change Net Name : Old Net Name=NetK1_31_8 New Net Name=NetK1_32_8
+Change Net Name : Old Net Name=NetK1_32_8 New Net Name=NetK1_33_8
+Change Net Name : Old Net Name=NetK1_33_8 New Net Name=NetK1_34_8
+Change Net Name : Old Net Name=NetK1_34_8 New Net Name=NetK1_35_8
+Change Net Name : Old Net Name=NetK1_35_8 New Net Name=NetK1_36_8
+Change Net Name : Old Net Name=NetK1_36_8 New Net Name=NetK1_29_8
+Change Net Name : Old Net Name=NetR2_29_2 New Net Name=NetR2_30_2
+Change Net Name : Old Net Name=NetR2_30_2 New Net Name=NetR2_31_2
+Change Net Name : Old Net Name=NetR2_31_2 New Net Name=NetR2_32_2
+Change Net Name : Old Net Name=NetR2_32_2 New Net Name=NetR2_33_2
+Change Net Name : Old Net Name=NetR2_33_2 New Net Name=NetR2_34_2
+Change Net Name : Old Net Name=NetR2_34_2 New Net Name=NetR2_35_2
+Change Net Name : Old Net Name=NetR2_35_2 New Net Name=NetR2_36_2
+Change Net Name : Old Net Name=NetR2_36_2 New Net Name=NetR2_29_2
+Change Net Name : Old Net Name=W2_29 New Net Name=W2_30
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists

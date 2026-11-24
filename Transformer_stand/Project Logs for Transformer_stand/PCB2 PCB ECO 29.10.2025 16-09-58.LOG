@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=RELE22 Pin=_K18-1
+Removed Pin From Net: NetName=RELE22 Pin=R2_K18-1
+Removed Pin From Net: NetName=IN1_INPUT Pin=X10-2
+Removed Pin From Net: NetName=IN2_INPUT Pin=X10-4
+Removed Pin From Net: NetName=IN3_INPUT Pin=X10-6
+Removed Pin From Net: NetName=IN4_INPUT Pin=X10-32
+Removed Pin From Net: NetName=IN5_INPUT Pin=X10-34
+Removed Pin From Net: NetName=IN8_INPUT Pin=X11-27
+Removed Pin From Net: NetName=IN7_INPUT Pin=X11-29
+Removed Pin From Net: NetName=IN6_INPUT Pin=X11-31
+Added Pin To Net: NetName=IN1_INPUT Pin=X10-4
+Added Pin To Net: NetName=IN2_INPUT Pin=X10-6
+Added Pin To Net: NetName=IN3_INPUT Pin=X10-32
+Added Pin To Net: NetName=IN4_INPUT Pin=X10-34
+Added Pin To Net: NetName=IN7_INPUT Pin=X11-27
+Added Pin To Net: NetName=IN6_INPUT Pin=X11-29
+Added Pin To Net: NetName=IN5_INPUT Pin=X11-31
+Added Pin To Net: NetName=IN8_INPUT Pin=X12-2
+Added Pin To Net: NetName=RELE31 Pin=_K18-1
+Added Pin To Net: NetName=RELE31 Pin=R2_K18-1
+Added Pin To Net: NetName=RELE31 Pin=X10-2
+Added Net: Name=RELE31

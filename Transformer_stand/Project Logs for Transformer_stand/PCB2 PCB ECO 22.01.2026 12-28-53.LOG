@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=DGND Pin=C81-2
+Removed Pin From Net: NetName=DGND Pin=C82-2
+Removed Pin From Net: NetName=DGND Pin=D5-5
+Removed Pin From Net: NetName=DGND Pin=R9_OPTO1-1
+Removed Pin From Net: NetName=DGND Pin=R9_OPTO2-1
+Removed Pin From Net: NetName=DGND Pin=R10_OPTO1-1
+Removed Pin From Net: NetName=DGND Pin=R10_OPTO2-1
+Removed Pin From Net: NetName=DGND Pin=R21_OPTO1-1
+Removed Pin From Net: NetName=DGND Pin=R21_OPTO2-1
+Removed Pin From Net: NetName=DGND Pin=R22_OPTO1-1
+Removed Pin From Net: NetName=DGND Pin=R22_OPTO2-1
+Added Pin To Net: NetName=DGND Pin=X13-19
+Added Pin To Net: NetName=DGND Pin=X14-19
+Add Net: Net with name "DGND" already exists

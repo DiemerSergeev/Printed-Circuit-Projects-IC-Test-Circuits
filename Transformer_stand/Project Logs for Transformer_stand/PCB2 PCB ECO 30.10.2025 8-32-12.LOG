@@ -1,0 +1,51 @@
+Removed Pin From Net: NetName=COMMON_IN Pin=_K22-2
+Removed Pin From Net: NetName=+LCR_IN Pin=_K22-3
+Removed Member From Class: ClassName=K40 Member=_K38
+Removed Member From Class: ClassName=K43 Member=_K38
+Removed Member From Class: ClassName=K44 Member=_K38
+Removed Member From Class: ClassName=K38 Member=_K41
+Removed Member From Class: ClassName=K42 Member=_K41
+Removed Member From Class: ClassName=K42 Member=R1_K37
+Removed Member From Class: ClassName=K38 Member=R1_K42
+Removed Member From Class: ClassName=K40 Member=R1_K42
+Removed Member From Class: ClassName=K43 Member=R1_K42
+Removed Member From Class: ClassName=K44 Member=R1_K42
+Removed Member From Class: ClassName=K42 Member=R2_K37
+Removed Member From Class: ClassName=K38 Member=R2_K42
+Removed Member From Class: ClassName=K40 Member=R2_K42
+Removed Member From Class: ClassName=K43 Member=R2_K42
+Removed Member From Class: ClassName=K44 Member=R2_K42
+Removed Member From Class: ClassName=K44 Member=VD_K38
+Removed Member From Class: ClassName=K37 Member=VD_K39
+Removed Member From Class: ClassName=K38 Member=VD_K39
+Removed Member From Class: ClassName=K42 Member=VD_K39
+Removed Member From Class: ClassName=K43 Member=VD_K40
+Removed Member From Class: ClassName=K40 Member=VD_K44
+Added Pin To Net: NetName=COMMON_IN Pin=_K22-3
+Added Pin To Net: NetName=+LCR_IN Pin=_K22-4
+Added Pin To Net: NetName=Net_K22_2 Pin=_K22-2
+Added Net: Name=Net_K22_2
+Change Class Name : Old Net Name=K37 New Net Name=K41
+Change Class Name : Old Net Name=K41 New Net Name=K39
+Added Class: Name=K37
+Added Member To Class: ClassName=K38 Member=Component _K38 (A) RELE 12V 2A
+Added Member To Class: ClassName=K40 Member=Component _K40 (A) RELE 12V 2A
+Added Member To Class: ClassName=K42 Member=Component _K42 (A) RELE 12V 2A
+Added Member To Class: ClassName=K43 Member=Component _K43 (A) RELE 12V 2A
+Added Member To Class: ClassName=K44 Member=Component _K44 (A) RELE 12V 2A
+Added Member To Class: ClassName=K38 Member=Component R1_K38 (R1) 10
+Added Member To Class: ClassName=K40 Member=Component R1_K40 (R1) 10
+Added Member To Class: ClassName=K42 Member=Component R1_K42 (R1) 10
+Added Member To Class: ClassName=K43 Member=Component R1_K43 (R1) 10
+Added Member To Class: ClassName=K44 Member=Component R1_K44 (R1) 10
+Added Member To Class: ClassName=K38 Member=Component R2_K38 (R2) 2200
+Added Member To Class: ClassName=K40 Member=Component R2_K40 (R2) 2200
+Added Member To Class: ClassName=K42 Member=Component R2_K42 (R2) 2200
+Added Member To Class: ClassName=K43 Member=Component R2_K43 (R2) 2200
+Added Member To Class: ClassName=K44 Member=Component R2_K44 (R2) 2200
+Added Member To Class: ClassName=K38 Member=Component VD_K38 (VD) LED(0805)
+Added Member To Class: ClassName=K40 Member=Component VD_K40 (VD) LED(0805)
+Added Member To Class: ClassName=K41 Member=Component VD_K41 (VD) LED(0805)
+Added Member To Class: ClassName=K42 Member=Component VD_K42 (VD) LED(0805)
+Added Member To Class: ClassName=K43 Member=Component VD_K43 (VD) LED(0805)
+Added Member To Class: ClassName=K44 Member=Component VD_K44 (VD) LED(0805)

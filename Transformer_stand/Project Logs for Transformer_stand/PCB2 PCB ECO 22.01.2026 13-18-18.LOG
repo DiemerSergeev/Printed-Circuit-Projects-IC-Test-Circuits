@@ -1,0 +1,25 @@
+Added Pin To Net: NetName=DGND Pin=R9_OPTO1-1
+Added Pin To Net: NetName=DGND Pin=R9_OPTO2-1
+Added Pin To Net: NetName=DGND Pin=R10_OPTO1-1
+Added Pin To Net: NetName=DGND Pin=R10_OPTO2-1
+Added Pin To Net: NetName=DGND Pin=R21_OPTO1-1
+Added Pin To Net: NetName=DGND Pin=R21_OPTO2-1
+Added Pin To Net: NetName=DGND Pin=R22_OPTO1-1
+Added Pin To Net: NetName=DGND Pin=R22_OPTO2-1
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO1-2
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO1-4
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO1-6
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO1-8
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO2-2
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO2-4
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO2-6
+Added Pin To Net: NetName=GND_EXT Pin=V2_OPTO2-8
+Added Pin To Net: NetName=GND_EXT Pin=VD4_OPTO1-2
+Added Pin To Net: NetName=GND_EXT Pin=VD4_OPTO2-2
+Added Pin To Net: NetName=GND_EXT Pin=VD5_OPTO1-2
+Added Pin To Net: NetName=GND_EXT Pin=VD5_OPTO2-2
+Added Pin To Net: NetName=GND_EXT Pin=VD6_OPTO1-2
+Added Pin To Net: NetName=GND_EXT Pin=VD6_OPTO2-2
+Added Pin To Net: NetName=GND_EXT Pin=VD7_OPTO1-2
+Added Pin To Net: NetName=GND_EXT Pin=VD7_OPTO2-2
+Add Net: Net with name "DGND" already exists

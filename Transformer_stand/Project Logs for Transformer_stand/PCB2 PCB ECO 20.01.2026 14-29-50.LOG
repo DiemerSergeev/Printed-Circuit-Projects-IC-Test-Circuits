@@ -1,0 +1,44 @@
+Removed Pin From Net: NetName=IN1_INPUT Pin=X13_CORE2-1
+Removed Pin From Net: NetName=IN2_INPUT Pin=X13_CORE2-2
+Removed Pin From Net: NetName=IN3_INPUT Pin=X13_CORE2-3
+Removed Pin From Net: NetName=IN4_INPUT Pin=X13_CORE2-4
+Removed Pin From Net: NetName=IN5_INPUT Pin=X13_CORE2-5
+Removed Pin From Net: NetName=IN6_INPUT Pin=X13_CORE2-6
+Removed Pin From Net: NetName=IN7_INPUT Pin=X13_CORE2-7
+Removed Pin From Net: NetName=IN8_INPUT Pin=X13_CORE2-8
+Removed Pin From Net: NetName=GEN Pin=X13_CORE2-9
+Removed Pin From Net: NetName=OSC_IN Pin=X13_CORE2-10
+Removed Pin From Net: NetName=SDA_CLEAR Pin=X13_CORE2-11
+Removed Pin From Net: NetName=SCL_CLEAR Pin=X13_CORE2-12
+Removed Pin From Net: NetName=+12V Pin=X13_CORE2-13
+Removed Pin From Net: NetName=-12V Pin=X13_CORE2-14
+Removed Pin From Net: NetName=+5V Pin=X13_CORE2-15
+Removed Pin From Net: NetName=-5V Pin=X13_CORE2-16
+Removed Pin From Net: NetName=+3V Pin=X13_CORE2-17
+Removed Pin From Net: NetName=-3V Pin=X13_CORE2-18
+Removed Pin From Net: NetName=AGNDOUT1 Pin=X13_CORE2-20
+Removed Pin From Net: NetName=AGNDIN1 Pin=X13_CORE2-21
+Change Component Designator: OldDesignator=X13_CORE1 NewDesignator=X13
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add Pin To Net: Unknown Pin: Pin X14-1
+Add Pin To Net: Unknown Pin: Pin X14-2
+Add Pin To Net: Unknown Pin: Pin X14-3
+Add Pin To Net: Unknown Pin: Pin X14-4
+Add Pin To Net: Unknown Pin: Pin X14-5
+Add Pin To Net: Unknown Pin: Pin X14-6
+Add Pin To Net: Unknown Pin: Pin X14-7
+Add Pin To Net: Unknown Pin: Pin X14-8
+Add Pin To Net: Unknown Pin: Pin X14-9
+Add Pin To Net: Unknown Pin: Pin X14-10
+Add Pin To Net: Unknown Pin: Pin X14-11
+Add Pin To Net: Unknown Pin: Pin X14-12
+Add Pin To Net: Unknown Pin: Pin X14-13
+Add Pin To Net: Unknown Pin: Pin X14-14
+Add Pin To Net: Unknown Pin: Pin X14-15
+Add Pin To Net: Unknown Pin: Pin X14-16
+Add Pin To Net: Unknown Pin: Pin X14-17
+Add Pin To Net: Unknown Pin: Pin X14-18
+Add Pin To Net: Unknown Pin: Pin X14-20
+Add Pin To Net: Unknown Pin: Pin X14-21
+Add Net: Net with name "DGND" already exists
+Change Class Name : Old Net Name=CORE1 New Net Name=CORE

@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=LCR- Pin=_K20-5
+Removed Pin From Net: NetName=LCR- Pin=_K32-5
+Added Pin To Net: NetName=LCR- Pin=_K18-3
+Added Pin To Net: NetName=LCR- Pin=_K18-6
+Added Pin To Net: NetName=IN_OSC/GEN Pin=C1-1
+Added Pin To Net: NetName=IN_OSC/GEN Pin=X2-1
+Added Pin To Net: NetName=LCR+ Pin=X5-1
+Added Pin To Net: NetName=+LCR_IN Pin=_K20-2
+Added Pin To Net: NetName=+LCR_IN Pin=_K22-5
+Added Pin To Net: NetName=+LCR_IN Pin=_K23-3
+Added Net: Name=+LCR_IN
+Added Pin To Net: NetName=+LCR_OUT Pin=_K20-5
+Added Pin To Net: NetName=+LCR_OUT Pin=_K32-5
+Added Net: Name=+LCR_OUT

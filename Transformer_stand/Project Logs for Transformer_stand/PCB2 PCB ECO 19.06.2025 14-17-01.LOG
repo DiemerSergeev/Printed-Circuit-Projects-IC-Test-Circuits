@@ -1,0 +1,4 @@
+Added Component: Designator=T1(T1-1T-KK81)
+Added Component: Designator=T2(T1-1T-KK81)
+Added Member To Class: ClassName=Scheme_main Member=Component T1 Balun
+Added Member To Class: ClassName=Scheme_main Member=Component T2 Balun

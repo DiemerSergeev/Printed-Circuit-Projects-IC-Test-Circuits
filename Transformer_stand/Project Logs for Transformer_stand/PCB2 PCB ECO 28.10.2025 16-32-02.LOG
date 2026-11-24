@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=V/A- Pin=_K19-3
+Removed Pin From Net: NetName=V/A- Pin=_K19-6
+Removed Pin From Net: NetName=V/A- Pin=X9-2
+Change Net Name : Old Net Name=V/A- New Net Name=GND
+Add Net: Net with name "LCR+" already exists
+Add Net: Net with name "LCR-" already exists
+Added Pin To Net: NetName=V/A- Pin=_K19-3
+Added Pin To Net: NetName=V/A- Pin=_K19-6
+Added Pin To Net: NetName=V/A- Pin=X9-2
+Added Net: Name=V/A-

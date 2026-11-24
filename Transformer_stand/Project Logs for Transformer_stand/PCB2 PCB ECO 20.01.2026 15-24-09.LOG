@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=TOMEASOUT- Pin=K1_44-2
+Removed Pin From Net: NetName=TOGNDOUT Pin=K1_44-5
+Added Pin To Net: NetName=TOMEASOUT- Pin=K1_44-4
+Added Pin To Net: NetName=TOGNDOUT Pin=K1_44-7
+Added Pin To Net: NetName=A1_44 Pin=K1_44-2
+Added Net: Name=A1_44
+Added Pin To Net: NetName=B2_44 Pin=K1_44-5
+Added Net: Name=B2_44
+Add Net: Net with name "DGND" already exists

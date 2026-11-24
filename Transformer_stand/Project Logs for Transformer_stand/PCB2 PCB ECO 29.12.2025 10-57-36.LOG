@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=AGNDIN1 Pin=X13_CORE1-20
+Removed Pin From Net: NetName=AGNDOUT1 Pin=X13_CORE1-21
+Removed Pin From Net: NetName=AGNDIN2 Pin=X13_CORE2-20
+Removed Pin From Net: NetName=AGNDOUT2 Pin=X13_CORE2-21
+Added Pin To Net: NetName=AGNDOUT2 Pin=X13_CORE1-20
+Added Pin To Net: NetName=AGNDIN2 Pin=X13_CORE1-21
+Added Pin To Net: NetName=AGNDOUT1 Pin=X13_CORE2-20
+Added Pin To Net: NetName=AGNDIN1 Pin=X13_CORE2-21
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "AGND" already exists
+Add Net: Net with name "DGND" already exists

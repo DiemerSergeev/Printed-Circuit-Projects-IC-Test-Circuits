@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CAP+ Pin=_K29-5
+Removed Pin From Net: NetName=OUT Pin=_K29-6
+Added Pin To Net: NetName=OUT Pin=_K29-5
+Added Pin To Net: NetName=CAP+ Pin=_K29-6

@@ -1,0 +1,42 @@
+Removed Pin From Net: NetName=AGND Pin=K1_34-2
+Removed Pin From Net: NetName=AGND Pin=K1_41-5
+Removed Pin From Net: NetName=AGND Pin=X2-2
+Removed Pin From Net: NetName=AGND Pin=X2-2
+Removed Pin From Net: NetName=AGND Pin=X2-2
+Removed Pin From Net: NetName=AGND Pin=X2-2
+Removed Pin From Net: NetName=AGND Pin=X3-2
+Removed Pin From Net: NetName=AGND Pin=X3-2
+Removed Pin From Net: NetName=AGND Pin=X3-2
+Removed Pin From Net: NetName=AGND Pin=X3-2
+Removed Pin From Net: NetName=AGND Pin=X4-2
+Removed Pin From Net: NetName=AGND Pin=X4-2
+Removed Pin From Net: NetName=AGND Pin=X4-2
+Removed Pin From Net: NetName=AGND Pin=X4-2
+Removed Pin From Net: NetName=AGND Pin=X13_CORE1-20
+Removed Pin From Net: NetName=AGND Pin=X13_CORE1-21
+Removed Pin From Net: NetName=AGND Pin=X13_CORE2-20
+Removed Pin From Net: NetName=AGND Pin=X13_CORE2-21
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Added Pin To Net: NetName=AGNDIN1 Pin=X4-2
+Added Pin To Net: NetName=AGNDIN1 Pin=X4-2
+Added Pin To Net: NetName=AGNDIN1 Pin=X4-2
+Added Pin To Net: NetName=AGNDIN1 Pin=X4-2
+Added Pin To Net: NetName=AGNDIN1 Pin=X13_CORE1-20
+Added Net: Name=AGNDIN1
+Added Pin To Net: NetName=AGNDIN2 Pin=X13_CORE2-20
+Added Net: Name=AGNDIN2
+Added Pin To Net: NetName=AGNDOUT1 Pin=X2-2
+Added Pin To Net: NetName=AGNDOUT1 Pin=X2-2
+Added Pin To Net: NetName=AGNDOUT1 Pin=X2-2
+Added Pin To Net: NetName=AGNDOUT1 Pin=X2-2
+Added Pin To Net: NetName=AGNDOUT1 Pin=X13_CORE1-21
+Added Net: Name=AGNDOUT1
+Added Pin To Net: NetName=AGNDOUT2 Pin=X3-2
+Added Pin To Net: NetName=AGNDOUT2 Pin=X3-2
+Added Pin To Net: NetName=AGNDOUT2 Pin=X3-2
+Added Pin To Net: NetName=AGNDOUT2 Pin=X3-2
+Added Pin To Net: NetName=AGNDOUT2 Pin=X13_CORE2-21
+Added Net: Name=AGNDOUT2
+Add Net: Net with name "AGND" already exists
+Add Net: Net with name "DGND" already exists

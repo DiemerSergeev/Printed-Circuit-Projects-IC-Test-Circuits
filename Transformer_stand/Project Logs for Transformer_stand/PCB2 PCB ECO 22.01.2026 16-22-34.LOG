@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=RELE31 Pin=R5_OPTO2-2
+Removed Pin From Net: NetName=RELE33 Pin=R11_OPTO2-1
+Removed Pin From Net: NetName=RELE33 Pin=R15_OPTO2-2
+Removed Pin From Net: NetName=RELE31 Pin=R17_OPTO2-1
+Added Pin To Net: NetName=RELE33 Pin=R5_OPTO2-2
+Added Pin To Net: NetName=RELE31 Pin=R11_OPTO2-1
+Added Pin To Net: NetName=RELE31 Pin=R15_OPTO2-2
+Added Pin To Net: NetName=RELE33 Pin=R17_OPTO2-1

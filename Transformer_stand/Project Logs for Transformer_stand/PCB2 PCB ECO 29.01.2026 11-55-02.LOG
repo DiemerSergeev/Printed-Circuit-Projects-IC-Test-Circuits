@@ -1,0 +1,37 @@
+Removed Pin From Net: NetName=RELE8 Pin=K1_49-1
+Removed Pin From Net: NetName=RELE7 Pin=K1_50-1
+Removed Pin From Net: NetName=RELE30 Pin=K1_51-1
+Removed Pin From Net: NetName=RELE2 Pin=K1_52-1
+Removed Pin From Net: NetName=RELE8 Pin=R2_49-1
+Removed Pin From Net: NetName=RELE7 Pin=R2_50-1
+Removed Pin From Net: NetName=RELE30 Pin=R2_51-1
+Removed Pin From Net: NetName=RELE2 Pin=R2_52-1
+Removed Pin From Net: NetName=RELE3 Pin=R3_OPTO2-2
+Removed Pin From Net: NetName=RELE5 Pin=R11_OPTO1-1
+Removed Pin From Net: NetName=RELE6 Pin=R12_OPTO1-1
+Removed Pin From Net: NetName=RELE6 Pin=R13_OPTO1-2
+Removed Pin From Net: NetName=RELE5 Pin=R15_OPTO1-2
+Removed Pin From Net: NetName=RELE3 Pin=R18_OPTO2-1
+Removed Pin From Net: NetName=RELE1 Pin=X11-33
+Added Pin To Net: NetName=RELE8 Pin=K1_50-1
+Added Pin To Net: NetName=RELE7 Pin=K1_51-1
+Added Pin To Net: NetName=RELE30 Pin=K1_52-1
+Added Pin To Net: NetName=RELE8 Pin=R2_50-1
+Added Pin To Net: NetName=RELE7 Pin=R2_51-1
+Added Pin To Net: NetName=RELE30 Pin=R2_52-1
+Added Pin To Net: NetName=RELE2 Pin=R3_OPTO2-2
+Added Pin To Net: NetName=RELE6 Pin=R5_OPTO1-2
+Added Pin To Net: NetName=RELE3 Pin=R11_OPTO1-1
+Added Pin To Net: NetName=RELE5 Pin=R12_OPTO1-1
+Added Pin To Net: NetName=RELE5 Pin=R13_OPTO1-2
+Added Pin To Net: NetName=RELE3 Pin=R15_OPTO1-2
+Added Pin To Net: NetName=RELE6 Pin=R17_OPTO1-1
+Added Pin To Net: NetName=RELE2 Pin=R18_OPTO2-1
+Added Pin To Net: NetName=RELE1 Pin=X11-31
+Change Net Name : Old Net Name=RELE1 New Net Name=RELE4
+Added Pin To Net: NetName=RELE1 Pin=K1_49-1
+Added Pin To Net: NetName=RELE1 Pin=R2_49-1
+Added Pin To Net: NetName=RELE1 Pin=X11-33
+Added Net: Name=RELE1
+Added Member To Class: ClassName=CORE Member=Component X18 PCB FOR CORE
+Added Member To Class: ClassName=CORE Member=Component X19 PCB FOR CORE

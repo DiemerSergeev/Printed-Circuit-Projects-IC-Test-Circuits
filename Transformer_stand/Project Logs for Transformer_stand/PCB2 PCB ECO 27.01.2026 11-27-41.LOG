@@ -1,0 +1,20 @@
+Removed Member From Class: ClassName=CORE Member=X18
+Removed Member From Class: ClassName=CORE Member=X19
+Change Component Footprint: Designator=X19 Old Footprint=VIA New Footprint=CORE_INPUT_ver2.0
+Added Pin To Net: NetName=IN2_INPUT Pin=X19-2
+Added Pin To Net: NetName=IN3_INPUT Pin=X19-3
+Added Pin To Net: NetName=IN4_INPUT Pin=X19-4
+Added Pin To Net: NetName=IN5_INPUT Pin=X19-5
+Added Pin To Net: NetName=IN6_INPUT Pin=X19-6
+Added Pin To Net: NetName=IN7_INPUT Pin=X19-7
+Added Pin To Net: NetName=IN8_INPUT Pin=X19-8
+Added Pin To Net: NetName=GEN Pin=X19-9
+Added Pin To Net: NetName=OSC_IN Pin=X19-10
+Added Pin To Net: NetName=SDA_DIRTY Pin=X19-11
+Added Pin To Net: NetName=SCL_DIRTY Pin=X19-12
+Added Pin To Net: NetName=+12V Pin=X19-13
+Added Pin To Net: NetName=-12V Pin=X19-14
+Added Pin To Net: NetName=+5V Pin=X19-15
+Added Pin To Net: NetName=+3V Pin=X19-16
+Added Pin To Net: NetName=DGND Pin=X19-17
+Added Pin To Net: NetName=AGND Pin=X19-18

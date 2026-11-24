@@ -1,0 +1,60 @@
+Removed Pin From Net: NetName=RELE31 Pin=X10-2
+Removed Pin From Net: NetName=RELE32 Pin=X10-4
+Removed Pin From Net: NetName=RELE33 Pin=X10-6
+Removed Pin From Net: NetName=RELE34 Pin=X10-32
+Removed Pin From Net: NetName=RELE1 Pin=X10-33
+Removed Pin From Net: NetName=RELE35 Pin=X10-34
+Removed Pin From Net: NetName=+12V_EXT Pin=X11-30
+Removed Pin From Net: NetName=+12V_EXT Pin=X11-32
+Removed Pin From Net: NetName=GND_EXT Pin=X11-33
+Removed Pin From Net: NetName=GND_EXT Pin=X11-34
+Added Pin To Net: NetName=+12V_EXT Pin=X10-30
+Added Pin To Net: NetName=+12V_EXT Pin=X10-32
+Added Pin To Net: NetName=GND_EXT Pin=X10-33
+Added Pin To Net: NetName=GND_EXT Pin=X10-34
+Added Pin To Net: NetName=RELE31 Pin=X11-2
+Added Pin To Net: NetName=RELE32 Pin=X11-4
+Added Pin To Net: NetName=RELE33 Pin=X11-6
+Added Pin To Net: NetName=RELE34 Pin=X11-32
+Added Pin To Net: NetName=RELE1 Pin=X11-33
+Added Pin To Net: NetName=RELE35 Pin=X11-34
+Change Net Name : Old Net Name=RELE2 New Net Name=RELE23
+Change Net Name : Old Net Name=RELE3 New Net Name=RELE13
+Change Net Name : Old Net Name=RELE4 New Net Name=RELE36
+Change Net Name : Old Net Name=RELE5 New Net Name=RELE38
+Change Net Name : Old Net Name=RELE6 New Net Name=RELE37
+Change Net Name : Old Net Name=RELE7 New Net Name=RELE19
+Change Net Name : Old Net Name=RELE8 New Net Name=RELE9
+Change Net Name : Old Net Name=RELE9 New Net Name=RELE8
+Change Net Name : Old Net Name=RELE10 New Net Name=RELE24
+Change Net Name : Old Net Name=RELE11 New Net Name=RELE26
+Change Net Name : Old Net Name=RELE12 New Net Name=RELE25
+Change Net Name : Old Net Name=RELE13 New Net Name=RELE3
+Change Net Name : Old Net Name=RELE14 New Net Name=RELE22
+Change Net Name : Old Net Name=RELE15 New Net Name=RELE27
+Change Net Name : Old Net Name=RELE16 New Net Name=RELE29
+Change Net Name : Old Net Name=RELE17 New Net Name=RELE21
+Change Net Name : Old Net Name=RELE18 New Net Name=RELE28
+Change Net Name : Old Net Name=RELE19 New Net Name=RELE7
+Change Net Name : Old Net Name=RELE20 New Net Name=RELE30
+Change Net Name : Old Net Name=RELE21 New Net Name=RELE17
+Change Net Name : Old Net Name=RELE22 New Net Name=RELE14
+Change Net Name : Old Net Name=RELE23 New Net Name=RELE2
+Change Net Name : Old Net Name=RELE24 New Net Name=RELE10
+Change Net Name : Old Net Name=RELE25 New Net Name=RELE12
+Change Net Name : Old Net Name=RELE26 New Net Name=RELE11
+Change Net Name : Old Net Name=RELE27 New Net Name=RELE15
+Change Net Name : Old Net Name=RELE28 New Net Name=RELE18
+Change Net Name : Old Net Name=RELE29 New Net Name=RELE16
+Change Net Name : Old Net Name=RELE30 New Net Name=RELE20
+Change Net Name : Old Net Name=RELE36 New Net Name=RELE4
+Change Net Name : Old Net Name=RELE37 New Net Name=RELE6
+Change Net Name : Old Net Name=RELE38 New Net Name=RELE5
+Added Pin To Net: NetName=NetX10_2 Pin=X10-2
+Added Net: Name=NetX10_2
+Added Pin To Net: NetName=NetX10_4 Pin=X10-4
+Added Net: Name=NetX10_4
+Added Pin To Net: NetName=NetX10_6 Pin=X10-6
+Added Net: Name=NetX10_6
+Added Pin To Net: NetName=NetX11_30 Pin=X11-30
+Added Net: Name=NetX11_30

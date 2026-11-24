@@ -1,0 +1,4 @@
+Removed Member From Class: ClassName=CORE Member=X18
+Removed Member From Class: ClassName=CORE Member=X19
+Change Component Footprint: Designator=D2 Old Footprint=D2-PAK New Footprint=DPAK (рн252)
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X12 BH-12 (IDC-12)

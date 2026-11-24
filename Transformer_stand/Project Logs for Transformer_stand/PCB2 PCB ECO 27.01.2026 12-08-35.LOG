@@ -1,0 +1,11 @@
+Added Component: Designator=VD10(DO-214)
+Added Component: Designator=VD11(DO-214)
+Added Component: Designator=VD12(DO-214)
+Added Pin To Net: NetName=POWER_CONTROL Pin=VD10-1
+Added Pin To Net: NetName=NetVD10_2 Pin=VD10-2
+Added Pin To Net: NetName=NetVD10_2 Pin=VD11-1
+Added Pin To Net: NetName=NetVD11_2 Pin=VD11-2
+Added Pin To Net: NetName=NetVD11_2 Pin=VD12-1
+Added Pin To Net: NetName=NetC5_1 Pin=VD12-2
+Added Member To Class: ClassName=CORE Member=Component X18 PCB FOR CORE
+Added Member To Class: ClassName=CORE Member=Component X19 PCB FOR CORE

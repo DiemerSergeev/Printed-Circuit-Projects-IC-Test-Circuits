@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=TOMEASIN+ Pin=_K28-2
+Removed Pin From Net: NetName=IN Pin=_K28-5
+Added Pin To Net: NetName=TOMEASIN+ Pin=_K28-4
+Added Pin To Net: NetName=IN Pin=_K28-7
+Added Pin To Net: NetName=Net_K28_2 Pin=_K28-2
+Added Net: Name=Net_K28_2
+Added Pin To Net: NetName=Net_K28_5 Pin=_K28-5
+Added Net: Name=Net_K28_5

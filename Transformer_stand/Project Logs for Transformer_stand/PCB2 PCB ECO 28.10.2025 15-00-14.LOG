@@ -1,0 +1,52 @@
+Added Component: Designator=X4(Transformer_stand_KY)
+Added Pin To Net: NetName=IN+1 Pin=X4-1
+Added Pin To Net: NetName=IN+1 Pin=X4-2
+Added Pin To Net: NetName=MPI1 Pin=X4-3
+Added Pin To Net: NetName=MPI1 Pin=X4-4
+Added Pin To Net: NetName=IN-1 Pin=X4-5
+Added Pin To Net: NetName=IN-1 Pin=X4-6
+Added Pin To Net: NetName=IN+2 Pin=X4-7
+Added Pin To Net: NetName=IN+2 Pin=X4-8
+Added Pin To Net: NetName=MPI2 Pin=X4-9
+Added Pin To Net: NetName=MPI2 Pin=X4-10
+Added Pin To Net: NetName=IN-2 Pin=X4-11
+Added Pin To Net: NetName=IN-2 Pin=X4-12
+Added Pin To Net: NetName=IN+3 Pin=X4-13
+Added Pin To Net: NetName=IN+3 Pin=X4-14
+Added Pin To Net: NetName=MPI3 Pin=X4-15
+Added Pin To Net: NetName=MPI3 Pin=X4-16
+Added Pin To Net: NetName=IN-3 Pin=X4-17
+Added Pin To Net: NetName=IN-3 Pin=X4-18
+Added Pin To Net: NetName=IN+4 Pin=X4-19
+Added Pin To Net: NetName=IN+4 Pin=X4-20
+Added Pin To Net: NetName=MPI4 Pin=X4-21
+Added Pin To Net: NetName=MPI4 Pin=X4-22
+Added Pin To Net: NetName=IN-4 Pin=X4-23
+Added Pin To Net: NetName=IN-4 Pin=X4-24
+Added Pin To Net: NetName=OUT-4 Pin=X4-25
+Added Pin To Net: NetName=OUT-4 Pin=X4-26
+Added Pin To Net: NetName=MPO4 Pin=X4-27
+Added Pin To Net: NetName=MPO4 Pin=X4-28
+Added Pin To Net: NetName=OUT+4 Pin=X4-29
+Added Pin To Net: NetName=OUT+4 Pin=X4-30
+Added Pin To Net: NetName=OUT-3 Pin=X4-31
+Added Pin To Net: NetName=OUT-3 Pin=X4-32
+Added Pin To Net: NetName=MPO3 Pin=X4-33
+Added Pin To Net: NetName=MPO3 Pin=X4-34
+Added Pin To Net: NetName=OUT+3 Pin=X4-35
+Added Pin To Net: NetName=OUT+3 Pin=X4-36
+Added Pin To Net: NetName=OUT-2 Pin=X4-37
+Added Pin To Net: NetName=OUT-2 Pin=X4-38
+Added Pin To Net: NetName=MPO2 Pin=X4-39
+Added Pin To Net: NetName=MPO2 Pin=X4-40
+Added Pin To Net: NetName=OUT+2 Pin=X4-41
+Added Pin To Net: NetName=OUT+2 Pin=X4-42
+Added Pin To Net: NetName=OUT-1 Pin=X4-43
+Added Pin To Net: NetName=OUT-1 Pin=X4-44
+Added Pin To Net: NetName=MPO1 Pin=X4-45
+Added Pin To Net: NetName=MPO1 Pin=X4-46
+Added Pin To Net: NetName=OUT+1 Pin=X4-47
+Added Pin To Net: NetName=OUT+1 Pin=X4-48
+Add Net: Net with name "LCR+" already exists
+Add Net: Net with name "LCR-" already exists
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X4 4-х канальный разъем для установки КУВЗ трансформаторов

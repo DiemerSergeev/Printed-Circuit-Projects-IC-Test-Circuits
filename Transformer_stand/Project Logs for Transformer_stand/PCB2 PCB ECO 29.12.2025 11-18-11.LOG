@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=OSC_IN Pin=K1_31-2
+Removed Pin From Net: NetName=OSC_IN Pin=X13_CORE2-10
+Added Pin To Net: NetName=GEN Pin=K1_31-2
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists
+Add Net: Net with name "OSC_IN" already exists

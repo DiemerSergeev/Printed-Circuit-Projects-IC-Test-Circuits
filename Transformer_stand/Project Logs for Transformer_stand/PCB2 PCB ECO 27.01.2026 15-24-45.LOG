@@ -1,0 +1,4 @@
+Removed Member From Class: ClassName=CORE Member=X18
+Removed Member From Class: ClassName=CORE Member=X19
+Added Pin To Net: NetName=AGND Pin=X18-19
+Added Pin To Net: NetName=AGND Pin=X19-19

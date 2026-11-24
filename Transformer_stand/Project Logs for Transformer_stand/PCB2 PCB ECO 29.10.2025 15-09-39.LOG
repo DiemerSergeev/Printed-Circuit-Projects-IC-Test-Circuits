@@ -1,0 +1,34 @@
+Removed Pin From Net: NetName=SENSE_IN4- Pin=_K37-4
+Removed Pin From Net: NetName=SENSE_IN4+ Pin=_K37-5
+Removed Pin From Net: NetName=SENSE_IN3- Pin=_K38-4
+Removed Pin From Net: NetName=SENSE_IN3+ Pin=_K38-5
+Removed Pin From Net: NetName=SENSE_IN2- Pin=_K39-4
+Removed Pin From Net: NetName=SENSE_IN2+ Pin=_K39-5
+Removed Pin From Net: NetName=SENSE_IN1- Pin=_K40-4
+Removed Pin From Net: NetName=SENSE_IN1+ Pin=_K40-5
+Removed Pin From Net: NetName=SENSE- Pin=_K41-3
+Removed Pin From Net: NetName=SENSE+ Pin=_K41-6
+Removed Pin From Net: NetName=SENSE- Pin=_K42-3
+Removed Pin From Net: NetName=SENSE+ Pin=_K42-6
+Removed Pin From Net: NetName=SENSE- Pin=_K44-3
+Removed Pin From Net: NetName=SENSE+ Pin=_K44-6
+Removed Pin From Net: NetName=SENSE+ Pin=X7-1
+Removed Pin From Net: NetName=SENSE- Pin=X8-1
+Added Pin To Net: NetName=SENSE_IN4+ Pin=_K37-4
+Added Pin To Net: NetName=SENSE_IN4- Pin=_K37-5
+Added Pin To Net: NetName=SENSE_IN3+ Pin=_K38-4
+Added Pin To Net: NetName=SENSE_IN3- Pin=_K38-5
+Added Pin To Net: NetName=SENSE_IN2+ Pin=_K39-4
+Added Pin To Net: NetName=SENSE_IN2- Pin=_K39-5
+Added Pin To Net: NetName=SENSE_IN1+ Pin=_K40-4
+Added Pin To Net: NetName=SENSE_IN1- Pin=_K40-5
+Added Pin To Net: NetName=SENSE+ Pin=_K41-3
+Added Pin To Net: NetName=SENSE- Pin=_K41-6
+Added Pin To Net: NetName=SENSE+ Pin=_K42-3
+Added Pin To Net: NetName=SENSE- Pin=_K42-6
+Added Pin To Net: NetName=SENSE+ Pin=_K44-3
+Added Pin To Net: NetName=SENSE- Pin=_K44-6
+Added Pin To Net: NetName=SENSE- Pin=X7-1
+Added Pin To Net: NetName=SENSE+ Pin=X8-1
+Change Net Name : Old Net Name=SENSE+ New Net Name=SENSE-
+Change Net Name : Old Net Name=SENSE- New Net Name=SENSE+

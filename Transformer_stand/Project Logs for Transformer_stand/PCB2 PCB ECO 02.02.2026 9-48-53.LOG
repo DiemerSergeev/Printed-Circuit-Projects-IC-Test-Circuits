@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=RELE34 Pin=X11-32
+Removed Pin From Net: NetName=RELE35 Pin=X11-34
+Added Pin To Net: NetName=RELE34 Pin=X11-31
+Added Pin To Net: NetName=RELE35 Pin=X11-33
+Change Net Name : Old Net Name=RELE34 New Net Name=RELE4
+Change Net Name : Old Net Name=RELE35 New Net Name=RELE1
+Added Pin To Net: NetName=RELE34 Pin=R12_OPTO1-1
+Added Pin To Net: NetName=RELE34 Pin=R13_OPTO1-2
+Added Pin To Net: NetName=RELE34 Pin=X11-32
+Added Net: Name=RELE34
+Added Pin To Net: NetName=RELE35 Pin=R5_OPTO1-2
+Added Pin To Net: NetName=RELE35 Pin=R17_OPTO1-1
+Added Pin To Net: NetName=RELE35 Pin=X11-34
+Added Net: Name=RELE35
+Added Member To Class: ClassName=CORE Member=Component X18 PCB FOR CORE
+Added Member To Class: ClassName=CORE Member=Component X19 PCB FOR CORE

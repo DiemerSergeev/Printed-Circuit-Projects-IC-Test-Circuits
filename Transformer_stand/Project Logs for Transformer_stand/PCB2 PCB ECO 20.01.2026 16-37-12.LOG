@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=COMMON_OUT Pin=K1_42-3
+Removed Pin From Net: NetName=-LCR Pin=K1_42-4
+Removed Pin From Net: NetName=-LCR Pin=K1_42-6
+Removed Pin From Net: NetName=-LCR_OUT Pin=K1_42-7
+Added Pin To Net: NetName=-LCR_OUT Pin=K1_42-2
+Added Pin To Net: NetName=-LCR Pin=K1_42-3
+Added Pin To Net: NetName=-LCR Pin=K1_42-5
+Added Pin To Net: NetName=COMMON_OUT Pin=K1_42-6
+Added Pin To Net: NetName=A2_42 Pin=K1_42-7
+Added Net: Name=A2_42
+Added Pin To Net: NetName=B1_42 Pin=K1_42-4
+Added Net: Name=B1_42
+Add Net: Net with name "DGND" already exists

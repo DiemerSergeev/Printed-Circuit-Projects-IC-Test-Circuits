@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=SDA_CLEAR Pin=X18-11
+Added Pin To Net: NetName=SDA_CLEAR Pin=X19-11
+Added Member To Class: ClassName=CORE Member=Component X18 PCB FOR CORE
+Added Member To Class: ClassName=CORE Member=Component X19 PCB FOR CORE

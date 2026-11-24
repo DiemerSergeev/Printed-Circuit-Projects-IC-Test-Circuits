@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=GND Pin=RELE20-2
+Added Pin To Net: NetName=TOGNDOUT2 Pin=RELE20-2

@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=POWER_CONTROL Pin=D3-3
+Removed Pin From Net: NetName=DGND Pin=R32-1
+Removed Pin From Net: NetName=POWER_CONTROL Pin=R32-2
+Added Pin To Net: NetName=+5V Pin=R32-1
+Added Pin To Net: NetName=NetD3_3 Pin=D3-3
+Added Pin To Net: NetName=NetD3_3 Pin=R32-2
+Added Net: Name=NetD3_3
+Added Member To Class: ClassName=CORE Member=Component X18 PCB FOR CORE
+Added Member To Class: ClassName=CORE Member=Component X19 PCB FOR CORE

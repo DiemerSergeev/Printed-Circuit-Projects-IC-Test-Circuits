@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=IN_OSC/GEN Pin=T1-1
+Added Pin To Net: NetName=TOGNDIN2 Pin=T1-3
+Added Pin To Net: NetName=GND Pin=T1-4
+Added Pin To Net: NetName=IN+_BALUN1 Pin=T1-6
+Added Pin To Net: NetName=OUT_BALUN2 Pin=T2-1
+Added Pin To Net: NetName=GND Pin=T2-3
+Added Pin To Net: NetName=TOGNDOUT2 Pin=T2-4
+Added Pin To Net: NetName=IN+_BALUN2 Pin=T2-6

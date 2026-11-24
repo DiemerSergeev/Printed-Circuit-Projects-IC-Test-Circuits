@@ -1,0 +1,5 @@
+Removed Member From Class: ClassName=CORE Member=X18
+Removed Member From Class: ClassName=CORE Member=X19
+Change Footprint: Cannot match pads with new footprint in component :VD10 Footprint:DO-214
+Change Footprint: Cannot match pads with new footprint in component :VD11 Footprint:DO-214
+Change Footprint: Cannot match pads with new footprint in component :VD12 Footprint:DO-214

@@ -1,0 +1,25 @@
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add Pin To Net: Unknown Pin: Pin R33-1
+Add Pin To Net: Unknown Pin: Pin R33-2
+Add Pin To Net: Unknown Pin: Pin R34-1
+Add Pin To Net: Unknown Pin: Pin R34-2
+Add Pin To Net: Unknown Pin: Pin R37-1
+Add Pin To Net: Unknown Pin: Pin R37-2
+Add Pin To Net: Unknown Pin: Pin R38-1
+Add Pin To Net: Unknown Pin: Pin R38-2
+Add Pin To Net: Unknown Pin: Pin R39-1
+Add Pin To Net: Unknown Pin: Pin R39-2
+Add Pin To Net: Unknown Pin: Pin R40-1
+Add Pin To Net: Unknown Pin: Pin R40-2
+Add Net: Net with name "DGND" already exists
+Add Class Member: Failed to add class member : Component R33 500
+Add Class Member: Failed to add class member : Component R34 2.4k
+Add Class Member: Failed to add class member : Component R37 200
+Add Class Member: Failed to add class member : Component R38 500
+Add Class Member: Failed to add class member : Component R39 2.4k
+Add Class Member: Failed to add class member : Component R40 200

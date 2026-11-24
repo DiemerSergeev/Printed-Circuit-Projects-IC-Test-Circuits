@@ -1,0 +1,2598 @@
+Added Component: Designator=_K1(IM06)
+Added Component: Designator=_K2(IM06)
+Added Component: Designator=_K3(IM06)
+Added Component: Designator=_K4(IM06)
+Added Component: Designator=_K5(IM06)
+Added Component: Designator=_K6(IM06)
+Added Component: Designator=_K7(IM06)
+Added Component: Designator=_K8(IM06)
+Added Component: Designator=_K9(IM06)
+Added Component: Designator=_K10(IM06)
+Added Component: Designator=_K11(IM06)
+Added Component: Designator=_K12(IM06)
+Added Component: Designator=_K13(IM06)
+Added Component: Designator=_K14(IM06)
+Added Component: Designator=_K15(IM06)
+Added Component: Designator=_K16(IM06)
+Added Component: Designator=_K17(IM06)
+Added Component: Designator=_K18(IM06)
+Added Component: Designator=_K19(IM06)
+Added Component: Designator=_K20(IM06)
+Added Component: Designator=_K21(IM06)
+Added Component: Designator=_K22(IM06)
+Added Component: Designator=_K23(IM06)
+Added Component: Designator=_K24(IM06)
+Added Component: Designator=_K25(IM06)
+Added Component: Designator=_K26(IM06)
+Added Component: Designator=_K27(IM06)
+Added Component: Designator=_K28(IM06)
+Added Component: Designator=_K29(IM06)
+Added Component: Designator=_K30(IM06)
+Added Component: Designator=_K31(IM06)
+Added Component: Designator=_K32(IM06)
+Added Component: Designator=_K33(IM06)
+Added Component: Designator=_K34(IM06)
+Added Component: Designator=_K35(IM06)
+Added Component: Designator=_K36(IM06)
+Added Component: Designator=_K37(IM06)
+Added Component: Designator=_K38(IM06)
+Added Component: Designator=_K39(IM06)
+Added Component: Designator=_K40(IM06)
+Added Component: Designator=_K41(IM06)
+Added Component: Designator=_K42(IM06)
+Added Component: Designator=_K43(IM06)
+Added Component: Designator=C1(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C2(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K1(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K2(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K3(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K4(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K5(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K6(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K7(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K8(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K9(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K10(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K11(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K12(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K13(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K14(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K15(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K16(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K17(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K18(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K19(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K20(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K21(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K22(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K23(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K24(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K25(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K26(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K27(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K28(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K29(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K30(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K31(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K32(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K33(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K34(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K35(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K36(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K37(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K38(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K39(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K40(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K41(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K42(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_K43(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K1(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K2(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K3(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K4(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K5(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K6(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K7(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K8(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K9(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K10(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K11(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K12(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K13(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K14(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K15(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K16(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K17(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K18(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K19(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K20(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K21(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K22(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K23(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K24(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K25(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K26(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K27(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K28(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K29(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K30(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K31(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K32(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K33(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K34(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K35(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K36(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K37(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K38(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K39(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K40(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K41(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K42(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K43(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R3(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K1(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K2(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K3(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K4(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K5(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K6(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K7(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K8(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K9(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K10(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K11(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K12(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K13(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K14(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K15(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K16(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K17(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K18(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K19(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K20(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K21(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K22(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K23(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K24(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K25(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K26(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K27(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K28(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K29(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K30(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K31(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K32(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K33(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K34(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K35(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K36(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K37(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K38(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K39(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K40(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K41(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K42(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K43(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=X1(BNC-7038)
+Added Component: Designator=X2(BNC-7038)
+Added Component: Designator=X3(BNC-7038)
+Added Component: Designator=X4(Transformer_stand_KY)
+Added Component: Designator=X5(BNC-7038)
+Added Component: Designator=X6(BNC-7038)
+Added Component: Designator=X7(BNC-7038)
+Added Component: Designator=X8(BNC-7038)
+Added Component: Designator=X9(BP-117)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "Вилка"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Specification"; Value = "Вилка PLD2-2 *"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Typ"; Value = "PLD2-2"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found BH-34(DS1013-34S)
+Add Component: Footprint Not Found BH-34(DS1013-34S)
+Added Pin To Net: NetName=+IN Pin=_K4-4
+Added Pin To Net: NetName=+IN Pin=_K9-3
+Added Pin To Net: NetName=+IN Pin=_K10-3
+Added Pin To Net: NetName=+IN Pin=_K13-3
+Added Pin To Net: NetName=+IN Pin=_K14-3
+Added Pin To Net: NetName=+IN Pin=_K32-3
+Added Net: Name=+IN
+Added Pin To Net: NetName=+LCR_IN Pin=_K25-4
+Added Pin To Net: NetName=+LCR_IN Pin=_K26-3
+Added Pin To Net: NetName=+LCR_IN Pin=_K42-2
+Added Net: Name=+LCR_IN
+Added Pin To Net: NetName=+LCR_OUT Pin=_K35-4
+Added Pin To Net: NetName=+LCR_OUT Pin=_K42-4
+Added Net: Name=+LCR_OUT
+Added Pin To Net: NetName=+OUT Pin=_K1-4
+Added Pin To Net: NetName=+OUT Pin=_K17-3
+Added Pin To Net: NetName=+OUT Pin=_K18-3
+Added Pin To Net: NetName=+OUT Pin=_K19-3
+Added Pin To Net: NetName=+OUT Pin=_K20-3
+Added Pin To Net: NetName=+OUT Pin=_K34-3
+Added Net: Name=+OUT
+Added Pin To Net: NetName=-IN Pin=_K3-4
+Added Pin To Net: NetName=-IN Pin=_K11-3
+Added Pin To Net: NetName=-IN Pin=_K12-3
+Added Pin To Net: NetName=-IN Pin=_K15-3
+Added Pin To Net: NetName=-IN Pin=_K16-3
+Added Pin To Net: NetName=-IN Pin=_K31-3
+Added Net: Name=-IN
+Added Pin To Net: NetName=-LCR_IN Pin=_K30-4
+Added Pin To Net: NetName=-LCR_IN Pin=_K42-7
+Added Net: Name=-LCR_IN
+Added Pin To Net: NetName=-LCR_OUT Pin=_K37-4
+Added Pin To Net: NetName=-LCR_OUT Pin=_K38-3
+Added Pin To Net: NetName=-LCR_OUT Pin=_K42-5
+Added Net: Name=-LCR_OUT
+Added Pin To Net: NetName=-OUT Pin=_K2-4
+Added Pin To Net: NetName=-OUT Pin=_K21-3
+Added Pin To Net: NetName=-OUT Pin=_K22-3
+Added Pin To Net: NetName=-OUT Pin=_K23-3
+Added Pin To Net: NetName=-OUT Pin=_K24-3
+Added Pin To Net: NetName=-OUT Pin=_K40-3
+Added Net: Name=-OUT
+Added Pin To Net: NetName=CAP+ Pin=_K33-4
+Added Pin To Net: NetName=CAP+ Pin=_K35-3
+Added Net: Name=CAP+
+Added Pin To Net: NetName=COMMON_IN Pin=_K26-2
+Added Pin To Net: NetName=COMMON_IN Pin=_K30-2
+Added Net: Name=COMMON_IN
+Added Pin To Net: NetName=COMMON_OUT Pin=_K35-2
+Added Pin To Net: NetName=COMMON_OUT Pin=_K38-2
+Added Net: Name=COMMON_OUT
+Added Pin To Net: NetName=GEN Pin=R1-1
+Added Pin To Net: NetName=GEN Pin=X1-1
+Added Net: Name=GEN
+Added Pin To Net: NetName=GND Pin=_K6-2
+Added Pin To Net: NetName=GND Pin=_K7-2
+Added Pin To Net: NetName=GND Pin=_K29-2
+Added Pin To Net: NetName=GND Pin=_K37-2
+Added Pin To Net: NetName=GND Pin=_K41-6
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=R1_K1-2
+Added Pin To Net: NetName=GND Pin=R1_K2-2
+Added Pin To Net: NetName=GND Pin=R1_K3-2
+Added Pin To Net: NetName=GND Pin=R1_K4-2
+Added Pin To Net: NetName=GND Pin=R1_K5-2
+Added Pin To Net: NetName=GND Pin=R1_K6-2
+Added Pin To Net: NetName=GND Pin=R1_K7-2
+Added Pin To Net: NetName=GND Pin=R1_K8-2
+Added Pin To Net: NetName=GND Pin=R1_K9-2
+Added Pin To Net: NetName=GND Pin=R1_K10-2
+Added Pin To Net: NetName=GND Pin=R1_K11-2
+Added Pin To Net: NetName=GND Pin=R1_K12-2
+Added Pin To Net: NetName=GND Pin=R1_K13-2
+Added Pin To Net: NetName=GND Pin=R1_K14-2
+Added Pin To Net: NetName=GND Pin=R1_K15-2
+Added Pin To Net: NetName=GND Pin=R1_K16-2
+Added Pin To Net: NetName=GND Pin=R1_K17-2
+Added Pin To Net: NetName=GND Pin=R1_K18-2
+Added Pin To Net: NetName=GND Pin=R1_K19-2
+Added Pin To Net: NetName=GND Pin=R1_K20-2
+Added Pin To Net: NetName=GND Pin=R1_K21-2
+Added Pin To Net: NetName=GND Pin=R1_K22-2
+Added Pin To Net: NetName=GND Pin=R1_K23-2
+Added Pin To Net: NetName=GND Pin=R1_K24-2
+Added Pin To Net: NetName=GND Pin=R1_K25-2
+Added Pin To Net: NetName=GND Pin=R1_K26-2
+Added Pin To Net: NetName=GND Pin=R1_K27-2
+Added Pin To Net: NetName=GND Pin=R1_K28-2
+Added Pin To Net: NetName=GND Pin=R1_K29-2
+Added Pin To Net: NetName=GND Pin=R1_K30-2
+Added Pin To Net: NetName=GND Pin=R1_K31-2
+Added Pin To Net: NetName=GND Pin=R1_K32-2
+Added Pin To Net: NetName=GND Pin=R1_K33-2
+Added Pin To Net: NetName=GND Pin=R1_K34-2
+Added Pin To Net: NetName=GND Pin=R1_K35-2
+Added Pin To Net: NetName=GND Pin=R1_K36-2
+Added Pin To Net: NetName=GND Pin=R1_K37-2
+Added Pin To Net: NetName=GND Pin=R1_K38-2
+Added Pin To Net: NetName=GND Pin=R1_K39-2
+Added Pin To Net: NetName=GND Pin=R1_K40-2
+Added Pin To Net: NetName=GND Pin=R1_K41-2
+Added Pin To Net: NetName=GND Pin=R1_K42-2
+Added Pin To Net: NetName=GND Pin=R1_K43-2
+Added Pin To Net: NetName=GND Pin=VD_K1-2
+Added Pin To Net: NetName=GND Pin=VD_K2-2
+Added Pin To Net: NetName=GND Pin=VD_K3-2
+Added Pin To Net: NetName=GND Pin=VD_K4-2
+Added Pin To Net: NetName=GND Pin=VD_K5-2
+Added Pin To Net: NetName=GND Pin=VD_K6-2
+Added Pin To Net: NetName=GND Pin=VD_K7-2
+Added Pin To Net: NetName=GND Pin=VD_K8-2
+Added Pin To Net: NetName=GND Pin=VD_K9-2
+Added Pin To Net: NetName=GND Pin=VD_K10-2
+Added Pin To Net: NetName=GND Pin=VD_K11-2
+Added Pin To Net: NetName=GND Pin=VD_K12-2
+Added Pin To Net: NetName=GND Pin=VD_K13-2
+Added Pin To Net: NetName=GND Pin=VD_K14-2
+Added Pin To Net: NetName=GND Pin=VD_K15-2
+Added Pin To Net: NetName=GND Pin=VD_K16-2
+Added Pin To Net: NetName=GND Pin=VD_K17-2
+Added Pin To Net: NetName=GND Pin=VD_K18-2
+Added Pin To Net: NetName=GND Pin=VD_K19-2
+Added Pin To Net: NetName=GND Pin=VD_K20-2
+Added Pin To Net: NetName=GND Pin=VD_K21-2
+Added Pin To Net: NetName=GND Pin=VD_K22-2
+Added Pin To Net: NetName=GND Pin=VD_K23-2
+Added Pin To Net: NetName=GND Pin=VD_K24-2
+Added Pin To Net: NetName=GND Pin=VD_K25-2
+Added Pin To Net: NetName=GND Pin=VD_K26-2
+Added Pin To Net: NetName=GND Pin=VD_K27-2
+Added Pin To Net: NetName=GND Pin=VD_K28-2
+Added Pin To Net: NetName=GND Pin=VD_K29-2
+Added Pin To Net: NetName=GND Pin=VD_K30-2
+Added Pin To Net: NetName=GND Pin=VD_K31-2
+Added Pin To Net: NetName=GND Pin=VD_K32-2
+Added Pin To Net: NetName=GND Pin=VD_K33-2
+Added Pin To Net: NetName=GND Pin=VD_K34-2
+Added Pin To Net: NetName=GND Pin=VD_K35-2
+Added Pin To Net: NetName=GND Pin=VD_K36-2
+Added Pin To Net: NetName=GND Pin=VD_K37-2
+Added Pin To Net: NetName=GND Pin=VD_K38-2
+Added Pin To Net: NetName=GND Pin=VD_K39-2
+Added Pin To Net: NetName=GND Pin=VD_K40-2
+Added Pin To Net: NetName=GND Pin=VD_K41-2
+Added Pin To Net: NetName=GND Pin=VD_K42-2
+Added Pin To Net: NetName=GND Pin=VD_K43-2
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=GND Pin=X2-2
+Added Pin To Net: NetName=GND Pin=X2-2
+Added Pin To Net: NetName=GND Pin=X2-2
+Added Pin To Net: NetName=GND Pin=X2-2
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Pin To Net: NetName=GND Pin=X6-2
+Added Pin To Net: NetName=GND Pin=X6-2
+Added Pin To Net: NetName=GND Pin=X6-2
+Added Pin To Net: NetName=GND Pin=X6-2
+Added Pin To Net: NetName=GND Pin=X7-2
+Added Pin To Net: NetName=GND Pin=X7-2
+Added Pin To Net: NetName=GND Pin=X7-2
+Added Pin To Net: NetName=GND Pin=X7-2
+Added Pin To Net: NetName=GND Pin=X8-2
+Added Pin To Net: NetName=GND Pin=X8-2
+Added Pin To Net: NetName=GND Pin=X8-2
+Added Pin To Net: NetName=GND Pin=X8-2
+Added Pin To Net: NetName=GND Pin=X9-2
+Added Net: Name=GND
+Added Pin To Net: NetName=IN+1 Pin=_K9-4
+Added Pin To Net: NetName=IN+1 Pin=X4-1
+Added Pin To Net: NetName=IN+1 Pin=X4-1
+Added Net: Name=IN+1
+Added Pin To Net: NetName=IN+2 Pin=_K10-4
+Added Pin To Net: NetName=IN+2 Pin=X4-4
+Added Pin To Net: NetName=IN+2 Pin=X4-4
+Added Net: Name=IN+2
+Added Pin To Net: NetName=IN+3 Pin=_K13-4
+Added Pin To Net: NetName=IN+3 Pin=X4-7
+Added Pin To Net: NetName=IN+3 Pin=X4-7
+Added Net: Name=IN+3
+Added Pin To Net: NetName=IN+4 Pin=_K14-4
+Added Pin To Net: NetName=IN+4 Pin=X4-10
+Added Pin To Net: NetName=IN+4 Pin=X4-10
+Added Net: Name=IN+4
+Added Pin To Net: NetName=IN+_BALUN1 Pin=_K8-4
+Added Net: Name=IN+_BALUN1
+Added Pin To Net: NetName=IN+_BALUN2 Pin=_K43-4
+Added Net: Name=IN+_BALUN2
+Added Pin To Net: NetName=IN-1 Pin=_K11-4
+Added Pin To Net: NetName=IN-1 Pin=X4-3
+Added Pin To Net: NetName=IN-1 Pin=X4-3
+Added Net: Name=IN-1
+Added Pin To Net: NetName=IN-2 Pin=_K12-4
+Added Pin To Net: NetName=IN-2 Pin=X4-6
+Added Pin To Net: NetName=IN-2 Pin=X4-6
+Added Net: Name=IN-2
+Added Pin To Net: NetName=IN-3 Pin=_K16-4
+Added Pin To Net: NetName=IN-3 Pin=X4-9
+Added Pin To Net: NetName=IN-3 Pin=X4-9
+Added Net: Name=IN-3
+Added Pin To Net: NetName=IN-4 Pin=_K15-4
+Added Pin To Net: NetName=IN-4 Pin=X4-12
+Added Pin To Net: NetName=IN-4 Pin=X4-12
+Added Net: Name=IN-4
+Added Pin To Net: NetName=IN_BALUN1 Pin=_K8-3
+Added Pin To Net: NetName=IN_BALUN1 Pin=R1-2
+Added Net: Name=IN_BALUN1
+Added Pin To Net: NetName=IN_OSC/GEN Pin=_K8-2
+Added Pin To Net: NetName=IN_OSC/GEN Pin=_K25-2
+Added Pin To Net: NetName=IN_OSC/GEN Pin=R2-2
+Added Net: Name=IN_OSC/GEN
+Added Pin To Net: NetName=IND- Pin=_K29-4
+Added Pin To Net: NetName=IND- Pin=_K30-3
+Added Net: Name=IND-
+Added Pin To Net: NetName=IN Pin=_K25-3
+Added Pin To Net: NetName=IN Pin=_K32-2
+Added Net: Name=IN
+Added Pin To Net: NetName=LCR+ Pin=_K42-3
+Added Pin To Net: NetName=LCR+ Pin=X5-1
+Added Net: Name=LCR+
+Added Pin To Net: NetName=LCR- Pin=_K42-6
+Added Pin To Net: NetName=LCR- Pin=X6-1
+Added Net: Name=LCR-
+Added Pin To Net: NetName=MEAS_IN+ Pin=_K27-3
+Added Pin To Net: NetName=MEAS_IN+ Pin=_K41-2
+Added Net: Name=MEAS_IN+
+Added Pin To Net: NetName=MEAS_IN- Pin=_K28-3
+Added Pin To Net: NetName=MEAS_IN- Pin=_K41-7
+Added Net: Name=MEAS_IN-
+Added Pin To Net: NetName=MEAS_OUT+ Pin=_K36-3
+Added Pin To Net: NetName=MEAS_OUT+ Pin=_K41-4
+Added Net: Name=MEAS_OUT+
+Added Pin To Net: NetName=MEAS_OUT- Pin=_K39-3
+Added Pin To Net: NetName=MEAS_OUT- Pin=_K41-5
+Added Net: Name=MEAS_OUT-
+Added Pin To Net: NetName=MP_IN Pin=_K9-6
+Added Pin To Net: NetName=MP_IN Pin=_K10-6
+Added Pin To Net: NetName=MP_IN Pin=_K13-6
+Added Pin To Net: NetName=MP_IN Pin=_K14-6
+Added Net: Name=MP_IN
+Added Pin To Net: NetName=MP_OUT Pin=_K17-6
+Added Pin To Net: NetName=MP_OUT Pin=_K18-6
+Added Pin To Net: NetName=MP_OUT Pin=_K19-6
+Added Pin To Net: NetName=MP_OUT Pin=_K20-6
+Added Net: Name=MP_OUT
+Added Pin To Net: NetName=MPI1 Pin=_K9-5
+Added Pin To Net: NetName=MPI1 Pin=X4-2
+Added Pin To Net: NetName=MPI1 Pin=X4-2
+Added Net: Name=MPI1
+Added Pin To Net: NetName=MPI2 Pin=_K10-5
+Added Pin To Net: NetName=MPI2 Pin=X4-5
+Added Pin To Net: NetName=MPI2 Pin=X4-5
+Added Net: Name=MPI2
+Added Pin To Net: NetName=MPI3 Pin=_K13-5
+Added Pin To Net: NetName=MPI3 Pin=X4-8
+Added Pin To Net: NetName=MPI3 Pin=X4-8
+Added Net: Name=MPI3
+Added Pin To Net: NetName=MPI4 Pin=_K14-5
+Added Pin To Net: NetName=MPI4 Pin=X4-11
+Added Pin To Net: NetName=MPI4 Pin=X4-11
+Added Net: Name=MPI4
+Added Pin To Net: NetName=MPIN Pin=_K27-4
+Added Pin To Net: NetName=MPIN Pin=_K28-4
+Added Net: Name=MPIN
+Added Pin To Net: NetName=MPO1 Pin=_K17-5
+Added Pin To Net: NetName=MPO1 Pin=X4-23
+Added Pin To Net: NetName=MPO1 Pin=X4-23
+Added Net: Name=MPO1
+Added Pin To Net: NetName=MPO2 Pin=_K18-5
+Added Pin To Net: NetName=MPO2 Pin=X4-20
+Added Pin To Net: NetName=MPO2 Pin=X4-20
+Added Net: Name=MPO2
+Added Pin To Net: NetName=MPO3 Pin=_K19-5
+Added Pin To Net: NetName=MPO3 Pin=X4-17
+Added Pin To Net: NetName=MPO3 Pin=X4-17
+Added Net: Name=MPO3
+Added Pin To Net: NetName=MPO4 Pin=_K20-5
+Added Pin To Net: NetName=MPO4 Pin=X4-14
+Added Pin To Net: NetName=MPO4 Pin=X4-14
+Added Net: Name=MPO4
+Added Pin To Net: NetName=MPOUT Pin=_K36-4
+Added Pin To Net: NetName=MPOUT Pin=_K39-4
+Added Net: Name=MPOUT
+Added Pin To Net: NetName=Net_K1_2 Pin=_K1-2
+Added Net: Name=Net_K1_2
+Added Pin To Net: NetName=Net_K1_5 Pin=_K1-5
+Added Net: Name=Net_K1_5
+Added Pin To Net: NetName=Net_K1_6 Pin=_K1-6
+Added Net: Name=Net_K1_6
+Added Pin To Net: NetName=Net_K1_7 Pin=_K1-7
+Added Net: Name=Net_K1_7
+Added Pin To Net: NetName=Net_K1_8 Pin=_K1-8
+Added Pin To Net: NetName=Net_K1_8 Pin=R1_K1-1
+Added Net: Name=Net_K1_8
+Added Pin To Net: NetName=Net_K2_2 Pin=_K2-2
+Added Net: Name=Net_K2_2
+Added Pin To Net: NetName=Net_K2_5 Pin=_K2-5
+Added Net: Name=Net_K2_5
+Added Pin To Net: NetName=Net_K2_6 Pin=_K2-6
+Added Net: Name=Net_K2_6
+Added Pin To Net: NetName=Net_K2_7 Pin=_K2-7
+Added Net: Name=Net_K2_7
+Added Pin To Net: NetName=Net_K2_8 Pin=_K2-8
+Added Pin To Net: NetName=Net_K2_8 Pin=R1_K2-1
+Added Net: Name=Net_K2_8
+Added Pin To Net: NetName=Net_K3_2 Pin=_K3-2
+Added Net: Name=Net_K3_2
+Added Pin To Net: NetName=Net_K3_5 Pin=_K3-5
+Added Net: Name=Net_K3_5
+Added Pin To Net: NetName=Net_K3_6 Pin=_K3-6
+Added Net: Name=Net_K3_6
+Added Pin To Net: NetName=Net_K3_7 Pin=_K3-7
+Added Net: Name=Net_K3_7
+Added Pin To Net: NetName=Net_K3_8 Pin=_K3-8
+Added Pin To Net: NetName=Net_K3_8 Pin=R1_K3-1
+Added Net: Name=Net_K3_8
+Added Pin To Net: NetName=Net_K4_2 Pin=_K4-2
+Added Net: Name=Net_K4_2
+Added Pin To Net: NetName=Net_K4_5 Pin=_K4-5
+Added Net: Name=Net_K4_5
+Added Pin To Net: NetName=Net_K4_6 Pin=_K4-6
+Added Net: Name=Net_K4_6
+Added Pin To Net: NetName=Net_K4_7 Pin=_K4-7
+Added Net: Name=Net_K4_7
+Added Pin To Net: NetName=Net_K4_8 Pin=_K4-8
+Added Pin To Net: NetName=Net_K4_8 Pin=R1_K4-1
+Added Net: Name=Net_K4_8
+Added Pin To Net: NetName=Net_K5_2 Pin=_K5-2
+Added Net: Name=Net_K5_2
+Added Pin To Net: NetName=Net_K5_5 Pin=_K5-5
+Added Net: Name=Net_K5_5
+Added Pin To Net: NetName=Net_K5_6 Pin=_K5-6
+Added Net: Name=Net_K5_6
+Added Pin To Net: NetName=Net_K5_7 Pin=_K5-7
+Added Net: Name=Net_K5_7
+Added Pin To Net: NetName=Net_K5_8 Pin=_K5-8
+Added Pin To Net: NetName=Net_K5_8 Pin=R1_K5-1
+Added Net: Name=Net_K5_8
+Added Pin To Net: NetName=Net_K6_4 Pin=_K6-4
+Added Net: Name=Net_K6_4
+Added Pin To Net: NetName=Net_K6_5 Pin=_K6-5
+Added Net: Name=Net_K6_5
+Added Pin To Net: NetName=Net_K6_6 Pin=_K6-6
+Added Net: Name=Net_K6_6
+Added Pin To Net: NetName=Net_K6_7 Pin=_K6-7
+Added Net: Name=Net_K6_7
+Added Pin To Net: NetName=Net_K6_8 Pin=_K6-8
+Added Pin To Net: NetName=Net_K6_8 Pin=R1_K6-1
+Added Net: Name=Net_K6_8
+Added Pin To Net: NetName=Net_K7_4 Pin=_K7-4
+Added Net: Name=Net_K7_4
+Added Pin To Net: NetName=Net_K7_5 Pin=_K7-5
+Added Net: Name=Net_K7_5
+Added Pin To Net: NetName=Net_K7_6 Pin=_K7-6
+Added Net: Name=Net_K7_6
+Added Pin To Net: NetName=Net_K7_7 Pin=_K7-7
+Added Net: Name=Net_K7_7
+Added Pin To Net: NetName=Net_K7_8 Pin=_K7-8
+Added Pin To Net: NetName=Net_K7_8 Pin=R1_K7-1
+Added Net: Name=Net_K7_8
+Added Pin To Net: NetName=Net_K8_5 Pin=_K8-5
+Added Net: Name=Net_K8_5
+Added Pin To Net: NetName=Net_K8_6 Pin=_K8-6
+Added Net: Name=Net_K8_6
+Added Pin To Net: NetName=Net_K8_7 Pin=_K8-7
+Added Net: Name=Net_K8_7
+Added Pin To Net: NetName=Net_K8_8 Pin=_K8-8
+Added Pin To Net: NetName=Net_K8_8 Pin=R1_K8-1
+Added Net: Name=Net_K8_8
+Added Pin To Net: NetName=Net_K9_2 Pin=_K9-2
+Added Net: Name=Net_K9_2
+Added Pin To Net: NetName=Net_K9_7 Pin=_K9-7
+Added Net: Name=Net_K9_7
+Added Pin To Net: NetName=Net_K9_8 Pin=_K9-8
+Added Pin To Net: NetName=Net_K9_8 Pin=R1_K9-1
+Added Net: Name=Net_K9_8
+Added Pin To Net: NetName=Net_K10_2 Pin=_K10-2
+Added Net: Name=Net_K10_2
+Added Pin To Net: NetName=Net_K10_7 Pin=_K10-7
+Added Net: Name=Net_K10_7
+Added Pin To Net: NetName=Net_K10_8 Pin=_K10-8
+Added Pin To Net: NetName=Net_K10_8 Pin=R1_K10-1
+Added Net: Name=Net_K10_8
+Added Pin To Net: NetName=Net_K11_2 Pin=_K11-2
+Added Net: Name=Net_K11_2
+Added Pin To Net: NetName=Net_K11_5 Pin=_K11-5
+Added Net: Name=Net_K11_5
+Added Pin To Net: NetName=Net_K11_6 Pin=_K11-6
+Added Net: Name=Net_K11_6
+Added Pin To Net: NetName=Net_K11_7 Pin=_K11-7
+Added Net: Name=Net_K11_7
+Added Pin To Net: NetName=Net_K11_8 Pin=_K11-8
+Added Pin To Net: NetName=Net_K11_8 Pin=R1_K11-1
+Added Net: Name=Net_K11_8
+Added Pin To Net: NetName=Net_K12_2 Pin=_K12-2
+Added Net: Name=Net_K12_2
+Added Pin To Net: NetName=Net_K12_5 Pin=_K12-5
+Added Net: Name=Net_K12_5
+Added Pin To Net: NetName=Net_K12_6 Pin=_K12-6
+Added Net: Name=Net_K12_6
+Added Pin To Net: NetName=Net_K12_7 Pin=_K12-7
+Added Net: Name=Net_K12_7
+Added Pin To Net: NetName=Net_K12_8 Pin=_K12-8
+Added Pin To Net: NetName=Net_K12_8 Pin=R1_K12-1
+Added Net: Name=Net_K12_8
+Added Pin To Net: NetName=Net_K13_2 Pin=_K13-2
+Added Net: Name=Net_K13_2
+Added Pin To Net: NetName=Net_K13_7 Pin=_K13-7
+Added Net: Name=Net_K13_7
+Added Pin To Net: NetName=Net_K13_8 Pin=_K13-8
+Added Pin To Net: NetName=Net_K13_8 Pin=R1_K13-1
+Added Net: Name=Net_K13_8
+Added Pin To Net: NetName=Net_K14_2 Pin=_K14-2
+Added Net: Name=Net_K14_2
+Added Pin To Net: NetName=Net_K14_7 Pin=_K14-7
+Added Net: Name=Net_K14_7
+Added Pin To Net: NetName=Net_K14_8 Pin=_K14-8
+Added Pin To Net: NetName=Net_K14_8 Pin=R1_K14-1
+Added Net: Name=Net_K14_8
+Added Pin To Net: NetName=Net_K15_2 Pin=_K15-2
+Added Net: Name=Net_K15_2
+Added Pin To Net: NetName=Net_K15_5 Pin=_K15-5
+Added Net: Name=Net_K15_5
+Added Pin To Net: NetName=Net_K15_6 Pin=_K15-6
+Added Net: Name=Net_K15_6
+Added Pin To Net: NetName=Net_K15_7 Pin=_K15-7
+Added Net: Name=Net_K15_7
+Added Pin To Net: NetName=Net_K15_8 Pin=_K15-8
+Added Pin To Net: NetName=Net_K15_8 Pin=R1_K15-1
+Added Net: Name=Net_K15_8
+Added Pin To Net: NetName=Net_K16_2 Pin=_K16-2
+Added Net: Name=Net_K16_2
+Added Pin To Net: NetName=Net_K16_5 Pin=_K16-5
+Added Net: Name=Net_K16_5
+Added Pin To Net: NetName=Net_K16_6 Pin=_K16-6
+Added Net: Name=Net_K16_6
+Added Pin To Net: NetName=Net_K16_7 Pin=_K16-7
+Added Net: Name=Net_K16_7
+Added Pin To Net: NetName=Net_K16_8 Pin=_K16-8
+Added Pin To Net: NetName=Net_K16_8 Pin=R1_K16-1
+Added Net: Name=Net_K16_8
+Added Pin To Net: NetName=Net_K17_2 Pin=_K17-2
+Added Net: Name=Net_K17_2
+Added Pin To Net: NetName=Net_K17_7 Pin=_K17-7
+Added Net: Name=Net_K17_7
+Added Pin To Net: NetName=Net_K17_8 Pin=_K17-8
+Added Pin To Net: NetName=Net_K17_8 Pin=R1_K17-1
+Added Net: Name=Net_K17_8
+Added Pin To Net: NetName=Net_K18_2 Pin=_K18-2
+Added Net: Name=Net_K18_2
+Added Pin To Net: NetName=Net_K18_7 Pin=_K18-7
+Added Net: Name=Net_K18_7
+Added Pin To Net: NetName=Net_K18_8 Pin=_K18-8
+Added Pin To Net: NetName=Net_K18_8 Pin=R1_K18-1
+Added Net: Name=Net_K18_8
+Added Pin To Net: NetName=Net_K19_2 Pin=_K19-2
+Added Net: Name=Net_K19_2
+Added Pin To Net: NetName=Net_K19_7 Pin=_K19-7
+Added Net: Name=Net_K19_7
+Added Pin To Net: NetName=Net_K19_8 Pin=_K19-8
+Added Pin To Net: NetName=Net_K19_8 Pin=R1_K19-1
+Added Net: Name=Net_K19_8
+Added Pin To Net: NetName=Net_K20_2 Pin=_K20-2
+Added Net: Name=Net_K20_2
+Added Pin To Net: NetName=Net_K20_7 Pin=_K20-7
+Added Net: Name=Net_K20_7
+Added Pin To Net: NetName=Net_K20_8 Pin=_K20-8
+Added Pin To Net: NetName=Net_K20_8 Pin=R1_K20-1
+Added Net: Name=Net_K20_8
+Added Pin To Net: NetName=Net_K21_2 Pin=_K21-2
+Added Net: Name=Net_K21_2
+Added Pin To Net: NetName=Net_K21_5 Pin=_K21-5
+Added Net: Name=Net_K21_5
+Added Pin To Net: NetName=Net_K21_6 Pin=_K21-6
+Added Net: Name=Net_K21_6
+Added Pin To Net: NetName=Net_K21_7 Pin=_K21-7
+Added Net: Name=Net_K21_7
+Added Pin To Net: NetName=Net_K21_8 Pin=_K21-8
+Added Pin To Net: NetName=Net_K21_8 Pin=R1_K21-1
+Added Net: Name=Net_K21_8
+Added Pin To Net: NetName=Net_K22_2 Pin=_K22-2
+Added Net: Name=Net_K22_2
+Added Pin To Net: NetName=Net_K22_5 Pin=_K22-5
+Added Net: Name=Net_K22_5
+Added Pin To Net: NetName=Net_K22_6 Pin=_K22-6
+Added Net: Name=Net_K22_6
+Added Pin To Net: NetName=Net_K22_7 Pin=_K22-7
+Added Net: Name=Net_K22_7
+Added Pin To Net: NetName=Net_K22_8 Pin=_K22-8
+Added Pin To Net: NetName=Net_K22_8 Pin=R1_K22-1
+Added Net: Name=Net_K22_8
+Added Pin To Net: NetName=Net_K23_2 Pin=_K23-2
+Added Net: Name=Net_K23_2
+Added Pin To Net: NetName=Net_K23_5 Pin=_K23-5
+Added Net: Name=Net_K23_5
+Added Pin To Net: NetName=Net_K23_6 Pin=_K23-6
+Added Net: Name=Net_K23_6
+Added Pin To Net: NetName=Net_K23_7 Pin=_K23-7
+Added Net: Name=Net_K23_7
+Added Pin To Net: NetName=Net_K23_8 Pin=_K23-8
+Added Pin To Net: NetName=Net_K23_8 Pin=R1_K23-1
+Added Net: Name=Net_K23_8
+Added Pin To Net: NetName=Net_K24_2 Pin=_K24-2
+Added Net: Name=Net_K24_2
+Added Pin To Net: NetName=Net_K24_5 Pin=_K24-5
+Added Net: Name=Net_K24_5
+Added Pin To Net: NetName=Net_K24_6 Pin=_K24-6
+Added Net: Name=Net_K24_6
+Added Pin To Net: NetName=Net_K24_7 Pin=_K24-7
+Added Net: Name=Net_K24_7
+Added Pin To Net: NetName=Net_K24_8 Pin=_K24-8
+Added Pin To Net: NetName=Net_K24_8 Pin=R1_K24-1
+Added Net: Name=Net_K24_8
+Added Pin To Net: NetName=Net_K25_5 Pin=_K25-5
+Added Net: Name=Net_K25_5
+Added Pin To Net: NetName=Net_K25_6 Pin=_K25-6
+Added Net: Name=Net_K25_6
+Added Pin To Net: NetName=Net_K25_7 Pin=_K25-7
+Added Net: Name=Net_K25_7
+Added Pin To Net: NetName=Net_K25_8 Pin=_K25-8
+Added Pin To Net: NetName=Net_K25_8 Pin=R1_K25-1
+Added Net: Name=Net_K25_8
+Added Pin To Net: NetName=Net_K26_4 Pin=_K26-4
+Added Net: Name=Net_K26_4
+Added Pin To Net: NetName=Net_K26_5 Pin=_K26-5
+Added Net: Name=Net_K26_5
+Added Pin To Net: NetName=Net_K26_6 Pin=_K26-6
+Added Net: Name=Net_K26_6
+Added Pin To Net: NetName=Net_K26_7 Pin=_K26-7
+Added Net: Name=Net_K26_7
+Added Pin To Net: NetName=Net_K26_8 Pin=_K26-8
+Added Pin To Net: NetName=Net_K26_8 Pin=R1_K26-1
+Added Net: Name=Net_K26_8
+Added Pin To Net: NetName=Net_K27_5 Pin=_K27-5
+Added Net: Name=Net_K27_5
+Added Pin To Net: NetName=Net_K27_6 Pin=_K27-6
+Added Net: Name=Net_K27_6
+Added Pin To Net: NetName=Net_K27_7 Pin=_K27-7
+Added Net: Name=Net_K27_7
+Added Pin To Net: NetName=Net_K27_8 Pin=_K27-8
+Added Pin To Net: NetName=Net_K27_8 Pin=R1_K27-1
+Added Net: Name=Net_K27_8
+Added Pin To Net: NetName=Net_K28_5 Pin=_K28-5
+Added Net: Name=Net_K28_5
+Added Pin To Net: NetName=Net_K28_6 Pin=_K28-6
+Added Net: Name=Net_K28_6
+Added Pin To Net: NetName=Net_K28_7 Pin=_K28-7
+Added Net: Name=Net_K28_7
+Added Pin To Net: NetName=Net_K28_8 Pin=_K28-8
+Added Pin To Net: NetName=Net_K28_8 Pin=R1_K28-1
+Added Net: Name=Net_K28_8
+Added Pin To Net: NetName=Net_K29_5 Pin=_K29-5
+Added Net: Name=Net_K29_5
+Added Pin To Net: NetName=Net_K29_6 Pin=_K29-6
+Added Net: Name=Net_K29_6
+Added Pin To Net: NetName=Net_K29_7 Pin=_K29-7
+Added Net: Name=Net_K29_7
+Added Pin To Net: NetName=Net_K29_8 Pin=_K29-8
+Added Pin To Net: NetName=Net_K29_8 Pin=R1_K29-1
+Added Net: Name=Net_K29_8
+Added Pin To Net: NetName=Net_K30_5 Pin=_K30-5
+Added Net: Name=Net_K30_5
+Added Pin To Net: NetName=Net_K30_6 Pin=_K30-6
+Added Net: Name=Net_K30_6
+Added Pin To Net: NetName=Net_K30_7 Pin=_K30-7
+Added Net: Name=Net_K30_7
+Added Pin To Net: NetName=Net_K30_8 Pin=_K30-8
+Added Pin To Net: NetName=Net_K30_8 Pin=R1_K30-1
+Added Net: Name=Net_K30_8
+Added Pin To Net: NetName=Net_K31_5 Pin=_K31-5
+Added Net: Name=Net_K31_5
+Added Pin To Net: NetName=Net_K31_6 Pin=_K31-6
+Added Net: Name=Net_K31_6
+Added Pin To Net: NetName=Net_K31_7 Pin=_K31-7
+Added Net: Name=Net_K31_7
+Added Pin To Net: NetName=Net_K31_8 Pin=_K31-8
+Added Pin To Net: NetName=Net_K31_8 Pin=R1_K31-1
+Added Net: Name=Net_K31_8
+Added Pin To Net: NetName=Net_K32_5 Pin=_K32-5
+Added Net: Name=Net_K32_5
+Added Pin To Net: NetName=Net_K32_6 Pin=_K32-6
+Added Net: Name=Net_K32_6
+Added Pin To Net: NetName=Net_K32_7 Pin=_K32-7
+Added Net: Name=Net_K32_7
+Added Pin To Net: NetName=Net_K32_8 Pin=_K32-8
+Added Pin To Net: NetName=Net_K32_8 Pin=R1_K32-1
+Added Net: Name=Net_K32_8
+Added Pin To Net: NetName=Net_K33_5 Pin=_K33-5
+Added Net: Name=Net_K33_5
+Added Pin To Net: NetName=Net_K33_6 Pin=_K33-6
+Added Net: Name=Net_K33_6
+Added Pin To Net: NetName=Net_K33_7 Pin=_K33-7
+Added Net: Name=Net_K33_7
+Added Pin To Net: NetName=Net_K33_8 Pin=_K33-8
+Added Pin To Net: NetName=Net_K33_8 Pin=R1_K33-1
+Added Net: Name=Net_K33_8
+Added Pin To Net: NetName=Net_K34_5 Pin=_K34-5
+Added Net: Name=Net_K34_5
+Added Pin To Net: NetName=Net_K34_6 Pin=_K34-6
+Added Net: Name=Net_K34_6
+Added Pin To Net: NetName=Net_K34_7 Pin=_K34-7
+Added Net: Name=Net_K34_7
+Added Pin To Net: NetName=Net_K34_8 Pin=_K34-8
+Added Pin To Net: NetName=Net_K34_8 Pin=R1_K34-1
+Added Net: Name=Net_K34_8
+Added Pin To Net: NetName=Net_K35_5 Pin=_K35-5
+Added Net: Name=Net_K35_5
+Added Pin To Net: NetName=Net_K35_6 Pin=_K35-6
+Added Net: Name=Net_K35_6
+Added Pin To Net: NetName=Net_K35_7 Pin=_K35-7
+Added Net: Name=Net_K35_7
+Added Pin To Net: NetName=Net_K35_8 Pin=_K35-8
+Added Pin To Net: NetName=Net_K35_8 Pin=R1_K35-1
+Added Net: Name=Net_K35_8
+Added Pin To Net: NetName=Net_K36_5 Pin=_K36-5
+Added Net: Name=Net_K36_5
+Added Pin To Net: NetName=Net_K36_6 Pin=_K36-6
+Added Net: Name=Net_K36_6
+Added Pin To Net: NetName=Net_K36_7 Pin=_K36-7
+Added Net: Name=Net_K36_7
+Added Pin To Net: NetName=Net_K36_8 Pin=_K36-8
+Added Pin To Net: NetName=Net_K36_8 Pin=R1_K36-1
+Added Net: Name=Net_K36_8
+Added Pin To Net: NetName=Net_K37_5 Pin=_K37-5
+Added Net: Name=Net_K37_5
+Added Pin To Net: NetName=Net_K37_6 Pin=_K37-6
+Added Net: Name=Net_K37_6
+Added Pin To Net: NetName=Net_K37_7 Pin=_K37-7
+Added Net: Name=Net_K37_7
+Added Pin To Net: NetName=Net_K37_8 Pin=_K37-8
+Added Pin To Net: NetName=Net_K37_8 Pin=R1_K37-1
+Added Net: Name=Net_K37_8
+Added Pin To Net: NetName=Net_K38_4 Pin=_K38-4
+Added Net: Name=Net_K38_4
+Added Pin To Net: NetName=Net_K38_5 Pin=_K38-5
+Added Net: Name=Net_K38_5
+Added Pin To Net: NetName=Net_K38_6 Pin=_K38-6
+Added Net: Name=Net_K38_6
+Added Pin To Net: NetName=Net_K38_7 Pin=_K38-7
+Added Net: Name=Net_K38_7
+Added Pin To Net: NetName=Net_K38_8 Pin=_K38-8
+Added Pin To Net: NetName=Net_K38_8 Pin=R1_K38-1
+Added Net: Name=Net_K38_8
+Added Pin To Net: NetName=Net_K39_5 Pin=_K39-5
+Added Net: Name=Net_K39_5
+Added Pin To Net: NetName=Net_K39_6 Pin=_K39-6
+Added Net: Name=Net_K39_6
+Added Pin To Net: NetName=Net_K39_7 Pin=_K39-7
+Added Net: Name=Net_K39_7
+Added Pin To Net: NetName=Net_K39_8 Pin=_K39-8
+Added Pin To Net: NetName=Net_K39_8 Pin=R1_K39-1
+Added Net: Name=Net_K39_8
+Added Pin To Net: NetName=Net_K40_5 Pin=_K40-5
+Added Net: Name=Net_K40_5
+Added Pin To Net: NetName=Net_K40_6 Pin=_K40-6
+Added Net: Name=Net_K40_6
+Added Pin To Net: NetName=Net_K40_7 Pin=_K40-7
+Added Net: Name=Net_K40_7
+Added Pin To Net: NetName=Net_K40_8 Pin=_K40-8
+Added Pin To Net: NetName=Net_K40_8 Pin=R1_K40-1
+Added Net: Name=Net_K40_8
+Added Pin To Net: NetName=Net_K41_8 Pin=_K41-8
+Added Pin To Net: NetName=Net_K41_8 Pin=R1_K41-1
+Added Net: Name=Net_K41_8
+Added Pin To Net: NetName=Net_K42_8 Pin=_K42-8
+Added Pin To Net: NetName=Net_K42_8 Pin=R1_K42-1
+Added Net: Name=Net_K42_8
+Added Pin To Net: NetName=Net_K43_5 Pin=_K43-5
+Added Net: Name=Net_K43_5
+Added Pin To Net: NetName=Net_K43_6 Pin=_K43-6
+Added Net: Name=Net_K43_6
+Added Pin To Net: NetName=Net_K43_7 Pin=_K43-7
+Added Net: Name=Net_K43_7
+Added Pin To Net: NetName=Net_K43_8 Pin=_K43-8
+Added Pin To Net: NetName=Net_K43_8 Pin=R1_K43-1
+Added Net: Name=Net_K43_8
+Added Pin To Net: NetName=NetR2_K1_2 Pin=R2_K1-2
+Added Pin To Net: NetName=NetR2_K1_2 Pin=VD_K1-1
+Added Net: Name=NetR2_K1_2
+Added Pin To Net: NetName=NetR2_K2_2 Pin=R2_K2-2
+Added Pin To Net: NetName=NetR2_K2_2 Pin=VD_K2-1
+Added Net: Name=NetR2_K2_2
+Added Pin To Net: NetName=NetR2_K3_2 Pin=R2_K3-2
+Added Pin To Net: NetName=NetR2_K3_2 Pin=VD_K3-1
+Added Net: Name=NetR2_K3_2
+Added Pin To Net: NetName=NetR2_K4_2 Pin=R2_K4-2
+Added Pin To Net: NetName=NetR2_K4_2 Pin=VD_K4-1
+Added Net: Name=NetR2_K4_2
+Added Pin To Net: NetName=NetR2_K5_2 Pin=R2_K5-2
+Added Pin To Net: NetName=NetR2_K5_2 Pin=VD_K5-1
+Added Net: Name=NetR2_K5_2
+Added Pin To Net: NetName=NetR2_K6_2 Pin=R2_K6-2
+Added Pin To Net: NetName=NetR2_K6_2 Pin=VD_K6-1
+Added Net: Name=NetR2_K6_2
+Added Pin To Net: NetName=NetR2_K7_2 Pin=R2_K7-2
+Added Pin To Net: NetName=NetR2_K7_2 Pin=VD_K7-1
+Added Net: Name=NetR2_K7_2
+Added Pin To Net: NetName=NetR2_K8_2 Pin=R2_K8-2
+Added Pin To Net: NetName=NetR2_K8_2 Pin=VD_K8-1
+Added Net: Name=NetR2_K8_2
+Added Pin To Net: NetName=NetR2_K9_2 Pin=R2_K9-2
+Added Pin To Net: NetName=NetR2_K9_2 Pin=VD_K9-1
+Added Net: Name=NetR2_K9_2
+Added Pin To Net: NetName=NetR2_K10_2 Pin=R2_K10-2
+Added Pin To Net: NetName=NetR2_K10_2 Pin=VD_K10-1
+Added Net: Name=NetR2_K10_2
+Added Pin To Net: NetName=NetR2_K11_2 Pin=R2_K11-2
+Added Pin To Net: NetName=NetR2_K11_2 Pin=VD_K11-1
+Added Net: Name=NetR2_K11_2
+Added Pin To Net: NetName=NetR2_K12_2 Pin=R2_K12-2
+Added Pin To Net: NetName=NetR2_K12_2 Pin=VD_K12-1
+Added Net: Name=NetR2_K12_2
+Added Pin To Net: NetName=NetR2_K13_2 Pin=R2_K13-2
+Added Pin To Net: NetName=NetR2_K13_2 Pin=VD_K13-1
+Added Net: Name=NetR2_K13_2
+Added Pin To Net: NetName=NetR2_K14_2 Pin=R2_K14-2
+Added Pin To Net: NetName=NetR2_K14_2 Pin=VD_K14-1
+Added Net: Name=NetR2_K14_2
+Added Pin To Net: NetName=NetR2_K15_2 Pin=R2_K15-2
+Added Pin To Net: NetName=NetR2_K15_2 Pin=VD_K15-1
+Added Net: Name=NetR2_K15_2
+Added Pin To Net: NetName=NetR2_K16_2 Pin=R2_K16-2
+Added Pin To Net: NetName=NetR2_K16_2 Pin=VD_K16-1
+Added Net: Name=NetR2_K16_2
+Added Pin To Net: NetName=NetR2_K17_2 Pin=R2_K17-2
+Added Pin To Net: NetName=NetR2_K17_2 Pin=VD_K17-1
+Added Net: Name=NetR2_K17_2
+Added Pin To Net: NetName=NetR2_K18_2 Pin=R2_K18-2
+Added Pin To Net: NetName=NetR2_K18_2 Pin=VD_K18-1
+Added Net: Name=NetR2_K18_2
+Added Pin To Net: NetName=NetR2_K19_2 Pin=R2_K19-2
+Added Pin To Net: NetName=NetR2_K19_2 Pin=VD_K19-1
+Added Net: Name=NetR2_K19_2
+Added Pin To Net: NetName=NetR2_K20_2 Pin=R2_K20-2
+Added Pin To Net: NetName=NetR2_K20_2 Pin=VD_K20-1
+Added Net: Name=NetR2_K20_2
+Added Pin To Net: NetName=NetR2_K21_2 Pin=R2_K21-2
+Added Pin To Net: NetName=NetR2_K21_2 Pin=VD_K21-1
+Added Net: Name=NetR2_K21_2
+Added Pin To Net: NetName=NetR2_K22_2 Pin=R2_K22-2
+Added Pin To Net: NetName=NetR2_K22_2 Pin=VD_K22-1
+Added Net: Name=NetR2_K22_2
+Added Pin To Net: NetName=NetR2_K23_2 Pin=R2_K23-2
+Added Pin To Net: NetName=NetR2_K23_2 Pin=VD_K23-1
+Added Net: Name=NetR2_K23_2
+Added Pin To Net: NetName=NetR2_K24_2 Pin=R2_K24-2
+Added Pin To Net: NetName=NetR2_K24_2 Pin=VD_K24-1
+Added Net: Name=NetR2_K24_2
+Added Pin To Net: NetName=NetR2_K25_2 Pin=R2_K25-2
+Added Pin To Net: NetName=NetR2_K25_2 Pin=VD_K25-1
+Added Net: Name=NetR2_K25_2
+Added Pin To Net: NetName=NetR2_K26_2 Pin=R2_K26-2
+Added Pin To Net: NetName=NetR2_K26_2 Pin=VD_K26-1
+Added Net: Name=NetR2_K26_2
+Added Pin To Net: NetName=NetR2_K27_2 Pin=R2_K27-2
+Added Pin To Net: NetName=NetR2_K27_2 Pin=VD_K27-1
+Added Net: Name=NetR2_K27_2
+Added Pin To Net: NetName=NetR2_K28_2 Pin=R2_K28-2
+Added Pin To Net: NetName=NetR2_K28_2 Pin=VD_K28-1
+Added Net: Name=NetR2_K28_2
+Added Pin To Net: NetName=NetR2_K29_2 Pin=R2_K29-2
+Added Pin To Net: NetName=NetR2_K29_2 Pin=VD_K29-1
+Added Net: Name=NetR2_K29_2
+Added Pin To Net: NetName=NetR2_K30_2 Pin=R2_K30-2
+Added Pin To Net: NetName=NetR2_K30_2 Pin=VD_K30-1
+Added Net: Name=NetR2_K30_2
+Added Pin To Net: NetName=NetR2_K31_2 Pin=R2_K31-2
+Added Pin To Net: NetName=NetR2_K31_2 Pin=VD_K31-1
+Added Net: Name=NetR2_K31_2
+Added Pin To Net: NetName=NetR2_K32_2 Pin=R2_K32-2
+Added Pin To Net: NetName=NetR2_K32_2 Pin=VD_K32-1
+Added Net: Name=NetR2_K32_2
+Added Pin To Net: NetName=NetR2_K33_2 Pin=R2_K33-2
+Added Pin To Net: NetName=NetR2_K33_2 Pin=VD_K33-1
+Added Net: Name=NetR2_K33_2
+Added Pin To Net: NetName=NetR2_K34_2 Pin=R2_K34-2
+Added Pin To Net: NetName=NetR2_K34_2 Pin=VD_K34-1
+Added Net: Name=NetR2_K34_2
+Added Pin To Net: NetName=NetR2_K35_2 Pin=R2_K35-2
+Added Pin To Net: NetName=NetR2_K35_2 Pin=VD_K35-1
+Added Net: Name=NetR2_K35_2
+Added Pin To Net: NetName=NetR2_K36_2 Pin=R2_K36-2
+Added Pin To Net: NetName=NetR2_K36_2 Pin=VD_K36-1
+Added Net: Name=NetR2_K36_2
+Added Pin To Net: NetName=NetR2_K37_2 Pin=R2_K37-2
+Added Pin To Net: NetName=NetR2_K37_2 Pin=VD_K37-1
+Added Net: Name=NetR2_K37_2
+Added Pin To Net: NetName=NetR2_K38_2 Pin=R2_K38-2
+Added Pin To Net: NetName=NetR2_K38_2 Pin=VD_K38-1
+Added Net: Name=NetR2_K38_2
+Added Pin To Net: NetName=NetR2_K39_2 Pin=R2_K39-2
+Added Pin To Net: NetName=NetR2_K39_2 Pin=VD_K39-1
+Added Net: Name=NetR2_K39_2
+Added Pin To Net: NetName=NetR2_K40_2 Pin=R2_K40-2
+Added Pin To Net: NetName=NetR2_K40_2 Pin=VD_K40-1
+Added Net: Name=NetR2_K40_2
+Added Pin To Net: NetName=NetR2_K41_2 Pin=R2_K41-2
+Added Pin To Net: NetName=NetR2_K41_2 Pin=VD_K41-1
+Added Net: Name=NetR2_K41_2
+Added Pin To Net: NetName=NetR2_K42_2 Pin=R2_K42-2
+Added Pin To Net: NetName=NetR2_K42_2 Pin=VD_K42-1
+Added Net: Name=NetR2_K42_2
+Added Pin To Net: NetName=NetR2_K43_2 Pin=R2_K43-2
+Added Pin To Net: NetName=NetR2_K43_2 Pin=VD_K43-1
+Added Net: Name=NetR2_K43_2
+Added Pin To Net: NetName=OSC_IN Pin=C1-1
+Added Pin To Net: NetName=OSC_IN Pin=R2-1
+Added Pin To Net: NetName=OSC_IN Pin=X2-1
+Added Net: Name=OSC_IN
+Added Pin To Net: NetName=OSC_OUTPUT Pin=C2-1
+Added Pin To Net: NetName=OSC_OUTPUT Pin=R3-2
+Added Pin To Net: NetName=OSC_OUTPUT Pin=X3-1
+Added Net: Name=OSC_OUTPUT
+Added Pin To Net: NetName=OSC_OUT Pin=_K5-4
+Added Pin To Net: NetName=OSC_OUT Pin=_K43-2
+Added Pin To Net: NetName=OSC_OUT Pin=R3-1
+Added Net: Name=OSC_OUT
+Added Pin To Net: NetName=OUT+1 Pin=_K17-4
+Added Pin To Net: NetName=OUT+1 Pin=X4-24
+Added Pin To Net: NetName=OUT+1 Pin=X4-24
+Added Net: Name=OUT+1
+Added Pin To Net: NetName=OUT+2 Pin=_K18-4
+Added Pin To Net: NetName=OUT+2 Pin=X4-21
+Added Pin To Net: NetName=OUT+2 Pin=X4-21
+Added Net: Name=OUT+2
+Added Pin To Net: NetName=OUT+3 Pin=_K19-4
+Added Pin To Net: NetName=OUT+3 Pin=X4-18
+Added Pin To Net: NetName=OUT+3 Pin=X4-18
+Added Net: Name=OUT+3
+Added Pin To Net: NetName=OUT+4 Pin=_K20-4
+Added Pin To Net: NetName=OUT+4 Pin=X4-15
+Added Pin To Net: NetName=OUT+4 Pin=X4-15
+Added Net: Name=OUT+4
+Added Pin To Net: NetName=OUT-1 Pin=_K24-4
+Added Pin To Net: NetName=OUT-1 Pin=X4-22
+Added Pin To Net: NetName=OUT-1 Pin=X4-22
+Added Net: Name=OUT-1
+Added Pin To Net: NetName=OUT-2 Pin=_K23-4
+Added Pin To Net: NetName=OUT-2 Pin=X4-19
+Added Pin To Net: NetName=OUT-2 Pin=X4-19
+Added Net: Name=OUT-2
+Added Pin To Net: NetName=OUT-3 Pin=_K22-4
+Added Pin To Net: NetName=OUT-3 Pin=X4-16
+Added Pin To Net: NetName=OUT-3 Pin=X4-16
+Added Net: Name=OUT-3
+Added Pin To Net: NetName=OUT-4 Pin=_K21-4
+Added Pin To Net: NetName=OUT-4 Pin=X4-13
+Added Pin To Net: NetName=OUT-4 Pin=X4-13
+Added Net: Name=OUT-4
+Added Pin To Net: NetName=OUT_BALUN2 Pin=_K5-3
+Added Net: Name=OUT_BALUN2
+Added Pin To Net: NetName=OUT_OSC/GEN Pin=_K33-2
+Added Pin To Net: NetName=OUT_OSC/GEN Pin=_K43-3
+Added Net: Name=OUT_OSC/GEN
+Added Pin To Net: NetName=OUT Pin=_K33-3
+Added Pin To Net: NetName=OUT Pin=_K34-2
+Added Net: Name=OUT
+Added Pin To Net: NetName=RELE1 Pin=_K9-1
+Added Pin To Net: NetName=RELE1 Pin=_K11-1
+Added Pin To Net: NetName=RELE1 Pin=_K17-1
+Added Pin To Net: NetName=RELE1 Pin=_K24-1
+Added Pin To Net: NetName=RELE1 Pin=R2_K9-1
+Added Pin To Net: NetName=RELE1 Pin=R2_K11-1
+Added Pin To Net: NetName=RELE1 Pin=R2_K17-1
+Added Pin To Net: NetName=RELE1 Pin=R2_K24-1
+Added Net: Name=RELE1
+Added Pin To Net: NetName=RELE2 Pin=_K10-1
+Added Pin To Net: NetName=RELE2 Pin=_K12-1
+Added Pin To Net: NetName=RELE2 Pin=_K18-1
+Added Pin To Net: NetName=RELE2 Pin=_K23-1
+Added Pin To Net: NetName=RELE2 Pin=R2_K10-1
+Added Pin To Net: NetName=RELE2 Pin=R2_K12-1
+Added Pin To Net: NetName=RELE2 Pin=R2_K18-1
+Added Pin To Net: NetName=RELE2 Pin=R2_K23-1
+Added Net: Name=RELE2
+Added Pin To Net: NetName=RELE3 Pin=_K13-1
+Added Pin To Net: NetName=RELE3 Pin=_K16-1
+Added Pin To Net: NetName=RELE3 Pin=_K19-1
+Added Pin To Net: NetName=RELE3 Pin=_K22-1
+Added Pin To Net: NetName=RELE3 Pin=R2_K13-1
+Added Pin To Net: NetName=RELE3 Pin=R2_K16-1
+Added Pin To Net: NetName=RELE3 Pin=R2_K19-1
+Added Pin To Net: NetName=RELE3 Pin=R2_K22-1
+Added Net: Name=RELE3
+Added Pin To Net: NetName=RELE4 Pin=_K14-1
+Added Pin To Net: NetName=RELE4 Pin=_K15-1
+Added Pin To Net: NetName=RELE4 Pin=_K20-1
+Added Pin To Net: NetName=RELE4 Pin=_K21-1
+Added Pin To Net: NetName=RELE4 Pin=R2_K14-1
+Added Pin To Net: NetName=RELE4 Pin=R2_K15-1
+Added Pin To Net: NetName=RELE4 Pin=R2_K20-1
+Added Pin To Net: NetName=RELE4 Pin=R2_K21-1
+Added Net: Name=RELE4
+Added Pin To Net: NetName=RELE5 Pin=_K25-1
+Added Pin To Net: NetName=RELE5 Pin=R2_K25-1
+Added Net: Name=RELE5
+Added Pin To Net: NetName=RELE6 Pin=_K26-1
+Added Pin To Net: NetName=RELE6 Pin=R2_K26-1
+Added Net: Name=RELE6
+Added Pin To Net: NetName=RELE7 Pin=_K27-1
+Added Pin To Net: NetName=RELE7 Pin=R2_K27-1
+Added Net: Name=RELE7
+Added Pin To Net: NetName=RELE8 Pin=_K28-1
+Added Pin To Net: NetName=RELE8 Pin=R2_K28-1
+Added Net: Name=RELE8
+Added Pin To Net: NetName=RELE9 Pin=_K32-1
+Added Pin To Net: NetName=RELE9 Pin=R2_K32-1
+Added Net: Name=RELE9
+Added Pin To Net: NetName=RELE10 Pin=_K31-1
+Added Pin To Net: NetName=RELE10 Pin=R2_K31-1
+Added Net: Name=RELE10
+Added Pin To Net: NetName=RELE11 Pin=_K30-1
+Added Pin To Net: NetName=RELE11 Pin=R2_K30-1
+Added Net: Name=RELE11
+Added Pin To Net: NetName=RELE12 Pin=_K29-1
+Added Pin To Net: NetName=RELE12 Pin=R2_K29-1
+Added Net: Name=RELE12
+Added Pin To Net: NetName=RELE13 Pin=_K33-1
+Added Pin To Net: NetName=RELE13 Pin=R2_K33-1
+Added Net: Name=RELE13
+Added Pin To Net: NetName=RELE14 Pin=_K34-1
+Added Pin To Net: NetName=RELE14 Pin=R2_K34-1
+Added Net: Name=RELE14
+Added Pin To Net: NetName=RELE15 Pin=_K35-1
+Added Pin To Net: NetName=RELE15 Pin=R2_K35-1
+Added Net: Name=RELE15
+Added Pin To Net: NetName=RELE16 Pin=_K36-1
+Added Pin To Net: NetName=RELE16 Pin=R2_K36-1
+Added Net: Name=RELE16
+Added Pin To Net: NetName=RELE17 Pin=_K40-1
+Added Pin To Net: NetName=RELE17 Pin=R2_K40-1
+Added Net: Name=RELE17
+Added Pin To Net: NetName=RELE18 Pin=_K39-1
+Added Pin To Net: NetName=RELE18 Pin=R2_K39-1
+Added Net: Name=RELE18
+Added Pin To Net: NetName=RELE19 Pin=_K38-1
+Added Pin To Net: NetName=RELE19 Pin=R2_K38-1
+Added Net: Name=RELE19
+Added Pin To Net: NetName=RELE20 Pin=_K37-1
+Added Pin To Net: NetName=RELE20 Pin=R2_K37-1
+Added Net: Name=RELE20
+Added Pin To Net: NetName=RELE21 Pin=_K41-1
+Added Pin To Net: NetName=RELE21 Pin=R2_K41-1
+Added Net: Name=RELE21
+Added Pin To Net: NetName=RELE22 Pin=_K42-1
+Added Pin To Net: NetName=RELE22 Pin=R2_K42-1
+Added Net: Name=RELE22
+Added Pin To Net: NetName=RELE23 Pin=_K43-1
+Added Pin To Net: NetName=RELE23 Pin=R2_K43-1
+Added Net: Name=RELE23
+Added Pin To Net: NetName=RELE24 Pin=_K8-1
+Added Pin To Net: NetName=RELE24 Pin=R2_K8-1
+Added Net: Name=RELE24
+Added Pin To Net: NetName=RELE25 Pin=_K7-1
+Added Pin To Net: NetName=RELE25 Pin=R2_K7-1
+Added Net: Name=RELE25
+Added Pin To Net: NetName=RELE26 Pin=_K6-1
+Added Pin To Net: NetName=RELE26 Pin=R2_K6-1
+Added Net: Name=RELE26
+Added Pin To Net: NetName=RELE27 Pin=_K5-1
+Added Pin To Net: NetName=RELE27 Pin=R2_K5-1
+Added Net: Name=RELE27
+Added Pin To Net: NetName=RELE28 Pin=_K3-1
+Added Pin To Net: NetName=RELE28 Pin=_K4-1
+Added Pin To Net: NetName=RELE28 Pin=R2_K3-1
+Added Pin To Net: NetName=RELE28 Pin=R2_K4-1
+Added Net: Name=RELE28
+Added Pin To Net: NetName=RELE29 Pin=_K1-1
+Added Pin To Net: NetName=RELE29 Pin=_K2-1
+Added Pin To Net: NetName=RELE29 Pin=R2_K1-1
+Added Pin To Net: NetName=RELE29 Pin=R2_K2-1
+Added Net: Name=RELE29
+Added Pin To Net: NetName=SENSE+ Pin=_K1-3
+Added Pin To Net: NetName=SENSE+ Pin=_K4-3
+Added Pin To Net: NetName=SENSE+ Pin=X7-1
+Added Net: Name=SENSE+
+Added Pin To Net: NetName=SENSE- Pin=_K2-3
+Added Pin To Net: NetName=SENSE- Pin=_K3-3
+Added Pin To Net: NetName=SENSE- Pin=X8-1
+Added Net: Name=SENSE-
+Added Pin To Net: NetName=TOGNDIN2 Pin=_K7-3
+Added Net: Name=TOGNDIN2
+Added Pin To Net: NetName=TOGNDIN Pin=_K29-3
+Added Pin To Net: NetName=TOGNDIN Pin=_K31-2
+Added Net: Name=TOGNDIN
+Added Pin To Net: NetName=TOGNDOUT2 Pin=_K6-3
+Added Net: Name=TOGNDOUT2
+Added Pin To Net: NetName=TOGNDOUT Pin=_K37-3
+Added Pin To Net: NetName=TOGNDOUT Pin=_K40-2
+Added Net: Name=TOGNDOUT
+Added Pin To Net: NetName=TOMEASIN+ Pin=_K27-2
+Added Pin To Net: NetName=TOMEASIN+ Pin=_K32-4
+Added Net: Name=TOMEASIN+
+Added Pin To Net: NetName=TOMEASIN- Pin=_K28-2
+Added Pin To Net: NetName=TOMEASIN- Pin=_K31-4
+Added Net: Name=TOMEASIN-
+Added Pin To Net: NetName=TOMEASOUT+ Pin=_K34-4
+Added Pin To Net: NetName=TOMEASOUT+ Pin=_K36-2
+Added Net: Name=TOMEASOUT+
+Added Pin To Net: NetName=TOMEASOUT- Pin=_K39-2
+Added Pin To Net: NetName=TOMEASOUT- Pin=_K40-4
+Added Net: Name=TOMEASOUT-
+Added Pin To Net: NetName=V/A+ Pin=_K41-3
+Added Pin To Net: NetName=V/A+ Pin=X9-1
+Added Net: Name=V/A+
+Added Class: Name=K1
+Added Class: Name=K2
+Added Class: Name=K3
+Added Class: Name=K4
+Added Class: Name=K5
+Added Class: Name=K6
+Added Class: Name=K7
+Added Class: Name=K8
+Added Class: Name=K9
+Added Class: Name=K10
+Added Class: Name=K11
+Added Class: Name=K12
+Added Class: Name=K13
+Added Class: Name=K14
+Added Class: Name=K15
+Added Class: Name=K16
+Added Class: Name=K17
+Added Class: Name=K18
+Added Class: Name=K19
+Added Class: Name=K20
+Added Class: Name=K21
+Added Class: Name=K22
+Added Class: Name=K23
+Added Class: Name=K24
+Added Class: Name=K25
+Added Class: Name=K26
+Added Class: Name=K27
+Added Class: Name=K28
+Added Class: Name=K29
+Added Class: Name=K30
+Added Class: Name=K31
+Added Class: Name=K32
+Added Class: Name=K33
+Added Class: Name=K34
+Added Class: Name=K35
+Added Class: Name=K36
+Added Class: Name=K37
+Added Class: Name=K38
+Added Class: Name=K39
+Added Class: Name=K40
+Added Class: Name=K41
+Added Class: Name=K42
+Added Class: Name=K43
+Added Class: Name=Scheme_main
+Added Class: Name=BLOCK RELE

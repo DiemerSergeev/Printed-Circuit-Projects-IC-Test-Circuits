@@ -1,0 +1,4 @@
+Remove Pin from Net: Failed to remove Pin
+Removed Pin From Net: NetName=-LCR_OUT Pin=_K33-5
+Added Pin To Net: NetName=-LCR_OUT Pin=_K33-2
+Added Pin To Net: NetName=GND Pin=_K33-5

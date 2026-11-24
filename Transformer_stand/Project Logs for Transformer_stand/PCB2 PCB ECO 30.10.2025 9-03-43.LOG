@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=OUT_OSC/GEN Pin=_K29-3
+Removed Pin From Net: NetName=OUT Pin=_K29-4
+Added Pin To Net: NetName=OUT Pin=_K29-3
+Added Pin To Net: NetName=OUT_OSC/GEN Pin=_K29-4

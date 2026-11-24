@@ -1,0 +1,45 @@
+Added Component: Designator=D1(GMT130-V1.0)
+Added Component: Designator=R4(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=X12(BH-12 (IDC-12))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "Вилка"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Specification"; Value = "Вилка PLD2-2 *"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Typ"; Value = "PLD2-2"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=+3.3V_EXT Pin=D1-2
+Added Pin To Net: NetName=SCL_EXT Pin=D1-3
+Added Pin To Net: NetName=SDA_EXT Pin=D1-4
+Added Pin To Net: NetName=nRST_LCD Pin=D1-5
+Added Pin To Net: NetName=DC_LCD Pin=D1-6
+Added Pin To Net: NetName=BL_LCD Pin=D1-7
+Added Pin To Net: NetName=GND_EXT Pin=R4-1
+Added Pin To Net: NetName=NetD1_1 Pin=R4-2
+Added Pin To Net: NetName=BL_LCD Pin=X12-1
+Added Pin To Net: NetName=BTN1_EXT Pin=X12-2
+Added Pin To Net: NetName=+3.3V_EXT Pin=X12-3
+Added Pin To Net: NetName=BTN2_EXT Pin=X12-4
+Added Pin To Net: NetName=DC_LCD Pin=X12-5
+Added Pin To Net: NetName=GND_EXT Pin=X12-6
+Added Pin To Net: NetName=SCK_LCD Pin=X12-7
+Added Pin To Net: NetName=nCS_LCD Pin=X12-8
+Added Pin To Net: NetName=nRST_LCD Pin=X12-9
+Added Pin To Net: NetName=DI_LCD Pin=X12-10
+Added Pin To Net: NetName=SCL_EXT Pin=X12-11
+Added Pin To Net: NetName=SDA_EXT Pin=X12-12

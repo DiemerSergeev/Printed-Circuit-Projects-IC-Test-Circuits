@@ -1,0 +1,25 @@
+Removed Pin From Net: NetName=+12V_EXT Pin=KP1-1
+Removed Pin From Net: NetName=+12V Pin=KP2-1
+Removed Pin From Net: NetName=-12V Pin=KP3-1
+Removed Pin From Net: NetName=GND_EXT Pin=KP4-1
+Removed Pin From Net: NetName=DGND Pin=KP5-1
+Removed Member From Class: ClassName=PORTS_CONNECTORS Member=KP1
+Removed Member From Class: ClassName=PORTS_CONNECTORS Member=KP2
+Removed Member From Class: ClassName=PORTS_CONNECTORS Member=KP3
+Removed Member From Class: ClassName=PORTS_CONNECTORS Member=KP4
+Removed Member From Class: ClassName=PORTS_CONNECTORS Member=KP5
+Added Component: Designator=X15(VIA)
+Added Component: Designator=X16(VIA)
+Added Component: Designator=X17(VIA)
+Added Component: Designator=X18(VIA)
+Added Component: Designator=X19(VIA)
+Added Pin To Net: NetName=+12V_EXT Pin=X15-1
+Added Pin To Net: NetName=+12V Pin=X16-1
+Added Pin To Net: NetName=-12V Pin=X17-1
+Added Pin To Net: NetName=GND_EXT Pin=X18-1
+Added Pin To Net: NetName=DGND Pin=X19-1
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X15 VIA PBS
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X16 VIA PBS
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X17 VIA PBS
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X18 VIA PBS
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X19 VIA PBS

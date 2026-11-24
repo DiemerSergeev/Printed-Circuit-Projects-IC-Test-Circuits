@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=AGND Pin=R35-2
+Removed Pin From Net: NetName=AGND Pin=R36-2
+Added Pin To Net: NetName=AGNDOUT2 Pin=R35-2
+Added Pin To Net: NetName=AGNDOUT1 Pin=R36-2
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "AGND" already exists
+Add Net: Net with name "DGND" already exists

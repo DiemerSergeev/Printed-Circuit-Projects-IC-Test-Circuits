@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=GND Pin=_K33-5
+Removed Pin From Net: NetName=TOMEASOUT- Pin=_K35-2
+Removed Pin From Net: NetName=MPOUT Pin=_K35-5
+Removed Pin From Net: NetName=TOGNDOUT Pin=_K36-2
+Removed Pin From Net: NetName=TOMEASOUT- Pin=_K36-5
+Added Pin To Net: NetName=GND Pin=_K33-5
+Added Pin To Net: NetName=TOMEASOUT- Pin=_K35-4
+Added Pin To Net: NetName=MPOUT Pin=_K35-7
+Added Pin To Net: NetName=TOMEASOUT- Pin=_K36-2
+Added Pin To Net: NetName=TOGNDOUT Pin=_K36-5
+Added Pin To Net: NetName=Net_K35_2 Pin=_K35-2
+Added Net: Name=Net_K35_2
+Added Pin To Net: NetName=Net_K35_5 Pin=_K35-5
+Added Net: Name=Net_K35_5

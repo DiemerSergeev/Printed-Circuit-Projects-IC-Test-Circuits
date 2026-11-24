@@ -1,0 +1,52 @@
+Removed Pin From Net: NetName=+3.3V_EXT Pin=D1-2
+Removed Pin From Net: NetName=SCL_EXT Pin=D1-3
+Removed Pin From Net: NetName=SDA_EXT Pin=D1-4
+Removed Pin From Net: NetName=nRST_LCD Pin=D1-5
+Removed Pin From Net: NetName=DC_LCD Pin=D1-6
+Removed Pin From Net: NetName=BL_LCD Pin=D1-7
+Change Component Footprint: Designator=D1 Old Footprint=GMT130-V1.0 New Footprint=ER-TFT013-2
+Change Component Comment : Designator=D1 Old Comment=GMT130-V1.0 New Comment=ER-TFT013-2
+Added Pin To Net: NetName=BL_LCD Pin=D1-2
+Added Pin To Net: NetName=DI_LCD Pin=D1-3
+Added Pin To Net: NetName=+3.3V_EXT Pin=D1-4
+Added Pin To Net: NetName=GND_EXT Pin=D1-5
+Added Pin To Net: NetName=GND_EXT Pin=D1-6
+Added Pin To Net: NetName=DC_LCD Pin=D1-7
+Added Pin To Net: NetName=nCS_LCD Pin=D1-8
+Added Pin To Net: NetName=SCL_EXT Pin=D1-9
+Added Pin To Net: NetName=SDA_EXT Pin=D1-10
+Added Pin To Net: NetName=nRST_LCD Pin=D1-11
+Added Pin To Net: NetName=GND_EXT Pin=D1-12
+Add Class Member: Failed to add class member : Component _K2 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K3 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K8 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K9 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K10 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K11 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K12 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K13 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K14 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K15 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K16 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K17 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K20 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K21 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K22 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K23 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K24 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K25 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K26 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K27 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K29 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K30 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K31 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K32 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K37 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K38 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K39 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K40 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K41 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K42 (A) RELE 12V 2A
+Add Class Member: Failed to add class member : Component _K43 (A) RELE 12V 2A
+Added Member To Class: ClassName=Scheme_main Member=Component D1 ER-TFT013-2
+Added Member To Class: ClassName=Scheme_main Member=Component X12 BH-12 (IDC-12)

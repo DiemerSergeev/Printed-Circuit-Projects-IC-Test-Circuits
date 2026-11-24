@@ -1,0 +1,2 @@
+Removed Pin From Net: NetName=GND_EXT Pin=R4-1
+Added Pin To Net: NetName=GND_EXT Pin=D1-1

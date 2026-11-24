@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=-LCR_IN Pin=_K26-6
+Removed Pin From Net: NetName=IND- Pin=_K26-7
+Added Pin To Net: NetName=IND- Pin=_K26-6
+Added Pin To Net: NetName=-LCR_IN Pin=_K26-7

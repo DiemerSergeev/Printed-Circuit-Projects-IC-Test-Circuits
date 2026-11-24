@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=COMMON_IN Pin=_K22-2
+Removed Pin From Net: NetName=+LCR_IN Pin=_K22-3
+Added Pin To Net: NetName=+LCR_IN Pin=_K22-6
+Added Pin To Net: NetName=COMMON_IN Pin=_K22-7
+Added Pin To Net: NetName=Net_K22_2 Pin=_K22-2
+Added Net: Name=Net_K22_2
+Added Pin To Net: NetName=Net_K22_3 Pin=_K22-3
+Added Net: Name=Net_K22_3

@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=AGNDOUT1 Pin=K1_34-2
+Added Pin To Net: NetName=AGNDIN2 Pin=K1_41-5
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists

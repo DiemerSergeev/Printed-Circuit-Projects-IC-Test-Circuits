@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=SDA_CLEAR Pin=X18-11
+Removed Pin From Net: NetName=SCL_CLEAR Pin=X18-12
+Removed Member From Class: ClassName=CORE Member=X18
+Removed Member From Class: ClassName=CORE Member=X19
+Added Pin To Net: NetName=SCL_CLEAR Pin=X18-11
+Added Pin To Net: NetName=SDA_CLEAR Pin=X18-12

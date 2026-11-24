@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=CAP+ Pin=K1_37-3
+Removed Pin From Net: NetName=OUT Pin=K1_37-4
+Added Pin To Net: NetName=OUT Pin=K1_37-3
+Added Pin To Net: NetName=CAP+ Pin=K1_37-4
+Add Net: Net with name "DGND" already exists

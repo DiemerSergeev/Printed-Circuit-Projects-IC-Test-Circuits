@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=OUT+1 Pin=_K9-4
+Removed Pin From Net: NetName=MPO1 Pin=_K9-5
+Removed Pin From Net: NetName=OUT+2 Pin=_K10-4
+Removed Pin From Net: NetName=MPO2 Pin=_K10-5
+Removed Pin From Net: NetName=OUT+3 Pin=_K11-4
+Removed Pin From Net: NetName=MPO3 Pin=_K11-5
+Removed Pin From Net: NetName=OUT+4 Pin=_K12-4
+Removed Pin From Net: NetName=MPO4 Pin=_K12-5
+Removed Pin From Net: NetName=+OUT Pin=_K30-3
+Removed Pin From Net: NetName=+OUT Pin=_K30-6
+Added Pin To Net: NetName=MPO1 Pin=_K9-4
+Added Pin To Net: NetName=OUT+1 Pin=_K9-5
+Added Pin To Net: NetName=MPO2 Pin=_K10-4
+Added Pin To Net: NetName=OUT+2 Pin=_K10-5
+Added Pin To Net: NetName=MPO3 Pin=_K11-4
+Added Pin To Net: NetName=OUT+3 Pin=_K11-5
+Added Pin To Net: NetName=MPO4 Pin=_K12-4
+Added Pin To Net: NetName=OUT+4 Pin=_K12-5
+Added Pin To Net: NetName=MP_OUT Pin=_K30-3
+Added Pin To Net: NetName=MP_OUT Pin=_K30-6
+Change Net Name : Old Net Name=+OUT New Net Name=MP_OUT
+Change Net Name : Old Net Name=MP_OUT New Net Name=+OUT

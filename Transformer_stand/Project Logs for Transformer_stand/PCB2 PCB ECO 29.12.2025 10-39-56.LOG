@@ -1,0 +1,35 @@
+Removed Pin From Net: NetName=IN5_INPUT Pin=R31_OPTO1-1
+Removed Pin From Net: NetName=IN1_INPUT Pin=R31_OPTO2-1
+Removed Pin From Net: NetName=IN6_INPUT Pin=R32_OPTO1-1
+Removed Pin From Net: NetName=IN2_INPUT Pin=R32_OPTO2-1
+Removed Pin From Net: NetName=IN7_INPUT Pin=R33_OPTO1-1
+Removed Pin From Net: NetName=IN3_INPUT Pin=R33_OPTO2-1
+Removed Pin From Net: NetName=IN8_INPUT Pin=R34_OPTO1-1
+Removed Pin From Net: NetName=IN4_INPUT Pin=R34_OPTO2-1
+Removed Pin From Net: NetName=DGND Pin=VD10_OPTO1-2
+Removed Pin From Net: NetName=DGND Pin=VD10_OPTO2-2
+Removed Pin From Net: NetName=DGND Pin=VD11_OPTO1-2
+Removed Pin From Net: NetName=DGND Pin=VD11_OPTO2-2
+Removed Pin From Net: NetName=DGND Pin=VD12_OPTO1-2
+Removed Pin From Net: NetName=DGND Pin=VD12_OPTO2-2
+Removed Pin From Net: NetName=DGND Pin=VD13_OPTO1-2
+Removed Pin From Net: NetName=DGND Pin=VD13_OPTO2-2
+Removed Member From Class: ClassName=OPTO1 Member=R31_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=R31_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=R32_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=R32_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=R33_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=R33_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=R34_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=R34_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=VD10_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=VD10_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=VD11_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=VD11_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=VD12_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=VD12_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=VD13_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=VD13_OPTO2
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists

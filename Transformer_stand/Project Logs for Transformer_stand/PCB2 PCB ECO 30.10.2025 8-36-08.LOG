@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=TOMEASIN- Pin=_K24-2
+Removed Pin From Net: NetName=MPIN Pin=_K24-5
+Removed Pin From Net: NetName=TOGNDIN Pin=_K27-4
+Removed Pin From Net: NetName=TOMEASIN- Pin=_K27-7
+Added Pin To Net: NetName=TOMEASIN- Pin=_K24-4
+Added Pin To Net: NetName=MPIN Pin=_K24-7
+Added Pin To Net: NetName=TOGNDIN Pin=_K27-2
+Added Pin To Net: NetName=TOMEASIN- Pin=_K27-5
+Added Pin To Net: NetName=Net_K24_2 Pin=_K24-2
+Added Net: Name=Net_K24_2
+Added Pin To Net: NetName=Net_K24_5 Pin=_K24-5
+Added Net: Name=Net_K24_5
+Added Pin To Net: NetName=Net_K27_4 Pin=_K27-4
+Added Net: Name=Net_K27_4
+Added Pin To Net: NetName=Net_K27_7 Pin=_K27-7
+Added Net: Name=Net_K27_7

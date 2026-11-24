@@ -1,0 +1,24 @@
+Added Pin To Net: NetName=AGND Pin=K1_34-2
+Added Pin To Net: NetName=AGND Pin=K1_41-7
+Added Pin To Net: NetName=AGND Pin=R35-2
+Added Pin To Net: NetName=AGND Pin=R36-2
+Added Pin To Net: NetName=AGND Pin=X2-2
+Added Pin To Net: NetName=AGND Pin=X2-2
+Added Pin To Net: NetName=AGND Pin=X2-2
+Added Pin To Net: NetName=AGND Pin=X2-2
+Added Pin To Net: NetName=AGND Pin=X3-2
+Added Pin To Net: NetName=AGND Pin=X3-2
+Added Pin To Net: NetName=AGND Pin=X3-2
+Added Pin To Net: NetName=AGND Pin=X3-2
+Added Pin To Net: NetName=AGND Pin=X4-2
+Added Pin To Net: NetName=AGND Pin=X4-2
+Added Pin To Net: NetName=AGND Pin=X4-2
+Added Pin To Net: NetName=AGND Pin=X4-2
+Added Pin To Net: NetName=AGND Pin=X13-20
+Added Pin To Net: NetName=AGND Pin=X13-20
+Added Pin To Net: NetName=AGND Pin=X13-21
+Added Pin To Net: NetName=AGND Pin=X14-20
+Added Pin To Net: NetName=AGND Pin=X14-20
+Added Pin To Net: NetName=AGND Pin=X14-21
+Add Net: Net with name "DGND" already exists
+Added Member To Class: ClassName=LCD Member=Component D4 ER-TFT013-2

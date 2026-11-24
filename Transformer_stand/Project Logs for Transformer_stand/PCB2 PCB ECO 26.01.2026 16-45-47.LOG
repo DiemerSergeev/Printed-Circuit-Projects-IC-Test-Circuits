@@ -1,0 +1,24 @@
+Removed Pin From Net: NetName=DGND Pin=C81-2
+Removed Pin From Net: NetName=DGND Pin=C82-2
+Removed Pin From Net: NetName=+3.3V_EXT Pin=D5-1
+Removed Pin From Net: NetName=GND_EXT Pin=D5-4
+Removed Pin From Net: NetName=DGND Pin=D5-5
+Removed Pin From Net: NetName=SCL_CLEAR Pin=D5-6
+Removed Pin From Net: NetName=SDA_CLEAR Pin=D5-7
+Removed Pin From Net: NetName=+3.3V_EXT Pin=R29-1
+Removed Pin From Net: NetName=+3.3V_EXT Pin=R30-1
+Removed Pin From Net: NetName=SDA_CLEAR Pin=R31-2
+Removed Pin From Net: NetName=SCL_CLEAR Pin=R32-2
+Removed Member From Class: ClassName=LCD Member=C81
+Removed Member From Class: ClassName=LCD Member=C82
+Removed Member From Class: ClassName=LCD Member=D5
+Removed Member From Class: ClassName=LCD Member=R29
+Removed Member From Class: ClassName=LCD Member=R30
+Removed Member From Class: ClassName=LCD Member=R31
+Removed Member From Class: ClassName=LCD Member=R32
+Added Pin To Net: NetName=+3.3V_EXT Pin=R27-1
+Added Pin To Net: NetName=+3.3V_EXT Pin=R28-1
+Added Pin To Net: NetName=SCL_CLEAR Pin=X12-11
+Added Pin To Net: NetName=SDA_CLEAR Pin=X12-12
+Change Net Name : Old Net Name=SCL_CLEAR New Net Name=SCL_DIRTY
+Change Net Name : Old Net Name=SDA_CLEAR New Net Name=SDA_DIRTY

@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=X9 Old Footprint=BP-117 New Footprint=BNC-7038
+Change component parameters: Designator = "X9" ("X9"); Footprint = "BP-117"; UniqueID = "\BXSEVPJP" ("\BXSEVPJP")
+Add Net: Net with name "LCR+" already exists
+Add Net: Net with name "LCR-" already exists

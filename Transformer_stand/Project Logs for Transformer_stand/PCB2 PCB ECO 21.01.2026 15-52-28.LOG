@@ -1,0 +1,17 @@
+Removed Pin From Net: NetName=RELE31 Pin=R3_OPTO1-2
+Removed Pin From Net: NetName=RELE32 Pin=R5_OPTO1-2
+Removed Pin From Net: NetName=BTN1_EXT Pin=R11_OPTO1-1
+Removed Pin From Net: NetName=RELE33 Pin=R12_OPTO1-1
+Removed Pin From Net: NetName=RELE33 Pin=R13_OPTO1-2
+Removed Pin From Net: NetName=BTN1_EXT Pin=R15_OPTO1-2
+Removed Pin From Net: NetName=RELE32 Pin=R17_OPTO1-1
+Removed Pin From Net: NetName=RELE31 Pin=R18_OPTO1-1
+Added Pin To Net: NetName=BTN1_EXT Pin=R3_OPTO1-2
+Added Pin To Net: NetName=RELE31 Pin=R5_OPTO1-2
+Added Pin To Net: NetName=RELE33 Pin=R11_OPTO1-1
+Added Pin To Net: NetName=RELE32 Pin=R12_OPTO1-1
+Added Pin To Net: NetName=RELE32 Pin=R13_OPTO1-2
+Added Pin To Net: NetName=RELE33 Pin=R15_OPTO1-2
+Added Pin To Net: NetName=RELE31 Pin=R17_OPTO1-1
+Added Pin To Net: NetName=BTN1_EXT Pin=R18_OPTO1-1
+Add Net: Net with name "DGND" already exists

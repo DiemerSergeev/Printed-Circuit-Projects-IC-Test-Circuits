@@ -1,0 +1,111 @@
+Removed Member From Class: ClassName=UCP_s34 Member=C71
+Removed Member From Class: ClassName=UCP_s34 Member=C73
+Removed Member From Class: ClassName=UCP_s34 Member=C75
+Removed Member From Class: ClassName=UCP_s30 Member=C77
+Removed Member From Class: ClassName=UCP_s30 Member=C79
+Removed Member From Class: ClassName=UCP_s30 Member=C81
+Removed Member From Class: ClassName=UCP_s34 Member=D1
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists
+Added Member To Class: ClassName=UCP_s30 Member=Component C3 2.2uF 25V
+Added Member To Class: ClassName=UCP_s30 Member=Component C9 4.7uF 50V
+Added Member To Class: ClassName=UCP_s30 Member=Component C10 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C11 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C12 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C13 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C14 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C15 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C16 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C21 187.5pF
+Added Member To Class: ClassName=UCP_s30 Member=Component C22 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C23 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C24 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C26 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C27 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C28 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C29 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C30 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C31 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C33 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C41 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C43 187.5pF
+Added Member To Class: ClassName=UCP_s30 Member=Component C45 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C47 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C49 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C54 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C56 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C59 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C65 187.5pF
+Added Member To Class: ClassName=UCP_s30 Member=Component C67 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C69 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C72 10uF
+Added Member To Class: ClassName=UCP_s34 Member=Component C78 0.1uF, 50V
+Added Member To Class: ClassName=UCP_s34 Member=Component C80 0.01uF
+Added Member To Class: ClassName=UCP_s34 Member=Component C82 0.01uF
+Added Member To Class: ClassName=UCP_s30 Member=Component D3 A1203S-1WR3
+Added Member To Class: ClassName=UCP_s34 Member=Component D4 ER-TFT013-2
+Added Member To Class: ClassName=K1 Member=Component K1_K1 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K2 Member=Component K1_K2 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K3 Member=Component K1_K3 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K4 Member=Component K1_K4 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K5 Member=Component K1_K5 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K6 Member=Component K1_K6 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K7 Member=Component K1_K7 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K8 Member=Component K1_K8 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K9 Member=Component K1_K9 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K10 Member=Component K1_K10 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K11 Member=Component K1_K11 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K12 Member=Component K1_K12 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K13 Member=Component K1_K13 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K14 Member=Component K1_K14 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K15 Member=Component K1_K15 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K16 Member=Component K1_K16 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K17 Member=Component K1_K17 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K18 Member=Component K1_K18 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K19 Member=Component K1_K19 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K20 Member=Component K1_K20 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K21 Member=Component K1_K21 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K22 Member=Component K1_K22 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K23 Member=Component K1_K23 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K24 Member=Component K1_K24 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K25 Member=Component K1_K25 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K26 Member=Component K1_K26 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K27 Member=Component K1_K27 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K28 Member=Component K1_K28 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K29 Member=Component K1_K29 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K30 Member=Component K1_K30 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K31 Member=Component K1_K31 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K32 Member=Component K1_K32 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K33 Member=Component K1_K33 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K34 Member=Component K1_K34 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K35 Member=Component K1_K35 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K36 Member=Component K1_K36 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K37 Member=Component K1_K37 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K38 Member=Component K1_K38 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K39 Member=Component K1_K39 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K40 Member=Component K1_K40 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K41 Member=Component K1_K41 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K42 Member=Component K1_K42 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K43 Member=Component K1_K43 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K44 Member=Component K1_K44 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K45 Member=Component K1_K45 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K46 Member=Component K1_K46 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K47 Member=Component K1_K47 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K48 Member=Component K1_K48 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K49 Member=Component K1_K49 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K50 Member=Component K1_K50 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K51 Member=Component K1_K51 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K52 Member=Component K1_K52 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=UCP_s321 Member=Component V2_UCP_s321 (V2A) TLP280-4(GB-TP.J.F)
+Added Member To Class: ClassName=UCP_s322 Member=Component V2_UCP_s322 (V2A) TLP280-4(GB-TP.J.F)
+Added Member To Class: ClassName=UCP_s321 Member=Component VD2_UCP_s321 (VD2) BAT60JFILM (SOD323)
+Added Member To Class: ClassName=UCP_s322 Member=Component VD2_UCP_s322 (VD2) BAT60JFILM (SOD323)
+Added Member To Class: ClassName=UCP_s321 Member=Component VD3_UCP_s321 (VD3) BAT60JFILM (SOD323)
+Added Member To Class: ClassName=UCP_s322 Member=Component VD3_UCP_s322 (VD3) BAT60JFILM (SOD323)
+Added Member To Class: ClassName=UCP_s321 Member=Component VD4_UCP_s321 (VD4) LED(0805)
+Added Member To Class: ClassName=UCP_s322 Member=Component VD4_UCP_s322 (VD4) LED(0805)
+Added Member To Class: ClassName=UCP_s321 Member=Component VD5_UCP_s321 (VD5) LED(0805)
+Added Member To Class: ClassName=UCP_s322 Member=Component VD5_UCP_s322 (VD5) LED(0805)
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X4 GEN OUTPUT
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component X9 LCR INPUT

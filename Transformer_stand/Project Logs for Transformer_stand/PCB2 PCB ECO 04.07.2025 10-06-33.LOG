@@ -1,0 +1,16 @@
+Added Component: Designator=D1(GMT130-V1.0)
+Added Component: Designator=R4(0805)
+Add Component: Footprint Not Found BH-12 (IDC-12)
+Added Net: Name=+3.3V_EXT
+Added Net: Name=BL_LCD
+Added Net: Name=BTN1_EXT
+Added Net: Name=BTN2_EXT
+Added Net: Name=DC_LCD
+Added Net: Name=DI_LCD
+Added Net: Name=GND_EXT
+Added Net: Name=nCS_LCD
+Added Net: Name=NetD1_1
+Added Net: Name=nRST_LCD
+Added Net: Name=SCK_LCD
+Added Net: Name=SCL_EXT
+Added Net: Name=SDA_EXT

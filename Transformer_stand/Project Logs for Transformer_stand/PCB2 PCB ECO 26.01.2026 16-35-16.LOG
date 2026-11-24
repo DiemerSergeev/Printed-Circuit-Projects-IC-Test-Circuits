@@ -1,0 +1,17 @@
+Added Component: Designator=X14(CORE_INPUT_ver2.0)
+Added Pin To Net: NetName=IN1_INPUT Pin=X14-1
+Added Pin To Net: NetName=IN2_INPUT Pin=X14-2
+Added Pin To Net: NetName=IN3_INPUT Pin=X14-3
+Added Pin To Net: NetName=IN4_INPUT Pin=X14-4
+Added Pin To Net: NetName=IN5_INPUT Pin=X14-5
+Added Pin To Net: NetName=IN6_INPUT Pin=X14-6
+Added Pin To Net: NetName=IN7_INPUT Pin=X14-7
+Added Pin To Net: NetName=IN8_INPUT Pin=X14-8
+Added Pin To Net: NetName=GEN Pin=X14-9
+Added Pin To Net: NetName=OSC_IN Pin=X14-10
+Added Pin To Net: NetName=SDA_CLEAR Pin=X14-11
+Added Pin To Net: NetName=SCL_CLEAR Pin=X14-12
+Added Pin To Net: NetName=+12V Pin=X14-13
+Added Pin To Net: NetName=-12V Pin=X14-14
+Added Pin To Net: NetName=DGND Pin=X14-15
+Added Pin To Net: NetName=AGND Pin=X14-16

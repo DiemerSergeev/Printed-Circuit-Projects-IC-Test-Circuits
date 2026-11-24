@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=RELE4 Pin=R3_OPTO2-2
+Removed Pin From Net: NetName=RELE6 Pin=R5_OPTO1-2
+Removed Pin From Net: NetName=RELE3 Pin=R11_OPTO1-1
+Removed Pin From Net: NetName=RELE5 Pin=R12_OPTO1-1
+Removed Pin From Net: NetName=RELE5 Pin=R13_OPTO1-2
+Removed Pin From Net: NetName=RELE3 Pin=R15_OPTO1-2
+Removed Pin From Net: NetName=RELE6 Pin=R17_OPTO1-1
+Removed Pin From Net: NetName=RELE4 Pin=R18_OPTO2-1
+Added Pin To Net: NetName=RELE3 Pin=R3_OPTO2-2
+Added Pin To Net: NetName=RELE4 Pin=R5_OPTO1-2
+Added Pin To Net: NetName=RELE5 Pin=R11_OPTO1-1
+Added Pin To Net: NetName=RELE6 Pin=R12_OPTO1-1
+Added Pin To Net: NetName=RELE6 Pin=R13_OPTO1-2
+Added Pin To Net: NetName=RELE5 Pin=R15_OPTO1-2
+Added Pin To Net: NetName=RELE4 Pin=R17_OPTO1-1
+Added Pin To Net: NetName=RELE3 Pin=R18_OPTO2-1

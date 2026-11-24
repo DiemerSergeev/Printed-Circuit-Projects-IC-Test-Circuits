@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=GND Pin=_K33-5
+Removed Pin From Net: NetName=COMMON_OUT Pin=_K34-2
+Removed Pin From Net: NetName=-LCR_OUT Pin=_K34-3
+Removed Pin From Net: NetName=-LCR_OUT Pin=_K34-6
+Added Pin To Net: NetName=GND Pin=_K33-5
+Added Pin To Net: NetName=-LCR_OUT Pin=_K34-2
+Added Pin To Net: NetName=COMMON_OUT Pin=_K34-3
+Added Pin To Net: NetName=Net_K34_6 Pin=_K34-6
+Added Net: Name=Net_K34_6

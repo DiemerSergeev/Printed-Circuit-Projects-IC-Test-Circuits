@@ -1,0 +1,29 @@
+Removed Pin From Net: NetName=+5V Pin=C76_OPTO1-1
+Removed Pin From Net: NetName=DGND Pin=C76_OPTO1-2
+Removed Pin From Net: NetName=+5V Pin=C76_OPTO2-1
+Removed Pin From Net: NetName=DGND Pin=C76_OPTO2-2
+Removed Pin From Net: NetName=PR1_OPTO1 Pin=V1_OPTO1-1
+Removed Pin From Net: NetName=+5V Pin=V1_OPTO1-2
+Removed Pin From Net: NetName=PR2_OPTO1 Pin=V1_OPTO1-3
+Removed Pin From Net: NetName=PR3_OPTO1 Pin=V1_OPTO1-4
+Removed Pin From Net: NetName=DGND Pin=V1_OPTO1-5
+Removed Pin From Net: NetName=PR4_OPTO1 Pin=V1_OPTO1-6
+Removed Pin From Net: NetName=PR1_OPTO2 Pin=V1_OPTO2-1
+Removed Pin From Net: NetName=+5V Pin=V1_OPTO2-2
+Removed Pin From Net: NetName=PR2_OPTO2 Pin=V1_OPTO2-3
+Removed Pin From Net: NetName=PR3_OPTO2 Pin=V1_OPTO2-4
+Removed Pin From Net: NetName=DGND Pin=V1_OPTO2-5
+Removed Pin From Net: NetName=PR4_OPTO2 Pin=V1_OPTO2-6
+Removed Member From Class: ClassName=OPTO1 Member=C76_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=C76_OPTO2
+Removed Member From Class: ClassName=OPTO1 Member=V1_OPTO1
+Removed Member From Class: ClassName=OPTO2 Member=V1_OPTO2
+Change Net Name : Old Net Name=PR1_OPTO1 New Net Name=NetR7_OPTO1_2
+Change Net Name : Old Net Name=PR1_OPTO2 New Net Name=NetR7_OPTO2_2
+Change Net Name : Old Net Name=PR2_OPTO1 New Net Name=NetR19_OPTO1_2
+Change Net Name : Old Net Name=PR2_OPTO2 New Net Name=NetR19_OPTO2_2
+Change Net Name : Old Net Name=PR3_OPTO1 New Net Name=NetR8_OPTO1_2
+Change Net Name : Old Net Name=PR3_OPTO2 New Net Name=NetR8_OPTO2_2
+Change Net Name : Old Net Name=PR4_OPTO1 New Net Name=NetR20_OPTO1_2
+Change Net Name : Old Net Name=PR4_OPTO2 New Net Name=NetR20_OPTO2_2
+Add Net: Net with name "DGND" already exists

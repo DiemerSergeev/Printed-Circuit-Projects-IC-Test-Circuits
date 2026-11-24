@@ -1,0 +1,100 @@
+Removed Member From Class: ClassName=32 Member=K1_29
+Removed Member From Class: ClassName=33 Member=K1_29
+Removed Member From Class: ClassName=34 Member=K1_29
+Removed Member From Class: ClassName=30 Member=K1_32
+Removed Member From Class: ClassName=31 Member=K1_32
+Removed Member From Class: ClassName=30 Member=R1_31
+Removed Member From Class: ClassName=31 Member=R1_33
+Removed Member From Class: ClassName=32 Member=R1_33
+Removed Member From Class: ClassName=33 Member=R1_35
+Removed Member From Class: ClassName=34 Member=R1_35
+Removed Member From Class: ClassName=34 Member=R2_29
+Removed Member From Class: ClassName=30 Member=R2_32
+Removed Member From Class: ClassName=31 Member=R2_32
+Removed Member From Class: ClassName=32 Member=R2_34
+Removed Member From Class: ClassName=33 Member=R2_34
+Removed Member From Class: ClassName=30 Member=VD1_31
+Removed Member From Class: ClassName=31 Member=VD1_33
+Removed Member From Class: ClassName=32 Member=VD1_33
+Removed Member From Class: ClassName=33 Member=VD1_35
+Removed Member From Class: ClassName=34 Member=VD1_35
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add object: Разрушительный сбой (Исключение из HRESULT: 0x8000FFFF (E_UNEXPECTED))
+Add Pin To Net: Unknown Pin: Pin R31_OPTO1-1
+Add Pin To Net: Unknown Pin: Pin R31_OPTO2-1
+Add Pin To Net: Unknown Pin: Pin R32_OPTO1-1
+Add Pin To Net: Unknown Pin: Pin R32_OPTO2-1
+Add Pin To Net: Unknown Pin: Pin R33_OPTO1-1
+Add Pin To Net: Unknown Pin: Pin R33_OPTO2-1
+Add Pin To Net: Unknown Pin: Pin R34_OPTO1-1
+Add Pin To Net: Unknown Pin: Pin R34_OPTO2-1
+Add Pin To Net: Unknown Pin: Pin VD10_OPTO1-2
+Add Pin To Net: Unknown Pin: Pin VD10_OPTO2-2
+Add Pin To Net: Unknown Pin: Pin VD11_OPTO1-2
+Add Pin To Net: Unknown Pin: Pin VD11_OPTO2-2
+Add Pin To Net: Unknown Pin: Pin VD12_OPTO1-2
+Add Pin To Net: Unknown Pin: Pin VD12_OPTO2-2
+Add Pin To Net: Unknown Pin: Pin VD13_OPTO1-2
+Add Pin To Net: Unknown Pin: Pin VD13_OPTO2-2
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists
+Added Net: Name=NetR31_OPTO1_2
+Added Net: Name=NetR31_OPTO2_2
+Added Net: Name=NetR32_OPTO1_2
+Added Net: Name=NetR32_OPTO2_2
+Added Net: Name=NetR33_OPTO1_2
+Added Net: Name=NetR33_OPTO2_2
+Added Net: Name=NetR34_OPTO1_2
+Added Net: Name=NetR34_OPTO2_2
+Change Class Name : Old Net Name=35 New Net Name=29
+Added Member To Class: ClassName=30 Member=Component K1_30 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=31 Member=Component K1_31 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=32 Member=Component K1_32 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=33 Member=Component K1_33 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=34 Member=Component K1_34 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=30 Member=Component R1_30 (R1) 10
+Added Member To Class: ClassName=31 Member=Component R1_31 (R1) 10
+Added Member To Class: ClassName=32 Member=Component R1_32 (R1) 10
+Added Member To Class: ClassName=33 Member=Component R1_33 (R1) 10
+Added Member To Class: ClassName=34 Member=Component R1_34 (R1) 10
+Added Member To Class: ClassName=30 Member=Component R2_30 (R2) 2200
+Added Member To Class: ClassName=31 Member=Component R2_31 (R2) 2200
+Added Member To Class: ClassName=32 Member=Component R2_32 (R2) 2200
+Added Member To Class: ClassName=33 Member=Component R2_33 (R2) 2200
+Added Member To Class: ClassName=34 Member=Component R2_34 (R2) 2200
+Add Class Member: Failed to add class member : Component R31_OPTO1 (R31) 2.2k
+Add Class Member: Failed to add class member : Component R31_OPTO2 (R31) 2.2k
+Add Class Member: Failed to add class member : Component R32_OPTO1 (R32) 2.2k
+Add Class Member: Failed to add class member : Component R32_OPTO2 (R32) 2.2k
+Add Class Member: Failed to add class member : Component R33_OPTO1 (R33) 2.2k
+Add Class Member: Failed to add class member : Component R33_OPTO2 (R33) 2.2k
+Add Class Member: Failed to add class member : Component R34_OPTO1 (R34) 2.2k
+Add Class Member: Failed to add class member : Component R34_OPTO2 (R34) 2.2k
+Added Member To Class: ClassName=30 Member=Component VD1_30 (VD1) LED(0805)
+Added Member To Class: ClassName=31 Member=Component VD1_31 (VD1) LED(0805)
+Added Member To Class: ClassName=32 Member=Component VD1_32 (VD1) LED(0805)
+Added Member To Class: ClassName=33 Member=Component VD1_33 (VD1) LED(0805)
+Added Member To Class: ClassName=34 Member=Component VD1_34 (VD1) LED(0805)
+Add Class Member: Failed to add class member : Component VD10_OPTO1 (VD10) LED(0805)
+Add Class Member: Failed to add class member : Component VD10_OPTO2 (VD10) LED(0805)
+Add Class Member: Failed to add class member : Component VD11_OPTO1 (VD11) LED(0805)
+Add Class Member: Failed to add class member : Component VD11_OPTO2 (VD11) LED(0805)
+Add Class Member: Failed to add class member : Component VD12_OPTO1 (VD12) LED(0805)
+Add Class Member: Failed to add class member : Component VD12_OPTO2 (VD12) LED(0805)
+Add Class Member: Failed to add class member : Component VD13_OPTO1 (VD13) LED(0805)
+Add Class Member: Failed to add class member : Component VD13_OPTO2 (VD13) LED(0805)

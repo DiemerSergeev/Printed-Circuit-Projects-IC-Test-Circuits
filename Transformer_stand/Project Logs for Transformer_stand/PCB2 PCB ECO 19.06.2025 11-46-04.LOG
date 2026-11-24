@@ -1,0 +1,85 @@
+Added Component: Designator=X10(BH-34(DS1013-34S))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "Вилка"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Specification"; Value = "Вилка PLD2-2 *"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Typ"; Value = "PLD2-2"; VariantName = "[No Variations]"
+Added Component: Designator=X11(BH-34(DS1013-34S))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "5.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "Вилка"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Specification"; Value = "Вилка PLD2-2 *"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Typ"; Value = "PLD2-2"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin T1-1
+Add Pin To Net: Unknown Pin: Pin T1-2
+Add Pin To Net: Unknown Pin: Pin T1-3
+Add Pin To Net: Unknown Pin: Pin T1-4
+Add Pin To Net: Unknown Pin: Pin T2-1
+Add Pin To Net: Unknown Pin: Pin T2-2
+Add Pin To Net: Unknown Pin: Pin T2-3
+Add Pin To Net: Unknown Pin: Pin T2-4
+Added Pin To Net: NetName=RELE24 Pin=X10-1
+Added Pin To Net: NetName=RELE26 Pin=X10-3
+Added Pin To Net: NetName=RELE25 Pin=X10-5
+Added Pin To Net: NetName=RELE27 Pin=X10-7
+Added Pin To Net: NetName=RELE29 Pin=X10-9
+Added Pin To Net: NetName=GND Pin=X10-10
+Added Pin To Net: NetName=RELE28 Pin=X10-11
+Added Pin To Net: NetName=GND Pin=X10-12
+Added Pin To Net: NetName=RELE21 Pin=X10-13
+Added Pin To Net: NetName=GND Pin=X10-14
+Added Pin To Net: NetName=RELE22 Pin=X10-15
+Added Pin To Net: NetName=GND Pin=X10-16
+Added Pin To Net: NetName=RELE8 Pin=X10-17
+Added Pin To Net: NetName=GND Pin=X10-18
+Added Pin To Net: NetName=RELE7 Pin=X10-19
+Added Pin To Net: NetName=GND Pin=X10-20
+Added Pin To Net: NetName=GND Pin=X10-22
+Added Pin To Net: NetName=RELE2 Pin=X10-23
+Added Pin To Net: NetName=GND Pin=X10-24
+Added Pin To Net: NetName=RELE3 Pin=X10-25
+Added Pin To Net: NetName=GND Pin=X10-26
+Added Pin To Net: NetName=RELE5 Pin=X10-27
+Added Pin To Net: NetName=RELE6 Pin=X10-29
+Added Pin To Net: NetName=RELE4 Pin=X10-31
+Added Pin To Net: NetName=RELE1 Pin=X10-33
+Added Pin To Net: NetName=RELE10 Pin=X11-1
+Added Pin To Net: NetName=RELE11 Pin=X11-3
+Added Pin To Net: NetName=RELE12 Pin=X11-5
+Added Pin To Net: NetName=RELE15 Pin=X11-7
+Added Pin To Net: NetName=RELE16 Pin=X11-9
+Added Pin To Net: NetName=GND Pin=X11-10
+Added Pin To Net: NetName=RELE18 Pin=X11-11
+Added Pin To Net: NetName=GND Pin=X11-12
+Added Pin To Net: NetName=RELE17 Pin=X11-13
+Added Pin To Net: NetName=GND Pin=X11-14
+Added Pin To Net: NetName=RELE14 Pin=X11-15
+Added Pin To Net: NetName=GND Pin=X11-16
+Added Pin To Net: NetName=RELE9 Pin=X11-17
+Added Pin To Net: NetName=GND Pin=X11-18
+Added Pin To Net: NetName=RELE19 Pin=X11-19
+Added Pin To Net: NetName=GND Pin=X11-20
+Added Pin To Net: NetName=RELE20 Pin=X11-21
+Added Pin To Net: NetName=GND Pin=X11-22
+Added Pin To Net: NetName=RELE23 Pin=X11-23
+Added Pin To Net: NetName=GND Pin=X11-24
+Added Pin To Net: NetName=RELE13 Pin=X11-25
+Added Pin To Net: NetName=GND Pin=X11-26
+Added Pin To Net: NetName=GND Pin=X11-33
+Added Pin To Net: NetName=GND Pin=X11-34
+Add Class Member: Failed to add class member : Component T1 Balun 1:1
+Add Class Member: Failed to add class member : Component T2 Balun 1:1
+Added Member To Class: ClassName=Scheme_main Member=Component X10
+Added Member To Class: ClassName=Scheme_main Member=Component X11

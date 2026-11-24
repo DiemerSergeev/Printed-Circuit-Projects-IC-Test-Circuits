@@ -1,0 +1,1074 @@
+Removed Pin From Net: NetName=IN1_INPUT Pin=D5_UCP_s271-1
+Removed Pin From Net: NetName=IN2_INPUT Pin=D5_UCP_s271-2
+Removed Pin From Net: NetName=IN3_INPUT Pin=D5_UCP_s271-3
+Removed Pin From Net: NetName=IN4_INPUT Pin=D5_UCP_s271-4
+Removed Pin From Net: NetName=IN5_INPUT Pin=D5_UCP_s271-5
+Removed Pin From Net: NetName=IN6_INPUT Pin=D5_UCP_s271-6
+Removed Pin From Net: NetName=IN7_INPUT Pin=D5_UCP_s271-7
+Removed Pin From Net: NetName=IN8_INPUT Pin=D5_UCP_s271-8
+Removed Pin From Net: NetName=OUT_OSC/GEN Pin=D5_UCP_s271-9
+Removed Pin From Net: NetName=OSC_OUT Pin=D5_UCP_s271-10
+Removed Pin From Net: NetName=SDA_CLEAR Pin=D5_UCP_s271-11
+Removed Pin From Net: NetName=SCL_CLEAR Pin=D5_UCP_s271-12
+Removed Pin From Net: NetName=+12V Pin=D5_UCP_s271-13
+Removed Pin From Net: NetName=+5V Pin=D5_UCP_s271-14
+Removed Pin From Net: NetName=-5V Pin=D5_UCP_s271-15
+Removed Pin From Net: NetName=+3V Pin=D5_UCP_s271-16
+Removed Pin From Net: NetName=-3V Pin=D5_UCP_s271-17
+Removed Pin From Net: NetName=AGND Pin=D5_UCP_s271-19
+Removed Pin From Net: NetName=IN1_INPUT Pin=D5_UCP_s272-1
+Removed Pin From Net: NetName=IN2_INPUT Pin=D5_UCP_s272-2
+Removed Pin From Net: NetName=IN3_INPUT Pin=D5_UCP_s272-3
+Removed Pin From Net: NetName=IN4_INPUT Pin=D5_UCP_s272-4
+Removed Pin From Net: NetName=IN5_INPUT Pin=D5_UCP_s272-5
+Removed Pin From Net: NetName=IN6_INPUT Pin=D5_UCP_s272-6
+Removed Pin From Net: NetName=IN7_INPUT Pin=D5_UCP_s272-7
+Removed Pin From Net: NetName=IN8_INPUT Pin=D5_UCP_s272-8
+Removed Pin From Net: NetName=GEN Pin=D5_UCP_s272-9
+Removed Pin From Net: NetName=OSC_IN Pin=D5_UCP_s272-10
+Removed Pin From Net: NetName=SDA_CLEAR Pin=D5_UCP_s272-11
+Removed Pin From Net: NetName=SCL_CLEAR Pin=D5_UCP_s272-12
+Removed Pin From Net: NetName=+12V Pin=D5_UCP_s272-13
+Removed Pin From Net: NetName=+5V Pin=D5_UCP_s272-14
+Removed Pin From Net: NetName=-5V Pin=D5_UCP_s272-15
+Removed Pin From Net: NetName=+3V Pin=D5_UCP_s272-16
+Removed Pin From Net: NetName=-3V Pin=D5_UCP_s272-17
+Removed Pin From Net: NetName=AGND Pin=D5_UCP_s272-19
+Removed Pin From Net: NetName=+3V Pin=R38_UCP_s321-2
+Removed Pin From Net: NetName=+3V Pin=R38_UCP_s322-2
+Removed Pin From Net: NetName=+3V Pin=R40_UCP_s321-2
+Removed Pin From Net: NetName=+3V Pin=R40_UCP_s322-2
+Removed Pin From Net: NetName=+3V Pin=R46_UCP_s321-2
+Removed Pin From Net: NetName=+3V Pin=R46_UCP_s322-2
+Removed Pin From Net: NetName=+3V Pin=R48_UCP_s321-2
+Removed Pin From Net: NetName=+3V Pin=R48_UCP_s322-2
+Removed Member From Class: ClassName=UCP_s271 Member=D5_UCP_s271
+Removed Member From Class: ClassName=UCP_s272 Member=D5_UCP_s272
+Change Component Designator: OldDesignator=K?_K1 NewDesignator=K1_K1
+Change Component Designator: OldDesignator=K?_K1 NewDesignator=K2_K1
+Change Component Designator: OldDesignator=K?_K1 NewDesignator=K3_K1
+Change Component Designator: OldDesignator=K?_K2 NewDesignator=K1_K2
+Change Component Designator: OldDesignator=K?_K2 NewDesignator=K2_K2
+Change Component Designator: OldDesignator=K?_K2 NewDesignator=K3_K2
+Change Component Designator: OldDesignator=K?_K3 NewDesignator=K1_K3
+Change Component Designator: OldDesignator=K?_K3 NewDesignator=K2_K3
+Change Component Designator: OldDesignator=K?_K3 NewDesignator=K3_K3
+Change Component Designator: OldDesignator=K?_K4 NewDesignator=K1_K4
+Change Component Designator: OldDesignator=K?_K4 NewDesignator=K2_K4
+Change Component Designator: OldDesignator=K?_K4 NewDesignator=K3_K4
+Change Component Designator: OldDesignator=K?_K5 NewDesignator=K1_K5
+Change Component Designator: OldDesignator=K?_K5 NewDesignator=K2_K5
+Change Component Designator: OldDesignator=K?_K5 NewDesignator=K3_K5
+Change Component Designator: OldDesignator=K?_K6 NewDesignator=K1_K6
+Change Component Designator: OldDesignator=K?_K6 NewDesignator=K2_K6
+Change Component Designator: OldDesignator=K?_K6 NewDesignator=K3_K6
+Change Component Designator: OldDesignator=K?_K7 NewDesignator=K1_K7
+Change Component Designator: OldDesignator=K?_K7 NewDesignator=K2_K7
+Change Component Designator: OldDesignator=K?_K7 NewDesignator=K3_K7
+Change Component Designator: OldDesignator=K?_K8 NewDesignator=K1_K8
+Change Component Designator: OldDesignator=K?_K8 NewDesignator=K2_K8
+Change Component Designator: OldDesignator=K?_K8 NewDesignator=K3_K8
+Change Component Designator: OldDesignator=K?_K9 NewDesignator=K1_K9
+Change Component Designator: OldDesignator=K?_K9 NewDesignator=K2_K9
+Change Component Designator: OldDesignator=K?_K9 NewDesignator=K3_K9
+Change Component Designator: OldDesignator=K?_K10 NewDesignator=K1_K10
+Change Component Designator: OldDesignator=K?_K10 NewDesignator=K2_K10
+Change Component Designator: OldDesignator=K?_K10 NewDesignator=K3_K10
+Change Component Designator: OldDesignator=K?_K11 NewDesignator=K1_K11
+Change Component Designator: OldDesignator=K?_K11 NewDesignator=K2_K11
+Change Component Designator: OldDesignator=K?_K11 NewDesignator=K3_K11
+Change Component Designator: OldDesignator=K?_K12 NewDesignator=K1_K12
+Change Component Designator: OldDesignator=K?_K12 NewDesignator=K2_K12
+Change Component Designator: OldDesignator=K?_K12 NewDesignator=K3_K12
+Change Component Designator: OldDesignator=K?_K13 NewDesignator=K1_K13
+Change Component Designator: OldDesignator=K?_K13 NewDesignator=K2_K13
+Change Component Designator: OldDesignator=K?_K13 NewDesignator=K3_K13
+Change Component Designator: OldDesignator=K?_K14 NewDesignator=K1_K14
+Change Component Designator: OldDesignator=K?_K14 NewDesignator=K2_K14
+Change Component Designator: OldDesignator=K?_K14 NewDesignator=K3_K14
+Change Component Designator: OldDesignator=K?_K15 NewDesignator=K1_K15
+Change Component Designator: OldDesignator=K?_K15 NewDesignator=K2_K15
+Change Component Designator: OldDesignator=K?_K15 NewDesignator=K3_K15
+Change Component Designator: OldDesignator=K?_K16 NewDesignator=K1_K16
+Change Component Designator: OldDesignator=K?_K16 NewDesignator=K2_K16
+Change Component Designator: OldDesignator=K?_K16 NewDesignator=K3_K16
+Change Component Designator: OldDesignator=K?_K17 NewDesignator=K1_K17
+Change Component Designator: OldDesignator=K?_K17 NewDesignator=K2_K17
+Change Component Designator: OldDesignator=K?_K17 NewDesignator=K3_K17
+Change Component Designator: OldDesignator=K?_K18 NewDesignator=K1_K18
+Change Component Designator: OldDesignator=K?_K18 NewDesignator=K2_K18
+Change Component Designator: OldDesignator=K?_K18 NewDesignator=K3_K18
+Change Component Designator: OldDesignator=K?_K19 NewDesignator=K1_K19
+Change Component Designator: OldDesignator=K?_K19 NewDesignator=K2_K19
+Change Component Designator: OldDesignator=K?_K19 NewDesignator=K3_K19
+Change Component Designator: OldDesignator=K?_K20 NewDesignator=K1_K20
+Change Component Designator: OldDesignator=K?_K20 NewDesignator=K2_K20
+Change Component Designator: OldDesignator=K?_K20 NewDesignator=K3_K20
+Change Component Designator: OldDesignator=K?_K21 NewDesignator=K1_K21
+Change Component Designator: OldDesignator=K?_K21 NewDesignator=K2_K21
+Change Component Designator: OldDesignator=K?_K21 NewDesignator=K3_K21
+Change Component Designator: OldDesignator=K?_K22 NewDesignator=K1_K22
+Change Component Designator: OldDesignator=K?_K22 NewDesignator=K2_K22
+Change Component Designator: OldDesignator=K?_K22 NewDesignator=K3_K22
+Change Component Designator: OldDesignator=K?_K23 NewDesignator=K1_K23
+Change Component Designator: OldDesignator=K?_K23 NewDesignator=K2_K23
+Change Component Designator: OldDesignator=K?_K23 NewDesignator=K3_K23
+Change Component Designator: OldDesignator=K?_K24 NewDesignator=K1_K24
+Change Component Designator: OldDesignator=K?_K24 NewDesignator=K2_K24
+Change Component Designator: OldDesignator=K?_K24 NewDesignator=K3_K24
+Change Component Designator: OldDesignator=K?_K25 NewDesignator=K1_K25
+Change Component Designator: OldDesignator=K?_K25 NewDesignator=K2_K25
+Change Component Designator: OldDesignator=K?_K25 NewDesignator=K3_K25
+Change Component Designator: OldDesignator=K?_K26 NewDesignator=K1_K26
+Change Component Designator: OldDesignator=K?_K26 NewDesignator=K2_K26
+Change Component Designator: OldDesignator=K?_K26 NewDesignator=K3_K26
+Change Component Designator: OldDesignator=K?_K27 NewDesignator=K1_K27
+Change Component Designator: OldDesignator=K?_K27 NewDesignator=K2_K27
+Change Component Designator: OldDesignator=K?_K27 NewDesignator=K3_K27
+Change Component Designator: OldDesignator=K?_K28 NewDesignator=K1_K28
+Change Component Designator: OldDesignator=K?_K28 NewDesignator=K2_K28
+Change Component Designator: OldDesignator=K?_K28 NewDesignator=K3_K28
+Change Component Designator: OldDesignator=K?_K29 NewDesignator=K1_K29
+Change Component Designator: OldDesignator=K?_K29 NewDesignator=K2_K29
+Change Component Designator: OldDesignator=K?_K29 NewDesignator=K3_K29
+Change Component Designator: OldDesignator=K?_K30 NewDesignator=K1_K30
+Change Component Designator: OldDesignator=K?_K30 NewDesignator=K2_K30
+Change Component Designator: OldDesignator=K?_K30 NewDesignator=K3_K30
+Change Component Designator: OldDesignator=K?_K31 NewDesignator=K1_K31
+Change Component Designator: OldDesignator=K?_K31 NewDesignator=K2_K31
+Change Component Designator: OldDesignator=K?_K31 NewDesignator=K3_K31
+Change Component Designator: OldDesignator=K?_K32 NewDesignator=K1_K32
+Change Component Designator: OldDesignator=K?_K32 NewDesignator=K2_K32
+Change Component Designator: OldDesignator=K?_K32 NewDesignator=K3_K32
+Change Component Designator: OldDesignator=K?_K33 NewDesignator=K1_K33
+Change Component Designator: OldDesignator=K?_K33 NewDesignator=K2_K33
+Change Component Designator: OldDesignator=K?_K33 NewDesignator=K3_K33
+Change Component Designator: OldDesignator=K?_K34 NewDesignator=K1_K34
+Change Component Designator: OldDesignator=K?_K34 NewDesignator=K2_K34
+Change Component Designator: OldDesignator=K?_K34 NewDesignator=K3_K34
+Change Component Designator: OldDesignator=K?_K35 NewDesignator=K1_K35
+Change Component Designator: OldDesignator=K?_K35 NewDesignator=K2_K35
+Change Component Designator: OldDesignator=K?_K35 NewDesignator=K3_K35
+Change Component Designator: OldDesignator=K?_K36 NewDesignator=K1_K36
+Change Component Designator: OldDesignator=K?_K36 NewDesignator=K2_K36
+Change Component Designator: OldDesignator=K?_K36 NewDesignator=K3_K36
+Change Component Designator: OldDesignator=K?_K37 NewDesignator=K1_K37
+Change Component Designator: OldDesignator=K?_K37 NewDesignator=K2_K37
+Change Component Designator: OldDesignator=K?_K37 NewDesignator=K3_K37
+Change Component Designator: OldDesignator=K?_K38 NewDesignator=K1_K38
+Change Component Designator: OldDesignator=K?_K38 NewDesignator=K2_K38
+Change Component Designator: OldDesignator=K?_K38 NewDesignator=K3_K38
+Change Component Designator: OldDesignator=K?_K39 NewDesignator=K1_K39
+Change Component Designator: OldDesignator=K?_K39 NewDesignator=K2_K39
+Change Component Designator: OldDesignator=K?_K39 NewDesignator=K3_K39
+Change Component Designator: OldDesignator=K?_K40 NewDesignator=K1_K40
+Change Component Designator: OldDesignator=K?_K40 NewDesignator=K2_K40
+Change Component Designator: OldDesignator=K?_K40 NewDesignator=K3_K40
+Change Component Designator: OldDesignator=K?_K41 NewDesignator=K1_K41
+Change Component Designator: OldDesignator=K?_K41 NewDesignator=K2_K41
+Change Component Designator: OldDesignator=K?_K41 NewDesignator=K3_K41
+Change Component Designator: OldDesignator=K?_K42 NewDesignator=K1_K42
+Change Component Designator: OldDesignator=K?_K42 NewDesignator=K2_K42
+Change Component Designator: OldDesignator=K?_K42 NewDesignator=K3_K42
+Change Component Designator: OldDesignator=K?_K43 NewDesignator=K1_K43
+Change Component Designator: OldDesignator=K?_K43 NewDesignator=K2_K43
+Change Component Designator: OldDesignator=K?_K43 NewDesignator=K3_K43
+Change Component Designator: OldDesignator=K?_K44 NewDesignator=K1_K44
+Change Component Designator: OldDesignator=K?_K44 NewDesignator=K2_K44
+Change Component Designator: OldDesignator=K?_K44 NewDesignator=K3_K44
+Change Component Designator: OldDesignator=K?_K45 NewDesignator=K1_K45
+Change Component Designator: OldDesignator=K?_K45 NewDesignator=K2_K45
+Change Component Designator: OldDesignator=K?_K45 NewDesignator=K3_K45
+Change Component Designator: OldDesignator=K?_K46 NewDesignator=K1_K46
+Change Component Designator: OldDesignator=K?_K46 NewDesignator=K2_K46
+Change Component Designator: OldDesignator=K?_K46 NewDesignator=K3_K46
+Change Component Designator: OldDesignator=K?_K47 NewDesignator=K1_K47
+Change Component Designator: OldDesignator=K?_K47 NewDesignator=K2_K47
+Change Component Designator: OldDesignator=K?_K47 NewDesignator=K3_K47
+Change Component Designator: OldDesignator=K?_K48 NewDesignator=K1_K48
+Change Component Designator: OldDesignator=K?_K48 NewDesignator=K2_K48
+Change Component Designator: OldDesignator=K?_K48 NewDesignator=K3_K48
+Change Component Designator: OldDesignator=K?_K49 NewDesignator=K1_K49
+Change Component Designator: OldDesignator=K?_K49 NewDesignator=K2_K49
+Change Component Designator: OldDesignator=K?_K49 NewDesignator=K3_K49
+Change Component Designator: OldDesignator=K?_K50 NewDesignator=K1_K50
+Change Component Designator: OldDesignator=K?_K50 NewDesignator=K2_K50
+Change Component Designator: OldDesignator=K?_K50 NewDesignator=K3_K50
+Change Component Designator: OldDesignator=K?_K51 NewDesignator=K1_K51
+Change Component Designator: OldDesignator=K?_K51 NewDesignator=K2_K51
+Change Component Designator: OldDesignator=K?_K51 NewDesignator=K3_K51
+Change Component Designator: OldDesignator=K?_K52 NewDesignator=K1_K52
+Change Component Designator: OldDesignator=K?_K52 NewDesignator=K2_K52
+Change Component Designator: OldDesignator=K?_K52 NewDesignator=K3_K52
+Added Component: Designator=C9(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C10(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C11(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C12(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C13(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C14(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C15(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C16(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C58(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C59(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C60(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C61(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C62(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C63(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C64(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C65(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C66(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C67(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C68(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C69(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C70(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C71(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C72(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C73(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C74(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C75(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C76(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C77(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C78(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C79(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C80(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C81(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C82(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "1.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "AVX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Конденсатор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=D2(SOIC-8(R-8))
+Added Component: Designator=D6(A_S-1WR3 & B_LS-1WR3)
+Added Component: Designator=L3(SRF0905)
+Added Component: Designator=R9(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R10(0805)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.6"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=X13_UCP_s271(CORE_ver2.0)
+Added Component: Designator=X13_UCP_s272(CORE_ver2.0)
+Added Pin To Net: NetName=+5V Pin=C9-1
+Added Pin To Net: NetName=DGND Pin=C9-2
+Added Pin To Net: NetName=+5V Pin=C10-1
+Added Pin To Net: NetName=DGND Pin=C10-2
+Added Pin To Net: NetName=+5V Pin=C11-1
+Added Pin To Net: NetName=DGND Pin=C11-2
+Added Pin To Net: NetName=+5V Pin=C12-1
+Added Pin To Net: NetName=DGND Pin=C12-2
+Added Pin To Net: NetName=-5V Pin=C13-1
+Added Pin To Net: NetName=DGND Pin=C13-2
+Added Pin To Net: NetName=-5V Pin=C14-1
+Added Pin To Net: NetName=DGND Pin=C14-2
+Added Pin To Net: NetName=-5V Pin=C15-1
+Added Pin To Net: NetName=DGND Pin=C15-2
+Added Pin To Net: NetName=-5V Pin=C16-1
+Added Pin To Net: NetName=DGND Pin=C16-2
+Added Pin To Net: NetName=+5V Pin=C51_UCP_s321-1
+Added Pin To Net: NetName=+5V Pin=C51_UCP_s322-1
+Added Pin To Net: NetName=DGND Pin=C58-2
+Added Pin To Net: NetName=+12V Pin=C59-1
+Added Pin To Net: NetName=GND_EXT Pin=C59-2
+Added Pin To Net: NetName=DGND Pin=C60-1
+Added Pin To Net: NetName=DGND Pin=C61-2
+Added Pin To Net: NetName=DGND Pin=C62-2
+Added Pin To Net: NetName=DGND Pin=C63-2
+Added Pin To Net: NetName=DGND Pin=C64-2
+Added Pin To Net: NetName=DGND Pin=C65-2
+Added Pin To Net: NetName=DGND Pin=C66-2
+Added Pin To Net: NetName=DGND Pin=C67-2
+Added Pin To Net: NetName=DGND Pin=C68-2
+Added Pin To Net: NetName=DGND Pin=C75-2
+Added Pin To Net: NetName=DGND Pin=C76-2
+Added Pin To Net: NetName=DGND Pin=C77-2
+Added Pin To Net: NetName=DGND Pin=C78-2
+Added Pin To Net: NetName=DGND Pin=C79-2
+Added Pin To Net: NetName=DGND Pin=C80-2
+Added Pin To Net: NetName=DGND Pin=C81-2
+Added Pin To Net: NetName=DGND Pin=C82-2
+Added Pin To Net: NetName=+3.3V_EXT Pin=D2-1
+Added Pin To Net: NetName=SDA_DIRTY Pin=D2-2
+Added Pin To Net: NetName=SCL_DIRTY Pin=D2-3
+Added Pin To Net: NetName=GND_EXT Pin=D2-4
+Added Pin To Net: NetName=DGND Pin=D2-5
+Added Pin To Net: NetName=SCL_CLEAR Pin=D2-6
+Added Pin To Net: NetName=SDA_CLEAR Pin=D2-7
+Added Pin To Net: NetName=+3V Pin=D2-8
+Added Pin To Net: NetName=+12V Pin=D6-1
+Added Pin To Net: NetName=GND_EXT Pin=D6-2
+Added Pin To Net: NetName=DGND Pin=D6-5
+Added Pin To Net: NetName=+3.3V_EXT Pin=R9-1
+Added Pin To Net: NetName=SDA_DIRTY Pin=R9-2
+Added Pin To Net: NetName=+3.3V_EXT Pin=R10-1
+Added Pin To Net: NetName=SCL_DIRTY Pin=R10-2
+Added Pin To Net: NetName=+5V Pin=R38_UCP_s321-2
+Added Pin To Net: NetName=+5V Pin=R38_UCP_s322-2
+Added Pin To Net: NetName=+5V Pin=R40_UCP_s321-2
+Added Pin To Net: NetName=+5V Pin=R40_UCP_s322-2
+Added Pin To Net: NetName=+5V Pin=R46_UCP_s321-2
+Added Pin To Net: NetName=+5V Pin=R46_UCP_s322-2
+Added Pin To Net: NetName=+5V Pin=R48_UCP_s321-2
+Added Pin To Net: NetName=+5V Pin=R48_UCP_s322-2
+Added Pin To Net: NetName=+5V Pin=V2_UCP_s321-2
+Added Pin To Net: NetName=+5V Pin=V2_UCP_s322-2
+Added Pin To Net: NetName=IN1_INPUT Pin=X13_UCP_s271-1
+Added Pin To Net: NetName=IN2_INPUT Pin=X13_UCP_s271-2
+Added Pin To Net: NetName=IN3_INPUT Pin=X13_UCP_s271-3
+Added Pin To Net: NetName=IN4_INPUT Pin=X13_UCP_s271-4
+Added Pin To Net: NetName=IN5_INPUT Pin=X13_UCP_s271-5
+Added Pin To Net: NetName=IN6_INPUT Pin=X13_UCP_s271-6
+Added Pin To Net: NetName=IN7_INPUT Pin=X13_UCP_s271-7
+Added Pin To Net: NetName=IN8_INPUT Pin=X13_UCP_s271-8
+Added Pin To Net: NetName=OUT_OSC/GEN Pin=X13_UCP_s271-9
+Added Pin To Net: NetName=OSC_OUT Pin=X13_UCP_s271-10
+Added Pin To Net: NetName=SDA_CLEAR Pin=X13_UCP_s271-11
+Added Pin To Net: NetName=SCL_CLEAR Pin=X13_UCP_s271-12
+Added Pin To Net: NetName=+5V Pin=X13_UCP_s271-15
+Added Pin To Net: NetName=-5V Pin=X13_UCP_s271-16
+Added Pin To Net: NetName=+3V Pin=X13_UCP_s271-17
+Added Pin To Net: NetName=-3V Pin=X13_UCP_s271-18
+Added Pin To Net: NetName=AGND Pin=X13_UCP_s271-20
+Added Pin To Net: NetName=AGND Pin=X13_UCP_s271-21
+Added Pin To Net: NetName=IN1_INPUT Pin=X13_UCP_s272-1
+Added Pin To Net: NetName=IN2_INPUT Pin=X13_UCP_s272-2
+Added Pin To Net: NetName=IN3_INPUT Pin=X13_UCP_s272-3
+Added Pin To Net: NetName=IN4_INPUT Pin=X13_UCP_s272-4
+Added Pin To Net: NetName=IN5_INPUT Pin=X13_UCP_s272-5
+Added Pin To Net: NetName=IN6_INPUT Pin=X13_UCP_s272-6
+Added Pin To Net: NetName=IN7_INPUT Pin=X13_UCP_s272-7
+Added Pin To Net: NetName=IN8_INPUT Pin=X13_UCP_s272-8
+Added Pin To Net: NetName=GEN Pin=X13_UCP_s272-9
+Added Pin To Net: NetName=OSC_IN Pin=X13_UCP_s272-10
+Added Pin To Net: NetName=SDA_CLEAR Pin=X13_UCP_s272-11
+Added Pin To Net: NetName=SCL_CLEAR Pin=X13_UCP_s272-12
+Added Pin To Net: NetName=+5V Pin=X13_UCP_s272-15
+Added Pin To Net: NetName=-5V Pin=X13_UCP_s272-16
+Added Pin To Net: NetName=+3V Pin=X13_UCP_s272-17
+Added Pin To Net: NetName=-3V Pin=X13_UCP_s272-18
+Added Pin To Net: NetName=AGND Pin=X13_UCP_s272-20
+Added Pin To Net: NetName=AGND Pin=X13_UCP_s272-21
+Change Net Name : Old Net Name=+12V New Net Name=+12V_EXT
+Change Net Name : Old Net Name=NetK?_K1_2 New Net Name=NetK1_K1_2
+Change Net Name : Old Net Name=NetK?_K1_5 New Net Name=NetK2_K1_5
+Change Net Name : Old Net Name=NetK?_K1_6 New Net Name=NetK2_K1_6
+Change Net Name : Old Net Name=NetK?_K1_7 New Net Name=NetK2_K1_7
+Change Net Name : Old Net Name=NetK?_K1_8 New Net Name=NetK3_K1_8
+Change Net Name : Old Net Name=NetK?_K2_2 New Net Name=NetK1_K2_2
+Change Net Name : Old Net Name=NetK?_K2_5 New Net Name=NetK2_K2_5
+Change Net Name : Old Net Name=NetK?_K2_6 New Net Name=NetK2_K2_6
+Change Net Name : Old Net Name=NetK?_K2_7 New Net Name=NetK2_K2_7
+Change Net Name : Old Net Name=NetK?_K2_8 New Net Name=NetK3_K2_8
+Change Net Name : Old Net Name=NetK?_K3_2 New Net Name=NetK1_K3_2
+Change Net Name : Old Net Name=NetK?_K3_5 New Net Name=NetK2_K3_5
+Change Net Name : Old Net Name=NetK?_K3_6 New Net Name=NetK2_K3_6
+Change Net Name : Old Net Name=NetK?_K3_7 New Net Name=NetK2_K3_7
+Change Net Name : Old Net Name=NetK?_K3_8 New Net Name=NetK3_K3_8
+Change Net Name : Old Net Name=NetK?_K4_2 New Net Name=NetK1_K4_2
+Change Net Name : Old Net Name=NetK?_K4_5 New Net Name=NetK2_K4_5
+Change Net Name : Old Net Name=NetK?_K4_6 New Net Name=NetK2_K4_6
+Change Net Name : Old Net Name=NetK?_K4_7 New Net Name=NetK2_K4_7
+Change Net Name : Old Net Name=NetK?_K4_8 New Net Name=NetK3_K4_8
+Change Net Name : Old Net Name=NetK?_K5_2 New Net Name=NetK1_K5_2
+Change Net Name : Old Net Name=NetK?_K5_5 New Net Name=NetK2_K5_5
+Change Net Name : Old Net Name=NetK?_K5_6 New Net Name=NetK2_K5_6
+Change Net Name : Old Net Name=NetK?_K5_7 New Net Name=NetK2_K5_7
+Change Net Name : Old Net Name=NetK?_K5_8 New Net Name=NetK3_K5_8
+Change Net Name : Old Net Name=NetK?_K6_2 New Net Name=NetK1_K6_2
+Change Net Name : Old Net Name=NetK?_K6_5 New Net Name=NetK2_K6_5
+Change Net Name : Old Net Name=NetK?_K6_6 New Net Name=NetK2_K6_6
+Change Net Name : Old Net Name=NetK?_K6_7 New Net Name=NetK2_K6_7
+Change Net Name : Old Net Name=NetK?_K6_8 New Net Name=NetK3_K6_8
+Change Net Name : Old Net Name=NetK?_K7_2 New Net Name=NetK1_K7_2
+Change Net Name : Old Net Name=NetK?_K7_5 New Net Name=NetK2_K7_5
+Change Net Name : Old Net Name=NetK?_K7_6 New Net Name=NetK2_K7_6
+Change Net Name : Old Net Name=NetK?_K7_7 New Net Name=NetK2_K7_7
+Change Net Name : Old Net Name=NetK?_K7_8 New Net Name=NetK3_K7_8
+Change Net Name : Old Net Name=NetK?_K8_2 New Net Name=NetK1_K8_2
+Change Net Name : Old Net Name=NetK?_K8_5 New Net Name=NetK2_K8_5
+Change Net Name : Old Net Name=NetK?_K8_6 New Net Name=NetK2_K8_6
+Change Net Name : Old Net Name=NetK?_K8_7 New Net Name=NetK2_K8_7
+Change Net Name : Old Net Name=NetK?_K8_8 New Net Name=NetK3_K8_8
+Change Net Name : Old Net Name=NetK?_K9_2 New Net Name=NetK1_K9_2
+Change Net Name : Old Net Name=NetK?_K9_7 New Net Name=NetK2_K9_7
+Change Net Name : Old Net Name=NetK?_K9_8 New Net Name=NetK3_K9_8
+Change Net Name : Old Net Name=NetK?_K10_2 New Net Name=NetK1_K10_2
+Change Net Name : Old Net Name=NetK?_K10_7 New Net Name=NetK2_K10_7
+Change Net Name : Old Net Name=NetK?_K10_8 New Net Name=NetK3_K10_8
+Change Net Name : Old Net Name=NetK?_K11_2 New Net Name=NetK1_K11_2
+Change Net Name : Old Net Name=NetK?_K11_5 New Net Name=NetK2_K11_5
+Change Net Name : Old Net Name=NetK?_K11_6 New Net Name=NetK2_K11_6
+Change Net Name : Old Net Name=NetK?_K11_7 New Net Name=NetK2_K11_7
+Change Net Name : Old Net Name=NetK?_K11_8 New Net Name=NetK3_K11_8
+Change Net Name : Old Net Name=NetK?_K12_2 New Net Name=NetK1_K12_2
+Change Net Name : Old Net Name=NetK?_K12_5 New Net Name=NetK2_K12_5
+Change Net Name : Old Net Name=NetK?_K12_6 New Net Name=NetK2_K12_6
+Change Net Name : Old Net Name=NetK?_K12_7 New Net Name=NetK2_K12_7
+Change Net Name : Old Net Name=NetK?_K12_8 New Net Name=NetK3_K12_8
+Change Net Name : Old Net Name=NetK?_K13_2 New Net Name=NetK1_K13_2
+Change Net Name : Old Net Name=NetK?_K13_7 New Net Name=NetK2_K13_7
+Change Net Name : Old Net Name=NetK?_K13_8 New Net Name=NetK3_K13_8
+Change Net Name : Old Net Name=NetK?_K14_2 New Net Name=NetK1_K14_2
+Change Net Name : Old Net Name=NetK?_K14_7 New Net Name=NetK2_K14_7
+Change Net Name : Old Net Name=NetK?_K14_8 New Net Name=NetK3_K14_8
+Change Net Name : Old Net Name=NetK?_K15_2 New Net Name=NetK1_K15_2
+Change Net Name : Old Net Name=NetK?_K15_5 New Net Name=NetK2_K15_5
+Change Net Name : Old Net Name=NetK?_K15_6 New Net Name=NetK2_K15_6
+Change Net Name : Old Net Name=NetK?_K15_7 New Net Name=NetK2_K15_7
+Change Net Name : Old Net Name=NetK?_K15_8 New Net Name=NetK3_K15_8
+Change Net Name : Old Net Name=NetK?_K16_2 New Net Name=NetK1_K16_2
+Change Net Name : Old Net Name=NetK?_K16_5 New Net Name=NetK2_K16_5
+Change Net Name : Old Net Name=NetK?_K16_6 New Net Name=NetK2_K16_6
+Change Net Name : Old Net Name=NetK?_K16_7 New Net Name=NetK2_K16_7
+Change Net Name : Old Net Name=NetK?_K16_8 New Net Name=NetK3_K16_8
+Change Net Name : Old Net Name=NetK?_K17_2 New Net Name=NetK1_K17_2
+Change Net Name : Old Net Name=NetK?_K17_7 New Net Name=NetK2_K17_7
+Change Net Name : Old Net Name=NetK?_K17_8 New Net Name=NetK3_K17_8
+Change Net Name : Old Net Name=NetK?_K18_2 New Net Name=NetK1_K18_2
+Change Net Name : Old Net Name=NetK?_K18_7 New Net Name=NetK2_K18_7
+Change Net Name : Old Net Name=NetK?_K18_8 New Net Name=NetK3_K18_8
+Change Net Name : Old Net Name=NetK?_K19_2 New Net Name=NetK1_K19_2
+Change Net Name : Old Net Name=NetK?_K19_7 New Net Name=NetK2_K19_7
+Change Net Name : Old Net Name=NetK?_K19_8 New Net Name=NetK3_K19_8
+Change Net Name : Old Net Name=NetK?_K20_2 New Net Name=NetK1_K20_2
+Change Net Name : Old Net Name=NetK?_K20_7 New Net Name=NetK2_K20_7
+Change Net Name : Old Net Name=NetK?_K20_8 New Net Name=NetK3_K20_8
+Change Net Name : Old Net Name=NetK?_K21_2 New Net Name=NetK1_K21_2
+Change Net Name : Old Net Name=NetK?_K21_5 New Net Name=NetK2_K21_5
+Change Net Name : Old Net Name=NetK?_K21_6 New Net Name=NetK2_K21_6
+Change Net Name : Old Net Name=NetK?_K21_7 New Net Name=NetK2_K21_7
+Change Net Name : Old Net Name=NetK?_K21_8 New Net Name=NetK3_K21_8
+Change Net Name : Old Net Name=NetK?_K22_2 New Net Name=NetK1_K22_2
+Change Net Name : Old Net Name=NetK?_K22_5 New Net Name=NetK2_K22_5
+Change Net Name : Old Net Name=NetK?_K22_6 New Net Name=NetK2_K22_6
+Change Net Name : Old Net Name=NetK?_K22_7 New Net Name=NetK2_K22_7
+Change Net Name : Old Net Name=NetK?_K22_8 New Net Name=NetK3_K22_8
+Change Net Name : Old Net Name=NetK?_K23_2 New Net Name=NetK1_K23_2
+Change Net Name : Old Net Name=NetK?_K23_5 New Net Name=NetK2_K23_5
+Change Net Name : Old Net Name=NetK?_K23_6 New Net Name=NetK2_K23_6
+Change Net Name : Old Net Name=NetK?_K23_7 New Net Name=NetK2_K23_7
+Change Net Name : Old Net Name=NetK?_K23_8 New Net Name=NetK3_K23_8
+Change Net Name : Old Net Name=NetK?_K24_2 New Net Name=NetK1_K24_2
+Change Net Name : Old Net Name=NetK?_K24_5 New Net Name=NetK2_K24_5
+Change Net Name : Old Net Name=NetK?_K24_6 New Net Name=NetK2_K24_6
+Change Net Name : Old Net Name=NetK?_K24_7 New Net Name=NetK2_K24_7
+Change Net Name : Old Net Name=NetK?_K24_8 New Net Name=NetK3_K24_8
+Change Net Name : Old Net Name=NetK?_K25_4 New Net Name=NetK1_K25_4
+Change Net Name : Old Net Name=NetK?_K25_7 New Net Name=NetK2_K25_7
+Change Net Name : Old Net Name=NetK?_K25_8 New Net Name=NetK3_K25_8
+Change Net Name : Old Net Name=NetK?_K26_4 New Net Name=NetK1_K26_4
+Change Net Name : Old Net Name=NetK?_K26_7 New Net Name=NetK2_K26_7
+Change Net Name : Old Net Name=NetK?_K26_8 New Net Name=NetK3_K26_8
+Change Net Name : Old Net Name=NetK?_K27_4 New Net Name=NetK1_K27_4
+Change Net Name : Old Net Name=NetK?_K27_7 New Net Name=NetK2_K27_7
+Change Net Name : Old Net Name=NetK?_K27_8 New Net Name=NetK3_K27_8
+Change Net Name : Old Net Name=NetK?_K28_4 New Net Name=NetK1_K28_4
+Change Net Name : Old Net Name=NetK?_K28_7 New Net Name=NetK2_K28_7
+Change Net Name : Old Net Name=NetK?_K28_8 New Net Name=NetK3_K28_8
+Change Net Name : Old Net Name=NetK?_K29_4 New Net Name=NetK1_K29_4
+Change Net Name : Old Net Name=NetK?_K29_7 New Net Name=NetK2_K29_7
+Change Net Name : Old Net Name=NetK?_K29_8 New Net Name=NetK3_K29_8
+Change Net Name : Old Net Name=NetK?_K30_2 New Net Name=NetK1_K30_2
+Change Net Name : Old Net Name=NetK?_K30_5 New Net Name=NetK2_K30_5
+Change Net Name : Old Net Name=NetK?_K30_6 New Net Name=NetK2_K30_6
+Change Net Name : Old Net Name=NetK?_K30_7 New Net Name=NetK2_K30_7
+Change Net Name : Old Net Name=NetK?_K30_8 New Net Name=NetK3_K30_8
+Change Net Name : Old Net Name=NetK?_K31_4 New Net Name=NetK1_K31_4
+Change Net Name : Old Net Name=NetK?_K31_7 New Net Name=NetK2_K31_7
+Change Net Name : Old Net Name=NetK?_K31_8 New Net Name=NetK3_K31_8
+Change Net Name : Old Net Name=NetK?_K32_2 New Net Name=NetK1_K32_2
+Change Net Name : Old Net Name=NetK?_K32_5 New Net Name=NetK2_K32_5
+Change Net Name : Old Net Name=NetK?_K32_8 New Net Name=NetK3_K32_8
+Change Net Name : Old Net Name=NetK?_K33_4 New Net Name=NetK1_K33_4
+Change Net Name : Old Net Name=NetK?_K33_7 New Net Name=NetK2_K33_7
+Change Net Name : Old Net Name=NetK?_K33_8 New Net Name=NetK3_K33_8
+Change Net Name : Old Net Name=NetK?_K34_2 New Net Name=NetK1_K34_2
+Change Net Name : Old Net Name=NetK?_K34_5 New Net Name=NetK2_K34_5
+Change Net Name : Old Net Name=NetK?_K34_8 New Net Name=NetK3_K34_8
+Change Net Name : Old Net Name=NetK?_K35_4 New Net Name=NetK1_K35_4
+Change Net Name : Old Net Name=NetK?_K35_7 New Net Name=NetK2_K35_7
+Change Net Name : Old Net Name=NetK?_K35_8 New Net Name=NetK3_K35_8
+Change Net Name : Old Net Name=NetK?_K36_2 New Net Name=NetK1_K36_2
+Change Net Name : Old Net Name=NetK?_K36_5 New Net Name=NetK2_K36_5
+Change Net Name : Old Net Name=NetK?_K36_8 New Net Name=NetK3_K36_8
+Change Net Name : Old Net Name=NetK?_K37_2 New Net Name=NetK1_K37_2
+Change Net Name : Old Net Name=NetK?_K37_5 New Net Name=NetK2_K37_5
+Change Net Name : Old Net Name=NetK?_K37_8 New Net Name=NetK3_K37_8
+Change Net Name : Old Net Name=NetK?_K38_2 New Net Name=NetK1_K38_2
+Change Net Name : Old Net Name=NetK?_K38_5 New Net Name=NetK2_K38_5
+Change Net Name : Old Net Name=NetK?_K38_8 New Net Name=NetK3_K38_8
+Change Net Name : Old Net Name=NetK?_K39_4 New Net Name=NetK1_K39_4
+Change Net Name : Old Net Name=NetK?_K39_7 New Net Name=NetK2_K39_7
+Change Net Name : Old Net Name=NetK?_K39_8 New Net Name=NetK3_K39_8
+Change Net Name : Old Net Name=NetK?_K40_4 New Net Name=NetK1_K40_4
+Change Net Name : Old Net Name=NetK?_K40_7 New Net Name=NetK2_K40_7
+Change Net Name : Old Net Name=NetK?_K40_8 New Net Name=NetK3_K40_8
+Change Net Name : Old Net Name=NetK?_K41_4 New Net Name=NetK1_K41_4
+Change Net Name : Old Net Name=NetK?_K41_7 New Net Name=NetK2_K41_7
+Change Net Name : Old Net Name=NetK?_K41_8 New Net Name=NetK3_K41_8
+Change Net Name : Old Net Name=NetK?_K42_2 New Net Name=NetK1_K42_2
+Change Net Name : Old Net Name=NetK?_K42_3 New Net Name=NetK1_K42_3
+Change Net Name : Old Net Name=NetK?_K42_5 New Net Name=NetK2_K42_5
+Change Net Name : Old Net Name=NetK?_K42_8 New Net Name=NetK3_K42_8
+Change Net Name : Old Net Name=NetK?_K43_2 New Net Name=NetK1_K43_2
+Change Net Name : Old Net Name=NetK?_K43_5 New Net Name=NetK2_K43_5
+Change Net Name : Old Net Name=NetK?_K43_8 New Net Name=NetK3_K43_8
+Change Net Name : Old Net Name=NetK?_K44_4 New Net Name=NetK1_K44_4
+Change Net Name : Old Net Name=NetK?_K44_7 New Net Name=NetK2_K44_7
+Change Net Name : Old Net Name=NetK?_K44_8 New Net Name=NetK3_K44_8
+Change Net Name : Old Net Name=NetK?_K45_2 New Net Name=NetK1_K45_2
+Change Net Name : Old Net Name=NetK?_K45_5 New Net Name=NetK2_K45_5
+Change Net Name : Old Net Name=NetK?_K45_8 New Net Name=NetK3_K45_8
+Change Net Name : Old Net Name=NetK?_K46_2 New Net Name=NetK1_K46_2
+Change Net Name : Old Net Name=NetK?_K46_5 New Net Name=NetK2_K46_5
+Change Net Name : Old Net Name=NetK?_K46_8 New Net Name=NetK3_K46_8
+Change Net Name : Old Net Name=NetK?_K47_2 New Net Name=NetK1_K47_2
+Change Net Name : Old Net Name=NetK?_K47_5 New Net Name=NetK2_K47_5
+Change Net Name : Old Net Name=NetK?_K47_8 New Net Name=NetK3_K47_8
+Change Net Name : Old Net Name=NetK?_K48_2 New Net Name=NetK1_K48_2
+Change Net Name : Old Net Name=NetK?_K48_5 New Net Name=NetK2_K48_5
+Change Net Name : Old Net Name=NetK?_K48_8 New Net Name=NetK3_K48_8
+Change Net Name : Old Net Name=NetK?_K49_2 New Net Name=NetK1_K49_2
+Change Net Name : Old Net Name=NetK?_K49_5 New Net Name=NetK2_K49_5
+Change Net Name : Old Net Name=NetK?_K49_8 New Net Name=NetK3_K49_8
+Change Net Name : Old Net Name=NetK?_K50_2 New Net Name=NetK1_K50_2
+Change Net Name : Old Net Name=NetK?_K50_5 New Net Name=NetK2_K50_5
+Change Net Name : Old Net Name=NetK?_K50_8 New Net Name=NetK3_K50_8
+Change Net Name : Old Net Name=NetK?_K51_2 New Net Name=NetK1_K51_2
+Change Net Name : Old Net Name=NetK?_K51_5 New Net Name=NetK2_K51_5
+Change Net Name : Old Net Name=NetK?_K51_8 New Net Name=NetK3_K51_8
+Change Net Name : Old Net Name=NetK?_K52_2 New Net Name=NetK1_K52_2
+Change Net Name : Old Net Name=NetK?_K52_5 New Net Name=NetK2_K52_5
+Change Net Name : Old Net Name=NetK?_K52_8 New Net Name=NetK3_K52_8
+Added Pin To Net: NetName=+12V_DIRTY Pin=C58-1
+Added Pin To Net: NetName=+12V_DIRTY Pin=C69-1
+Added Pin To Net: NetName=+12V_DIRTY Pin=C70-1
+Added Pin To Net: NetName=+12V_DIRTY Pin=C71-1
+Added Pin To Net: NetName=+12V_DIRTY Pin=D6-6
+Added Pin To Net: NetName=+12V_DIRTY Pin=L3-2
+Added Net: Name=+12V_DIRTY
+Added Pin To Net: NetName=+12V Pin=C61-1
+Added Pin To Net: NetName=+12V Pin=C62-1
+Added Pin To Net: NetName=+12V Pin=C63-1
+Added Pin To Net: NetName=+12V Pin=C64-1
+Added Pin To Net: NetName=+12V Pin=C65-1
+Added Pin To Net: NetName=+12V Pin=C66-1
+Added Pin To Net: NetName=+12V Pin=C67-1
+Added Pin To Net: NetName=+12V Pin=C68-1
+Added Pin To Net: NetName=+12V Pin=C72-1
+Added Pin To Net: NetName=+12V Pin=C73-1
+Added Pin To Net: NetName=+12V Pin=C74-1
+Added Pin To Net: NetName=+12V Pin=L3-3
+Added Pin To Net: NetName=+12V Pin=X13_UCP_s271-13
+Added Pin To Net: NetName=+12V Pin=X13_UCP_s272-13
+Added Net: Name=+12V
+Add Net: Net with name "+LCR_IN" already exists
+Added Pin To Net: NetName=-12V_DIRTY Pin=C60-2
+Added Pin To Net: NetName=-12V_DIRTY Pin=C69-2
+Added Pin To Net: NetName=-12V_DIRTY Pin=C70-2
+Added Pin To Net: NetName=-12V_DIRTY Pin=C71-2
+Added Pin To Net: NetName=-12V_DIRTY Pin=D6-4
+Added Pin To Net: NetName=-12V_DIRTY Pin=L3-1
+Added Net: Name=-12V_DIRTY
+Added Pin To Net: NetName=-12V Pin=C72-2
+Added Pin To Net: NetName=-12V Pin=C73-2
+Added Pin To Net: NetName=-12V Pin=C74-2
+Added Pin To Net: NetName=-12V Pin=C75-1
+Added Pin To Net: NetName=-12V Pin=C76-1
+Added Pin To Net: NetName=-12V Pin=C77-1
+Added Pin To Net: NetName=-12V Pin=C78-1
+Added Pin To Net: NetName=-12V Pin=C79-1
+Added Pin To Net: NetName=-12V Pin=C80-1
+Added Pin To Net: NetName=-12V Pin=C81-1
+Added Pin To Net: NetName=-12V Pin=C82-1
+Added Pin To Net: NetName=-12V Pin=L3-4
+Added Pin To Net: NetName=-12V Pin=X13_UCP_s271-14
+Added Pin To Net: NetName=-12V Pin=X13_UCP_s272-14
+Added Net: Name=-12V
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists
+Added Member To Class: ClassName=UCP_s30 Member=Component C9 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C10 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C11 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C12 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C13 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C14 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C15 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C16 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C58 1uF 50V
+Added Member To Class: ClassName=UCP_s30 Member=Component C59 2.2uF 25V
+Added Member To Class: ClassName=UCP_s30 Member=Component C60 1uF 50V
+Added Member To Class: ClassName=UCP_s30 Member=Component C61 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C62 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C63 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C64 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C65 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C66 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C67 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C68 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C69 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C70 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C71 187.5pF
+Added Member To Class: ClassName=UCP_s30 Member=Component C72 187.5pF
+Added Member To Class: ClassName=UCP_s30 Member=Component C73 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C74 DNP
+Added Member To Class: ClassName=UCP_s30 Member=Component C75 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C76 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C77 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C78 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C79 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C80 0.1uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C81 10uF
+Added Member To Class: ClassName=UCP_s30 Member=Component C82 0.1uF
+Added Member To Class: ClassName=UCP_s34 Member=Component D2 ADUM1250
+Added Member To Class: ClassName=UCP_s30 Member=Component D6 A1212S-1WR3
+Added Member To Class: ClassName=K1 Member=Component K1_K1 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K2 Member=Component K1_K2 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K5 Member=Component K1_K5 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K7 Member=Component K1_K7 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K8 Member=Component K1_K8 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K9 Member=Component K1_K9 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K10 Member=Component K1_K10 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K11 Member=Component K1_K11 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K17 Member=Component K1_K17 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K18 Member=Component K1_K18 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K19 Member=Component K1_K19 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K22 Member=Component K1_K22 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K23 Member=Component K1_K23 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K25 Member=Component K1_K25 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K26 Member=Component K1_K26 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K27 Member=Component K1_K27 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K29 Member=Component K1_K29 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K31 Member=Component K1_K31 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K35 Member=Component K1_K35 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K36 Member=Component K1_K36 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K37 Member=Component K1_K37 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K38 Member=Component K1_K38 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K40 Member=Component K1_K40 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K42 Member=Component K1_K42 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K43 Member=Component K1_K43 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K44 Member=Component K1_K44 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K46 Member=Component K1_K46 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K47 Member=Component K1_K47 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K49 Member=Component K1_K49 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K51 Member=Component K1_K51 (K1A) RELE 12V 2A
+Added Member To Class: ClassName=K1 Member=Component K2_K1 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K3 Member=Component K2_K3 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K4 Member=Component K2_K4 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K6 Member=Component K2_K6 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K9 Member=Component K2_K9 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K10 Member=Component K2_K10 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K11 Member=Component K2_K11 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K12 Member=Component K2_K12 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K13 Member=Component K2_K13 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K14 Member=Component K2_K14 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K15 Member=Component K2_K15 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K16 Member=Component K2_K16 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K17 Member=Component K2_K17 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K20 Member=Component K2_K20 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K21 Member=Component K2_K21 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K22 Member=Component K2_K22 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K23 Member=Component K2_K23 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K24 Member=Component K2_K24 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K25 Member=Component K2_K25 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K26 Member=Component K2_K26 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K27 Member=Component K2_K27 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K28 Member=Component K2_K28 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K29 Member=Component K2_K29 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K30 Member=Component K2_K30 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K31 Member=Component K2_K31 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K32 Member=Component K2_K32 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K33 Member=Component K2_K33 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K34 Member=Component K2_K34 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K36 Member=Component K2_K36 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K37 Member=Component K2_K37 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K38 Member=Component K2_K38 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K39 Member=Component K2_K39 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K41 Member=Component K2_K41 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K45 Member=Component K2_K45 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K46 Member=Component K2_K46 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K48 Member=Component K2_K48 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K49 Member=Component K2_K49 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K50 Member=Component K2_K50 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K51 Member=Component K2_K51 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K52 Member=Component K2_K52 (K2A) RELE 12V 2A
+Added Member To Class: ClassName=K2 Member=Component K3_K2 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K3 Member=Component K3_K3 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K4 Member=Component K3_K4 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K5 Member=Component K3_K5 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K6 Member=Component K3_K6 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K7 Member=Component K3_K7 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K8 Member=Component K3_K8 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K12 Member=Component K3_K12 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K13 Member=Component K3_K13 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K14 Member=Component K3_K14 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K15 Member=Component K3_K15 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K16 Member=Component K3_K16 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K18 Member=Component K3_K18 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K19 Member=Component K3_K19 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K20 Member=Component K3_K20 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K21 Member=Component K3_K21 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K24 Member=Component K3_K24 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K28 Member=Component K3_K28 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K30 Member=Component K3_K30 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K32 Member=Component K3_K32 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K33 Member=Component K3_K33 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K34 Member=Component K3_K34 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K35 Member=Component K3_K35 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K39 Member=Component K3_K39 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K40 Member=Component K3_K40 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K41 Member=Component K3_K41 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K42 Member=Component K3_K42 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K43 Member=Component K3_K43 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K44 Member=Component K3_K44 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K45 Member=Component K3_K45 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K47 Member=Component K3_K47 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K48 Member=Component K3_K48 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K50 Member=Component K3_K50 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=K52 Member=Component K3_K52 (K3A) RELE 12V 2A
+Added Member To Class: ClassName=UCP_s30 Member=Component L3 SRF0905 2mH
+Added Member To Class: ClassName=UCP_s34 Member=Component R9 10k
+Added Member To Class: ClassName=UCP_s34 Member=Component R10 10k
+Added Member To Class: ClassName=UCP_s271 Member=Component X13_UCP_s271 (X13) PCB FOR CORE
+Added Member To Class: ClassName=UCP_s272 Member=Component X13_UCP_s272 (X13) PCB FOR CORE

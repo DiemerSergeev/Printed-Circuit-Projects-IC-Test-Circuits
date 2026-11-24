@@ -1,0 +1,606 @@
+Removed Pin From Net: NetName=RELE11 Pin=K1_K30-1
+Removed Pin From Net: NetName=COMMON_IN Pin=K1_K30-3
+Removed Pin From Net: NetName=+LCR_IN Pin=K1_K30-4
+Removed Pin From Net: NetName=RELE14 Pin=K1_K34-1
+Removed Pin From Net: NetName=COMMON_IN Pin=K1_K34-3
+Removed Pin From Net: NetName=IND- Pin=K1_K34-4
+Removed Pin From Net: NetName=IND- Pin=K1_K34-6
+Removed Pin From Net: NetName=-LCR_IN Pin=K1_K34-7
+Removed Pin From Net: NetName=GND_EXT Pin=R1_K30-2
+Removed Pin From Net: NetName=GND_EXT Pin=R1_K34-2
+Removed Pin From Net: NetName=RELE11 Pin=R2_K30-1
+Removed Pin From Net: NetName=RELE14 Pin=R2_K34-1
+Removed Pin From Net: NetName=GND_EXT Pin=VD1_K30-2
+Removed Pin From Net: NetName=GND_EXT Pin=VD1_K34-2
+Change Component Designator: OldDesignator=K1_K1 NewDesignator=K1_1
+Change Component Designator: OldDesignator=K1_K2 NewDesignator=K1_2
+Change Component Designator: OldDesignator=K1_K3 NewDesignator=K1_3
+Change Component Designator: OldDesignator=K1_K4 NewDesignator=K1_4
+Change Component Designator: OldDesignator=K1_K5 NewDesignator=K1_5
+Change Component Designator: OldDesignator=K1_K6 NewDesignator=K1_6
+Change Component Designator: OldDesignator=K1_K7 NewDesignator=K1_7
+Change Component Designator: OldDesignator=K1_K8 NewDesignator=K1_8
+Change Component Designator: OldDesignator=K1_K9 NewDesignator=K1_9
+Change Component Designator: OldDesignator=K1_K10 NewDesignator=K1_10
+Change Component Designator: OldDesignator=K1_K11 NewDesignator=K1_11
+Change Component Designator: OldDesignator=K1_K12 NewDesignator=K1_12
+Change Component Designator: OldDesignator=K1_K13 NewDesignator=K1_13
+Change Component Designator: OldDesignator=K1_K14 NewDesignator=K1_14
+Change Component Designator: OldDesignator=K1_K15 NewDesignator=K1_15
+Change Component Designator: OldDesignator=K1_K16 NewDesignator=K1_16
+Change Component Designator: OldDesignator=K1_K17 NewDesignator=K1_17
+Change Component Designator: OldDesignator=K1_K18 NewDesignator=K1_18
+Change Component Designator: OldDesignator=K1_K19 NewDesignator=K1_19
+Change Component Designator: OldDesignator=K1_K20 NewDesignator=K1_20
+Change Component Designator: OldDesignator=K1_K21 NewDesignator=K1_21
+Change Component Designator: OldDesignator=K1_K22 NewDesignator=K1_22
+Change Component Designator: OldDesignator=K1_K23 NewDesignator=K1_23
+Change Component Designator: OldDesignator=K1_K24 NewDesignator=K1_24
+Change Component Designator: OldDesignator=K1_K25 NewDesignator=K1_25
+Change Component Designator: OldDesignator=K1_K26 NewDesignator=K1_26
+Change Component Designator: OldDesignator=K1_K27 NewDesignator=K1_27
+Change Component Designator: OldDesignator=K1_K28 NewDesignator=K1_28
+Change Component Designator: OldDesignator=K1_K29 NewDesignator=K1_30
+Change Component Designator: OldDesignator=K1_K31 NewDesignator=K1_31
+Change Component Designator: OldDesignator=K1_K32 NewDesignator=K1_32
+Change Component Designator: OldDesignator=K1_K33 NewDesignator=K1_33
+Change Component Designator: OldDesignator=K1_K35 NewDesignator=K1_34
+Change Component Designator: OldDesignator=K1_K36 NewDesignator=K1_35
+Change Component Designator: OldDesignator=K1_K37 NewDesignator=K1_37
+Change Component Designator: OldDesignator=K1_K38 NewDesignator=K1_38
+Change Component Designator: OldDesignator=K1_K39 NewDesignator=K1_39
+Change Component Designator: OldDesignator=K1_K40 NewDesignator=K1_40
+Change Component Designator: OldDesignator=K1_K41 NewDesignator=K1_41
+Change Component Designator: OldDesignator=K1_K42 NewDesignator=K1_42
+Change Component Designator: OldDesignator=K1_K43 NewDesignator=K1_43
+Change Component Designator: OldDesignator=K1_K44 NewDesignator=K1_44
+Change Component Designator: OldDesignator=K1_K45 NewDesignator=K1_45
+Change Component Designator: OldDesignator=K1_K46 NewDesignator=K1_46
+Change Component Designator: OldDesignator=K1_K47 NewDesignator=K1_47
+Change Component Designator: OldDesignator=K1_K48 NewDesignator=K1_48
+Change Component Designator: OldDesignator=K1_K49 NewDesignator=K1_49
+Change Component Designator: OldDesignator=K1_K50 NewDesignator=K1_50
+Change Component Designator: OldDesignator=K1_K51 NewDesignator=K1_51
+Change Component Designator: OldDesignator=K1_K52 NewDesignator=K1_52
+Change Component Designator: OldDesignator=R1_K1 NewDesignator=R1_1
+Change Component Designator: OldDesignator=R1_K2 NewDesignator=R1_2
+Change Component Designator: OldDesignator=R1_K3 NewDesignator=R1_3
+Change Component Designator: OldDesignator=R1_K4 NewDesignator=R1_4
+Change Component Designator: OldDesignator=R1_K5 NewDesignator=R1_5
+Change Component Designator: OldDesignator=R1_K6 NewDesignator=R1_6
+Change Component Designator: OldDesignator=R1_K7 NewDesignator=R1_7
+Change Component Designator: OldDesignator=R1_K8 NewDesignator=R1_8
+Change Component Designator: OldDesignator=R1_K9 NewDesignator=R1_9
+Change Component Designator: OldDesignator=R1_K10 NewDesignator=R1_10
+Change Component Designator: OldDesignator=R1_K11 NewDesignator=R1_11
+Change Component Designator: OldDesignator=R1_K12 NewDesignator=R1_12
+Change Component Designator: OldDesignator=R1_K13 NewDesignator=R1_13
+Change Component Designator: OldDesignator=R1_K14 NewDesignator=R1_14
+Change Component Designator: OldDesignator=R1_K15 NewDesignator=R1_15
+Change Component Designator: OldDesignator=R1_K16 NewDesignator=R1_16
+Change Component Designator: OldDesignator=R1_K17 NewDesignator=R1_17
+Change Component Designator: OldDesignator=R1_K18 NewDesignator=R1_18
+Change Component Designator: OldDesignator=R1_K19 NewDesignator=R1_19
+Change Component Designator: OldDesignator=R1_K20 NewDesignator=R1_20
+Change Component Designator: OldDesignator=R1_K21 NewDesignator=R1_21
+Change Component Designator: OldDesignator=R1_K22 NewDesignator=R1_22
+Change Component Designator: OldDesignator=R1_K23 NewDesignator=R1_23
+Change Component Designator: OldDesignator=R1_K24 NewDesignator=R1_24
+Change Component Designator: OldDesignator=R1_K25 NewDesignator=R1_25
+Change Component Designator: OldDesignator=R1_K26 NewDesignator=R1_26
+Change Component Designator: OldDesignator=R1_K27 NewDesignator=R1_27
+Change Component Designator: OldDesignator=R1_K28 NewDesignator=R1_28
+Change Component Designator: OldDesignator=R1_K29 NewDesignator=R1_30
+Change Component Designator: OldDesignator=R1_K31 NewDesignator=R1_31
+Change Component Designator: OldDesignator=R1_K32 NewDesignator=R1_32
+Change Component Designator: OldDesignator=R1_K33 NewDesignator=R1_33
+Change Component Designator: OldDesignator=R1_K35 NewDesignator=R1_34
+Change Component Designator: OldDesignator=R1_K36 NewDesignator=R1_35
+Change Component Designator: OldDesignator=R1_K37 NewDesignator=R1_37
+Change Component Designator: OldDesignator=R1_K38 NewDesignator=R1_38
+Change Component Designator: OldDesignator=R1_K39 NewDesignator=R1_39
+Change Component Designator: OldDesignator=R1_K40 NewDesignator=R1_40
+Change Component Designator: OldDesignator=R1_K41 NewDesignator=R1_41
+Change Component Designator: OldDesignator=R1_K42 NewDesignator=R1_42
+Change Component Designator: OldDesignator=R1_K43 NewDesignator=R1_43
+Change Component Designator: OldDesignator=R1_K44 NewDesignator=R1_44
+Change Component Designator: OldDesignator=R1_K45 NewDesignator=R1_45
+Change Component Designator: OldDesignator=R1_K46 NewDesignator=R1_46
+Change Component Designator: OldDesignator=R1_K47 NewDesignator=R1_47
+Change Component Designator: OldDesignator=R1_K48 NewDesignator=R1_48
+Change Component Designator: OldDesignator=R1_K49 NewDesignator=R1_49
+Change Component Designator: OldDesignator=R1_K50 NewDesignator=R1_50
+Change Component Designator: OldDesignator=R1_K51 NewDesignator=R1_51
+Change Component Designator: OldDesignator=R1_K52 NewDesignator=R1_52
+Change Component Designator: OldDesignator=R2_K1 NewDesignator=R2_1
+Change Component Designator: OldDesignator=R2_K2 NewDesignator=R2_2
+Change Component Designator: OldDesignator=R2_K3 NewDesignator=R2_3
+Change Component Designator: OldDesignator=R2_K4 NewDesignator=R2_4
+Change Component Designator: OldDesignator=R2_K5 NewDesignator=R2_5
+Change Component Designator: OldDesignator=R2_K6 NewDesignator=R2_6
+Change Component Designator: OldDesignator=R2_K7 NewDesignator=R2_7
+Change Component Designator: OldDesignator=R2_K8 NewDesignator=R2_8
+Change Component Designator: OldDesignator=R2_K9 NewDesignator=R2_9
+Change Component Designator: OldDesignator=R2_K10 NewDesignator=R2_10
+Change Component Designator: OldDesignator=R2_K11 NewDesignator=R2_11
+Change Component Designator: OldDesignator=R2_K12 NewDesignator=R2_12
+Change Component Designator: OldDesignator=R2_K13 NewDesignator=R2_13
+Change Component Designator: OldDesignator=R2_K14 NewDesignator=R2_14
+Change Component Designator: OldDesignator=R2_K15 NewDesignator=R2_15
+Change Component Designator: OldDesignator=R2_K16 NewDesignator=R2_16
+Change Component Designator: OldDesignator=R2_K17 NewDesignator=R2_17
+Change Component Designator: OldDesignator=R2_K18 NewDesignator=R2_18
+Change Component Designator: OldDesignator=R2_K19 NewDesignator=R2_19
+Change Component Designator: OldDesignator=R2_K20 NewDesignator=R2_20
+Change Component Designator: OldDesignator=R2_K21 NewDesignator=R2_21
+Change Component Designator: OldDesignator=R2_K22 NewDesignator=R2_22
+Change Component Designator: OldDesignator=R2_K23 NewDesignator=R2_23
+Change Component Designator: OldDesignator=R2_K24 NewDesignator=R2_24
+Change Component Designator: OldDesignator=R2_K25 NewDesignator=R2_25
+Change Component Designator: OldDesignator=R2_K26 NewDesignator=R2_26
+Change Component Designator: OldDesignator=R2_K27 NewDesignator=R2_27
+Change Component Designator: OldDesignator=R2_K28 NewDesignator=R2_28
+Change Component Designator: OldDesignator=R2_K29 NewDesignator=R2_30
+Change Component Designator: OldDesignator=R2_K31 NewDesignator=R2_31
+Change Component Designator: OldDesignator=R2_K32 NewDesignator=R2_32
+Change Component Designator: OldDesignator=R2_K33 NewDesignator=R2_33
+Change Component Designator: OldDesignator=R2_K35 NewDesignator=R2_34
+Change Component Designator: OldDesignator=R2_K36 NewDesignator=R2_35
+Change Component Designator: OldDesignator=R2_K37 NewDesignator=R2_37
+Change Component Designator: OldDesignator=R2_K38 NewDesignator=R2_38
+Change Component Designator: OldDesignator=R2_K39 NewDesignator=R2_39
+Change Component Designator: OldDesignator=R2_K40 NewDesignator=R2_40
+Change Component Designator: OldDesignator=R2_K41 NewDesignator=R2_41
+Change Component Designator: OldDesignator=R2_K42 NewDesignator=R2_42
+Change Component Designator: OldDesignator=R2_K43 NewDesignator=R2_43
+Change Component Designator: OldDesignator=R2_K44 NewDesignator=R2_44
+Change Component Designator: OldDesignator=R2_K45 NewDesignator=R2_45
+Change Component Designator: OldDesignator=R2_K46 NewDesignator=R2_46
+Change Component Designator: OldDesignator=R2_K47 NewDesignator=R2_47
+Change Component Designator: OldDesignator=R2_K48 NewDesignator=R2_48
+Change Component Designator: OldDesignator=R2_K49 NewDesignator=R2_49
+Change Component Designator: OldDesignator=R2_K50 NewDesignator=R2_50
+Change Component Designator: OldDesignator=R2_K51 NewDesignator=R2_51
+Change Component Designator: OldDesignator=R2_K52 NewDesignator=R2_52
+Change Component Designator: OldDesignator=VD1_K1 NewDesignator=VD1_1
+Change Component Designator: OldDesignator=VD1_K2 NewDesignator=VD1_2
+Change Component Designator: OldDesignator=VD1_K3 NewDesignator=VD1_3
+Change Component Designator: OldDesignator=VD1_K4 NewDesignator=VD1_4
+Change Component Designator: OldDesignator=VD1_K5 NewDesignator=VD1_5
+Change Component Designator: OldDesignator=VD1_K6 NewDesignator=VD1_6
+Change Component Designator: OldDesignator=VD1_K7 NewDesignator=VD1_7
+Change Component Designator: OldDesignator=VD1_K8 NewDesignator=VD1_8
+Change Component Designator: OldDesignator=VD1_K9 NewDesignator=VD1_9
+Change Component Designator: OldDesignator=VD1_K10 NewDesignator=VD1_10
+Change Component Designator: OldDesignator=VD1_K11 NewDesignator=VD1_11
+Change Component Designator: OldDesignator=VD1_K12 NewDesignator=VD1_12
+Change Component Designator: OldDesignator=VD1_K13 NewDesignator=VD1_13
+Change Component Designator: OldDesignator=VD1_K14 NewDesignator=VD1_14
+Change Component Designator: OldDesignator=VD1_K15 NewDesignator=VD1_15
+Change Component Designator: OldDesignator=VD1_K16 NewDesignator=VD1_16
+Change Component Designator: OldDesignator=VD1_K17 NewDesignator=VD1_17
+Change Component Designator: OldDesignator=VD1_K18 NewDesignator=VD1_18
+Change Component Designator: OldDesignator=VD1_K19 NewDesignator=VD1_19
+Change Component Designator: OldDesignator=VD1_K20 NewDesignator=VD1_20
+Change Component Designator: OldDesignator=VD1_K21 NewDesignator=VD1_21
+Change Component Designator: OldDesignator=VD1_K22 NewDesignator=VD1_22
+Change Component Designator: OldDesignator=VD1_K23 NewDesignator=VD1_23
+Change Component Designator: OldDesignator=VD1_K24 NewDesignator=VD1_24
+Change Component Designator: OldDesignator=VD1_K25 NewDesignator=VD1_25
+Change Component Designator: OldDesignator=VD1_K26 NewDesignator=VD1_26
+Change Component Designator: OldDesignator=VD1_K27 NewDesignator=VD1_27
+Change Component Designator: OldDesignator=VD1_K28 NewDesignator=VD1_28
+Change Component Designator: OldDesignator=VD1_K29 NewDesignator=VD1_30
+Change Component Designator: OldDesignator=VD1_K31 NewDesignator=VD1_31
+Change Component Designator: OldDesignator=VD1_K32 NewDesignator=VD1_32
+Change Component Designator: OldDesignator=VD1_K33 NewDesignator=VD1_33
+Change Component Designator: OldDesignator=VD1_K35 NewDesignator=VD1_34
+Change Component Designator: OldDesignator=VD1_K36 NewDesignator=VD1_35
+Change Component Designator: OldDesignator=VD1_K37 NewDesignator=VD1_37
+Change Component Designator: OldDesignator=VD1_K38 NewDesignator=VD1_38
+Change Component Designator: OldDesignator=VD1_K39 NewDesignator=VD1_39
+Change Component Designator: OldDesignator=VD1_K40 NewDesignator=VD1_40
+Change Component Designator: OldDesignator=VD1_K41 NewDesignator=VD1_41
+Change Component Designator: OldDesignator=VD1_K42 NewDesignator=VD1_42
+Change Component Designator: OldDesignator=VD1_K43 NewDesignator=VD1_43
+Change Component Designator: OldDesignator=VD1_K44 NewDesignator=VD1_44
+Change Component Designator: OldDesignator=VD1_K45 NewDesignator=VD1_45
+Change Component Designator: OldDesignator=VD1_K46 NewDesignator=VD1_46
+Change Component Designator: OldDesignator=VD1_K47 NewDesignator=VD1_47
+Change Component Designator: OldDesignator=VD1_K48 NewDesignator=VD1_48
+Change Component Designator: OldDesignator=VD1_K49 NewDesignator=VD1_49
+Change Component Designator: OldDesignator=VD1_K50 NewDesignator=VD1_50
+Change Component Designator: OldDesignator=VD1_K51 NewDesignator=VD1_51
+Change Component Designator: OldDesignator=VD1_K52 NewDesignator=VD1_52
+Added Component: Designator=K1_29(IM06)
+Added Component: Designator=K1_36(IM06)
+Added Component: Designator=R1_29(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R1_36(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_29(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_36(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD1_29(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD1_36(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=RELE11 Pin=K1_29-1
+Added Pin To Net: NetName=COMMON_IN Pin=K1_29-3
+Added Pin To Net: NetName=+LCR_IN Pin=K1_29-4
+Added Pin To Net: NetName=RELE14 Pin=K1_36-1
+Added Pin To Net: NetName=COMMON_IN Pin=K1_36-3
+Added Pin To Net: NetName=IND- Pin=K1_36-4
+Added Pin To Net: NetName=IND- Pin=K1_36-6
+Added Pin To Net: NetName=-LCR_IN Pin=K1_36-7
+Added Pin To Net: NetName=GND_EXT Pin=R1_29-2
+Added Pin To Net: NetName=GND_EXT Pin=R1_36-2
+Added Pin To Net: NetName=RELE11 Pin=R2_29-1
+Added Pin To Net: NetName=RELE14 Pin=R2_36-1
+Added Pin To Net: NetName=GND_EXT Pin=VD1_29-2
+Added Pin To Net: NetName=GND_EXT Pin=VD1_36-2
+Change Net Name : Old Net Name=NetK1_K1_2 New Net Name=NetK1_1_2
+Change Net Name : Old Net Name=NetK1_K1_5 New Net Name=NetK1_1_5
+Change Net Name : Old Net Name=NetK1_K1_6 New Net Name=NetK1_1_6
+Change Net Name : Old Net Name=NetK1_K1_7 New Net Name=NetK1_1_7
+Change Net Name : Old Net Name=NetK1_K1_8 New Net Name=NetK1_1_8
+Change Net Name : Old Net Name=NetK1_K2_2 New Net Name=NetK1_2_2
+Change Net Name : Old Net Name=NetK1_K2_5 New Net Name=NetK1_2_5
+Change Net Name : Old Net Name=NetK1_K2_6 New Net Name=NetK1_2_6
+Change Net Name : Old Net Name=NetK1_K2_7 New Net Name=NetK1_2_7
+Change Net Name : Old Net Name=NetK1_K2_8 New Net Name=NetK1_2_8
+Change Net Name : Old Net Name=NetK1_K3_2 New Net Name=NetK1_3_2
+Change Net Name : Old Net Name=NetK1_K3_5 New Net Name=NetK1_3_5
+Change Net Name : Old Net Name=NetK1_K3_6 New Net Name=NetK1_3_6
+Change Net Name : Old Net Name=NetK1_K3_7 New Net Name=NetK1_3_7
+Change Net Name : Old Net Name=NetK1_K3_8 New Net Name=NetK1_3_8
+Change Net Name : Old Net Name=NetK1_K4_2 New Net Name=NetK1_4_2
+Change Net Name : Old Net Name=NetK1_K4_5 New Net Name=NetK1_4_5
+Change Net Name : Old Net Name=NetK1_K4_6 New Net Name=NetK1_4_6
+Change Net Name : Old Net Name=NetK1_K4_7 New Net Name=NetK1_4_7
+Change Net Name : Old Net Name=NetK1_K4_8 New Net Name=NetK1_4_8
+Change Net Name : Old Net Name=NetK1_K5_2 New Net Name=NetK1_5_2
+Change Net Name : Old Net Name=NetK1_K5_5 New Net Name=NetK1_5_5
+Change Net Name : Old Net Name=NetK1_K5_6 New Net Name=NetK1_5_6
+Change Net Name : Old Net Name=NetK1_K5_7 New Net Name=NetK1_5_7
+Change Net Name : Old Net Name=NetK1_K5_8 New Net Name=NetK1_5_8
+Change Net Name : Old Net Name=NetK1_K6_2 New Net Name=NetK1_6_2
+Change Net Name : Old Net Name=NetK1_K6_5 New Net Name=NetK1_6_5
+Change Net Name : Old Net Name=NetK1_K6_6 New Net Name=NetK1_6_6
+Change Net Name : Old Net Name=NetK1_K6_7 New Net Name=NetK1_6_7
+Change Net Name : Old Net Name=NetK1_K6_8 New Net Name=NetK1_6_8
+Change Net Name : Old Net Name=NetK1_K7_2 New Net Name=NetK1_7_2
+Change Net Name : Old Net Name=NetK1_K7_5 New Net Name=NetK1_7_5
+Change Net Name : Old Net Name=NetK1_K7_6 New Net Name=NetK1_7_6
+Change Net Name : Old Net Name=NetK1_K7_7 New Net Name=NetK1_7_7
+Change Net Name : Old Net Name=NetK1_K7_8 New Net Name=NetK1_7_8
+Change Net Name : Old Net Name=NetK1_K8_2 New Net Name=NetK1_8_2
+Change Net Name : Old Net Name=NetK1_K8_5 New Net Name=NetK1_8_5
+Change Net Name : Old Net Name=NetK1_K8_6 New Net Name=NetK1_8_6
+Change Net Name : Old Net Name=NetK1_K8_7 New Net Name=NetK1_8_7
+Change Net Name : Old Net Name=NetK1_K8_8 New Net Name=NetK1_8_8
+Change Net Name : Old Net Name=NetK1_K9_2 New Net Name=NetK1_9_2
+Change Net Name : Old Net Name=NetK1_K9_7 New Net Name=NetK1_9_7
+Change Net Name : Old Net Name=NetK1_K9_8 New Net Name=NetK1_9_8
+Change Net Name : Old Net Name=NetK1_K10_2 New Net Name=NetK1_10_2
+Change Net Name : Old Net Name=NetK1_K10_7 New Net Name=NetK1_10_7
+Change Net Name : Old Net Name=NetK1_K10_8 New Net Name=NetK1_10_8
+Change Net Name : Old Net Name=NetK1_K11_2 New Net Name=NetK1_11_2
+Change Net Name : Old Net Name=NetK1_K11_5 New Net Name=NetK1_11_5
+Change Net Name : Old Net Name=NetK1_K11_6 New Net Name=NetK1_11_6
+Change Net Name : Old Net Name=NetK1_K11_7 New Net Name=NetK1_11_7
+Change Net Name : Old Net Name=NetK1_K11_8 New Net Name=NetK1_11_8
+Change Net Name : Old Net Name=NetK1_K12_2 New Net Name=NetK1_12_2
+Change Net Name : Old Net Name=NetK1_K12_5 New Net Name=NetK1_12_5
+Change Net Name : Old Net Name=NetK1_K12_6 New Net Name=NetK1_12_6
+Change Net Name : Old Net Name=NetK1_K12_7 New Net Name=NetK1_12_7
+Change Net Name : Old Net Name=NetK1_K12_8 New Net Name=NetK1_12_8
+Change Net Name : Old Net Name=NetK1_K13_2 New Net Name=NetK1_13_2
+Change Net Name : Old Net Name=NetK1_K13_7 New Net Name=NetK1_13_7
+Change Net Name : Old Net Name=NetK1_K13_8 New Net Name=NetK1_13_8
+Change Net Name : Old Net Name=NetK1_K14_2 New Net Name=NetK1_14_2
+Change Net Name : Old Net Name=NetK1_K14_7 New Net Name=NetK1_14_7
+Change Net Name : Old Net Name=NetK1_K14_8 New Net Name=NetK1_14_8
+Change Net Name : Old Net Name=NetK1_K15_2 New Net Name=NetK1_15_2
+Change Net Name : Old Net Name=NetK1_K15_5 New Net Name=NetK1_15_5
+Change Net Name : Old Net Name=NetK1_K15_6 New Net Name=NetK1_15_6
+Change Net Name : Old Net Name=NetK1_K15_7 New Net Name=NetK1_15_7
+Change Net Name : Old Net Name=NetK1_K15_8 New Net Name=NetK1_15_8
+Change Net Name : Old Net Name=NetK1_K16_2 New Net Name=NetK1_16_2
+Change Net Name : Old Net Name=NetK1_K16_5 New Net Name=NetK1_16_5
+Change Net Name : Old Net Name=NetK1_K16_6 New Net Name=NetK1_16_6
+Change Net Name : Old Net Name=NetK1_K16_7 New Net Name=NetK1_16_7
+Change Net Name : Old Net Name=NetK1_K16_8 New Net Name=NetK1_16_8
+Change Net Name : Old Net Name=NetK1_K17_2 New Net Name=NetK1_17_2
+Change Net Name : Old Net Name=NetK1_K17_7 New Net Name=NetK1_17_7
+Change Net Name : Old Net Name=NetK1_K17_8 New Net Name=NetK1_17_8
+Change Net Name : Old Net Name=NetK1_K18_2 New Net Name=NetK1_18_2
+Change Net Name : Old Net Name=NetK1_K18_7 New Net Name=NetK1_18_7
+Change Net Name : Old Net Name=NetK1_K18_8 New Net Name=NetK1_18_8
+Change Net Name : Old Net Name=NetK1_K19_2 New Net Name=NetK1_19_2
+Change Net Name : Old Net Name=NetK1_K19_7 New Net Name=NetK1_19_7
+Change Net Name : Old Net Name=NetK1_K19_8 New Net Name=NetK1_19_8
+Change Net Name : Old Net Name=NetK1_K20_2 New Net Name=NetK1_20_2
+Change Net Name : Old Net Name=NetK1_K20_7 New Net Name=NetK1_20_7
+Change Net Name : Old Net Name=NetK1_K20_8 New Net Name=NetK1_20_8
+Change Net Name : Old Net Name=NetK1_K21_2 New Net Name=NetK1_21_2
+Change Net Name : Old Net Name=NetK1_K21_5 New Net Name=NetK1_21_5
+Change Net Name : Old Net Name=NetK1_K21_6 New Net Name=NetK1_21_6
+Change Net Name : Old Net Name=NetK1_K21_7 New Net Name=NetK1_21_7
+Change Net Name : Old Net Name=NetK1_K21_8 New Net Name=NetK1_21_8
+Change Net Name : Old Net Name=NetK1_K22_2 New Net Name=NetK1_22_2
+Change Net Name : Old Net Name=NetK1_K22_5 New Net Name=NetK1_22_5
+Change Net Name : Old Net Name=NetK1_K22_6 New Net Name=NetK1_22_6
+Change Net Name : Old Net Name=NetK1_K22_7 New Net Name=NetK1_22_7
+Change Net Name : Old Net Name=NetK1_K22_8 New Net Name=NetK1_22_8
+Change Net Name : Old Net Name=NetK1_K23_2 New Net Name=NetK1_23_2
+Change Net Name : Old Net Name=NetK1_K23_5 New Net Name=NetK1_23_5
+Change Net Name : Old Net Name=NetK1_K23_6 New Net Name=NetK1_23_6
+Change Net Name : Old Net Name=NetK1_K23_7 New Net Name=NetK1_23_7
+Change Net Name : Old Net Name=NetK1_K23_8 New Net Name=NetK1_23_8
+Change Net Name : Old Net Name=NetK1_K24_2 New Net Name=NetK1_24_2
+Change Net Name : Old Net Name=NetK1_K24_5 New Net Name=NetK1_24_5
+Change Net Name : Old Net Name=NetK1_K24_6 New Net Name=NetK1_24_6
+Change Net Name : Old Net Name=NetK1_K24_7 New Net Name=NetK1_24_7
+Change Net Name : Old Net Name=NetK1_K24_8 New Net Name=NetK1_24_8
+Change Net Name : Old Net Name=NetK1_K25_4 New Net Name=NetK1_25_4
+Change Net Name : Old Net Name=NetK1_K25_7 New Net Name=NetK1_25_7
+Change Net Name : Old Net Name=NetK1_K25_8 New Net Name=NetK1_25_8
+Change Net Name : Old Net Name=NetK1_K26_4 New Net Name=NetK1_26_4
+Change Net Name : Old Net Name=NetK1_K26_7 New Net Name=NetK1_26_7
+Change Net Name : Old Net Name=NetK1_K26_8 New Net Name=NetK1_26_8
+Change Net Name : Old Net Name=NetK1_K27_4 New Net Name=NetK1_27_4
+Change Net Name : Old Net Name=NetK1_K27_7 New Net Name=NetK1_27_7
+Change Net Name : Old Net Name=NetK1_K27_8 New Net Name=NetK1_27_8
+Change Net Name : Old Net Name=NetK1_K28_4 New Net Name=NetK1_28_4
+Change Net Name : Old Net Name=NetK1_K28_7 New Net Name=NetK1_28_7
+Change Net Name : Old Net Name=NetK1_K28_8 New Net Name=NetK1_28_8
+Change Net Name : Old Net Name=NetK1_K29_4 New Net Name=NetK1_30_4
+Change Net Name : Old Net Name=NetK1_K29_7 New Net Name=NetK1_30_7
+Change Net Name : Old Net Name=NetK1_K29_8 New Net Name=NetK1_30_8
+Change Net Name : Old Net Name=NetK1_K31_4 New Net Name=NetK1_31_4
+Change Net Name : Old Net Name=NetK1_K31_7 New Net Name=NetK1_31_7
+Change Net Name : Old Net Name=NetK1_K31_8 New Net Name=NetK1_31_8
+Change Net Name : Old Net Name=NetK1_K32_2 New Net Name=NetK1_32_2
+Change Net Name : Old Net Name=NetK1_K32_5 New Net Name=NetK1_32_5
+Change Net Name : Old Net Name=NetK1_K32_8 New Net Name=NetK1_32_8
+Change Net Name : Old Net Name=NetK1_K33_4 New Net Name=NetK1_33_4
+Change Net Name : Old Net Name=NetK1_K33_7 New Net Name=NetK1_33_7
+Change Net Name : Old Net Name=NetK1_K33_8 New Net Name=NetK1_33_8
+Change Net Name : Old Net Name=NetK1_K35_4 New Net Name=NetK1_34_4
+Change Net Name : Old Net Name=NetK1_K35_7 New Net Name=NetK1_34_7
+Change Net Name : Old Net Name=NetK1_K35_8 New Net Name=NetK1_34_8
+Change Net Name : Old Net Name=NetK1_K36_2 New Net Name=NetK1_35_2
+Change Net Name : Old Net Name=NetK1_K36_5 New Net Name=NetK1_35_5
+Change Net Name : Old Net Name=NetK1_K36_8 New Net Name=NetK1_35_8
+Change Net Name : Old Net Name=NetK1_K37_2 New Net Name=NetK1_37_2
+Change Net Name : Old Net Name=NetK1_K37_5 New Net Name=NetK1_37_5
+Change Net Name : Old Net Name=NetK1_K37_8 New Net Name=NetK1_37_8
+Change Net Name : Old Net Name=NetK1_K38_2 New Net Name=NetK1_38_2
+Change Net Name : Old Net Name=NetK1_K38_5 New Net Name=NetK1_38_5
+Change Net Name : Old Net Name=NetK1_K38_8 New Net Name=NetK1_38_8
+Change Net Name : Old Net Name=NetK1_K39_4 New Net Name=NetK1_39_4
+Change Net Name : Old Net Name=NetK1_K39_7 New Net Name=NetK1_39_7
+Change Net Name : Old Net Name=NetK1_K39_8 New Net Name=NetK1_39_8
+Change Net Name : Old Net Name=NetK1_K40_4 New Net Name=NetK1_40_4
+Change Net Name : Old Net Name=NetK1_K40_7 New Net Name=NetK1_40_7
+Change Net Name : Old Net Name=NetK1_K40_8 New Net Name=NetK1_40_8
+Change Net Name : Old Net Name=NetK1_K41_4 New Net Name=NetK1_41_4
+Change Net Name : Old Net Name=NetK1_K41_7 New Net Name=NetK1_41_7
+Change Net Name : Old Net Name=NetK1_K41_8 New Net Name=NetK1_41_8
+Change Net Name : Old Net Name=NetK1_K42_2 New Net Name=NetK1_42_2
+Change Net Name : Old Net Name=NetK1_K42_3 New Net Name=NetK1_42_3
+Change Net Name : Old Net Name=NetK1_K42_5 New Net Name=NetK1_42_5
+Change Net Name : Old Net Name=NetK1_K42_8 New Net Name=NetK1_42_8
+Change Net Name : Old Net Name=NetK1_K43_2 New Net Name=NetK1_43_2
+Change Net Name : Old Net Name=NetK1_K43_5 New Net Name=NetK1_43_5
+Change Net Name : Old Net Name=NetK1_K43_8 New Net Name=NetK1_43_8
+Change Net Name : Old Net Name=NetK1_K44_4 New Net Name=NetK1_44_4
+Change Net Name : Old Net Name=NetK1_K44_7 New Net Name=NetK1_44_7
+Change Net Name : Old Net Name=NetK1_K44_8 New Net Name=NetK1_44_8
+Change Net Name : Old Net Name=NetK1_K45_2 New Net Name=NetK1_45_2
+Change Net Name : Old Net Name=NetK1_K45_5 New Net Name=NetK1_45_5
+Change Net Name : Old Net Name=NetK1_K45_8 New Net Name=NetK1_45_8
+Change Net Name : Old Net Name=NetK1_K46_2 New Net Name=NetK1_46_2
+Change Net Name : Old Net Name=NetK1_K46_5 New Net Name=NetK1_46_5
+Change Net Name : Old Net Name=NetK1_K46_8 New Net Name=NetK1_46_8
+Change Net Name : Old Net Name=NetK1_K47_2 New Net Name=NetK1_47_2
+Change Net Name : Old Net Name=NetK1_K47_5 New Net Name=NetK1_47_5
+Change Net Name : Old Net Name=NetK1_K47_8 New Net Name=NetK1_47_8
+Change Net Name : Old Net Name=NetK1_K48_2 New Net Name=NetK1_48_2
+Change Net Name : Old Net Name=NetK1_K48_5 New Net Name=NetK1_48_5
+Change Net Name : Old Net Name=NetK1_K48_8 New Net Name=NetK1_48_8
+Change Net Name : Old Net Name=NetK1_K49_2 New Net Name=NetK1_49_2
+Change Net Name : Old Net Name=NetK1_K49_5 New Net Name=NetK1_49_5
+Change Net Name : Old Net Name=NetK1_K49_8 New Net Name=NetK1_49_8
+Change Net Name : Old Net Name=NetK1_K50_2 New Net Name=NetK1_50_2
+Change Net Name : Old Net Name=NetK1_K50_5 New Net Name=NetK1_50_5
+Change Net Name : Old Net Name=NetK1_K50_8 New Net Name=NetK1_50_8
+Change Net Name : Old Net Name=NetK1_K51_2 New Net Name=NetK1_51_2
+Change Net Name : Old Net Name=NetK1_K51_5 New Net Name=NetK1_51_5
+Change Net Name : Old Net Name=NetK1_K51_8 New Net Name=NetK1_51_8
+Change Net Name : Old Net Name=NetK1_K52_2 New Net Name=NetK1_52_2
+Change Net Name : Old Net Name=NetK1_K52_5 New Net Name=NetK1_52_5
+Change Net Name : Old Net Name=NetK1_K52_8 New Net Name=NetK1_52_8
+Change Net Name : Old Net Name=NetR2_K1_2 New Net Name=NetR2_1_2
+Change Net Name : Old Net Name=NetR2_K2_2 New Net Name=NetR2_2_2
+Change Net Name : Old Net Name=NetR2_K3_2 New Net Name=NetR2_3_2
+Change Net Name : Old Net Name=NetR2_K4_2 New Net Name=NetR2_4_2
+Change Net Name : Old Net Name=NetR2_K5_2 New Net Name=NetR2_5_2
+Change Net Name : Old Net Name=NetR2_K6_2 New Net Name=NetR2_6_2
+Change Net Name : Old Net Name=NetR2_K7_2 New Net Name=NetR2_7_2
+Change Net Name : Old Net Name=NetR2_K8_2 New Net Name=NetR2_8_2
+Change Net Name : Old Net Name=NetR2_K9_2 New Net Name=NetR2_9_2
+Change Net Name : Old Net Name=NetR2_K10_2 New Net Name=NetR2_10_2
+Change Net Name : Old Net Name=NetR2_K11_2 New Net Name=NetR2_11_2
+Change Net Name : Old Net Name=NetR2_K12_2 New Net Name=NetR2_12_2
+Change Net Name : Old Net Name=NetR2_K13_2 New Net Name=NetR2_13_2
+Change Net Name : Old Net Name=NetR2_K14_2 New Net Name=NetR2_14_2
+Change Net Name : Old Net Name=NetR2_K15_2 New Net Name=NetR2_15_2
+Change Net Name : Old Net Name=NetR2_K16_2 New Net Name=NetR2_16_2
+Change Net Name : Old Net Name=NetR2_K17_2 New Net Name=NetR2_17_2
+Change Net Name : Old Net Name=NetR2_K18_2 New Net Name=NetR2_18_2
+Change Net Name : Old Net Name=NetR2_K19_2 New Net Name=NetR2_19_2
+Change Net Name : Old Net Name=NetR2_K20_2 New Net Name=NetR2_20_2
+Change Net Name : Old Net Name=NetR2_K21_2 New Net Name=NetR2_21_2
+Change Net Name : Old Net Name=NetR2_K22_2 New Net Name=NetR2_22_2
+Change Net Name : Old Net Name=NetR2_K23_2 New Net Name=NetR2_23_2
+Change Net Name : Old Net Name=NetR2_K24_2 New Net Name=NetR2_24_2
+Change Net Name : Old Net Name=NetR2_K25_2 New Net Name=NetR2_25_2
+Change Net Name : Old Net Name=NetR2_K26_2 New Net Name=NetR2_26_2
+Change Net Name : Old Net Name=NetR2_K27_2 New Net Name=NetR2_27_2
+Change Net Name : Old Net Name=NetR2_K28_2 New Net Name=NetR2_28_2
+Change Net Name : Old Net Name=NetR2_K29_2 New Net Name=NetR2_30_2
+Change Net Name : Old Net Name=NetR2_K31_2 New Net Name=NetR2_31_2
+Change Net Name : Old Net Name=NetR2_K32_2 New Net Name=NetR2_32_2
+Change Net Name : Old Net Name=NetR2_K33_2 New Net Name=NetR2_33_2
+Change Net Name : Old Net Name=NetR2_K35_2 New Net Name=NetR2_34_2
+Change Net Name : Old Net Name=NetR2_K36_2 New Net Name=NetR2_35_2
+Change Net Name : Old Net Name=NetR2_K37_2 New Net Name=NetR2_37_2
+Change Net Name : Old Net Name=NetR2_K38_2 New Net Name=NetR2_38_2
+Change Net Name : Old Net Name=NetR2_K39_2 New Net Name=NetR2_39_2
+Change Net Name : Old Net Name=NetR2_K40_2 New Net Name=NetR2_40_2
+Change Net Name : Old Net Name=NetR2_K41_2 New Net Name=NetR2_41_2
+Change Net Name : Old Net Name=NetR2_K42_2 New Net Name=NetR2_42_2
+Change Net Name : Old Net Name=NetR2_K43_2 New Net Name=NetR2_43_2
+Change Net Name : Old Net Name=NetR2_K44_2 New Net Name=NetR2_44_2
+Change Net Name : Old Net Name=NetR2_K45_2 New Net Name=NetR2_45_2
+Change Net Name : Old Net Name=NetR2_K46_2 New Net Name=NetR2_46_2
+Change Net Name : Old Net Name=NetR2_K47_2 New Net Name=NetR2_47_2
+Change Net Name : Old Net Name=NetR2_K48_2 New Net Name=NetR2_48_2
+Change Net Name : Old Net Name=NetR2_K49_2 New Net Name=NetR2_49_2
+Change Net Name : Old Net Name=NetR2_K50_2 New Net Name=NetR2_50_2
+Change Net Name : Old Net Name=NetR2_K51_2 New Net Name=NetR2_51_2
+Change Net Name : Old Net Name=NetR2_K52_2 New Net Name=NetR2_52_2
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists
+Added Pin To Net: NetName=NetK1_29_2 Pin=K1_29-2
+Added Net: Name=NetK1_29_2
+Added Pin To Net: NetName=NetK1_29_5 Pin=K1_29-5
+Added Net: Name=NetK1_29_5
+Added Pin To Net: NetName=NetK1_29_6 Pin=K1_29-6
+Added Net: Name=NetK1_29_6
+Added Pin To Net: NetName=NetK1_29_7 Pin=K1_29-7
+Added Net: Name=NetK1_29_7
+Added Pin To Net: NetName=NetK1_29_8 Pin=K1_29-8
+Added Pin To Net: NetName=NetK1_29_8 Pin=R1_29-1
+Added Net: Name=NetK1_29_8
+Added Pin To Net: NetName=NetK1_36_2 Pin=K1_36-2
+Added Net: Name=NetK1_36_2
+Added Pin To Net: NetName=NetK1_36_5 Pin=K1_36-5
+Added Net: Name=NetK1_36_5
+Added Pin To Net: NetName=NetK1_36_8 Pin=K1_36-8
+Added Pin To Net: NetName=NetK1_36_8 Pin=R1_36-1
+Added Net: Name=NetK1_36_8
+Added Pin To Net: NetName=NetR2_29_2 Pin=R2_29-2
+Added Pin To Net: NetName=NetR2_29_2 Pin=VD1_29-1
+Added Net: Name=NetR2_29_2
+Added Pin To Net: NetName=NetR2_36_2 Pin=R2_36-2
+Added Pin To Net: NetName=NetR2_36_2 Pin=VD1_36-1
+Added Net: Name=NetR2_36_2
+Change Class Name : Old Net Name=K1 New Net Name=1
+Change Class Name : Old Net Name=K2 New Net Name=2
+Change Class Name : Old Net Name=K3 New Net Name=3
+Change Class Name : Old Net Name=K4 New Net Name=4
+Change Class Name : Old Net Name=K5 New Net Name=5
+Change Class Name : Old Net Name=K6 New Net Name=6
+Change Class Name : Old Net Name=K7 New Net Name=7
+Change Class Name : Old Net Name=K8 New Net Name=8
+Change Class Name : Old Net Name=K9 New Net Name=9
+Change Class Name : Old Net Name=K10 New Net Name=10
+Change Class Name : Old Net Name=K11 New Net Name=11
+Change Class Name : Old Net Name=K12 New Net Name=12
+Change Class Name : Old Net Name=K13 New Net Name=13
+Change Class Name : Old Net Name=K14 New Net Name=14
+Change Class Name : Old Net Name=K15 New Net Name=15
+Change Class Name : Old Net Name=K16 New Net Name=16
+Change Class Name : Old Net Name=K17 New Net Name=17
+Change Class Name : Old Net Name=K18 New Net Name=18
+Change Class Name : Old Net Name=K19 New Net Name=19
+Change Class Name : Old Net Name=K20 New Net Name=20
+Change Class Name : Old Net Name=K21 New Net Name=21
+Change Class Name : Old Net Name=K22 New Net Name=22
+Change Class Name : Old Net Name=K23 New Net Name=23
+Change Class Name : Old Net Name=K24 New Net Name=24
+Change Class Name : Old Net Name=K25 New Net Name=25
+Change Class Name : Old Net Name=K26 New Net Name=26
+Change Class Name : Old Net Name=K27 New Net Name=27
+Change Class Name : Old Net Name=K28 New Net Name=28
+Change Class Name : Old Net Name=K29 New Net Name=30
+Change Class Name : Old Net Name=K31 New Net Name=31
+Change Class Name : Old Net Name=K32 New Net Name=32
+Change Class Name : Old Net Name=K33 New Net Name=33
+Change Class Name : Old Net Name=K35 New Net Name=34
+Change Class Name : Old Net Name=K36 New Net Name=35
+Change Class Name : Old Net Name=K37 New Net Name=37
+Change Class Name : Old Net Name=K38 New Net Name=38
+Change Class Name : Old Net Name=K39 New Net Name=39
+Change Class Name : Old Net Name=K40 New Net Name=40
+Change Class Name : Old Net Name=K41 New Net Name=41
+Change Class Name : Old Net Name=K42 New Net Name=42
+Change Class Name : Old Net Name=K43 New Net Name=43
+Change Class Name : Old Net Name=K44 New Net Name=44
+Change Class Name : Old Net Name=K45 New Net Name=45
+Change Class Name : Old Net Name=K46 New Net Name=46
+Change Class Name : Old Net Name=K47 New Net Name=47
+Change Class Name : Old Net Name=K48 New Net Name=48
+Change Class Name : Old Net Name=K49 New Net Name=49
+Change Class Name : Old Net Name=K50 New Net Name=50
+Change Class Name : Old Net Name=K51 New Net Name=51
+Change Class Name : Old Net Name=K52 New Net Name=52

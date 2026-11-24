@@ -1,0 +1,33 @@
+Removed Pin From Net: NetName=SENSE- Pin=K1_1-3
+Removed Pin From Net: NetName=SENSE-4 Pin=K1_1-4
+Removed Pin From Net: NetName=SENSE- Pin=K1_3-3
+Removed Pin From Net: NetName=SENSE-3 Pin=K1_3-4
+Removed Pin From Net: NetName=SENSE- Pin=K1_5-3
+Removed Pin From Net: NetName=SENSE-2 Pin=K1_5-4
+Removed Pin From Net: NetName=SENSE- Pin=K1_7-3
+Removed Pin From Net: NetName=SENSE-1 Pin=K1_7-4
+Added Pin To Net: NetName=SENSE-4 Pin=K1_1-5
+Added Pin To Net: NetName=SENSE- Pin=K1_1-6
+Added Pin To Net: NetName=SENSE-3 Pin=K1_3-5
+Added Pin To Net: NetName=SENSE- Pin=K1_3-6
+Added Pin To Net: NetName=SENSE-2 Pin=K1_5-5
+Added Pin To Net: NetName=SENSE- Pin=K1_5-6
+Added Pin To Net: NetName=SENSE-1 Pin=K1_7-5
+Added Pin To Net: NetName=SENSE- Pin=K1_7-6
+Added Pin To Net: NetName=B1_1 Pin=K1_1-4
+Added Net: Name=B1_1
+Added Pin To Net: NetName=B1_3 Pin=K1_3-4
+Added Net: Name=B1_3
+Added Pin To Net: NetName=B1_5 Pin=K1_5-4
+Added Net: Name=B1_5
+Added Pin To Net: NetName=B1_7 Pin=K1_7-4
+Added Net: Name=B1_7
+Add Net: Net with name "DGND" already exists
+Added Pin To Net: NetName=W1_1 Pin=K1_1-3
+Added Net: Name=W1_1
+Added Pin To Net: NetName=W1_3 Pin=K1_3-3
+Added Net: Name=W1_3
+Added Pin To Net: NetName=W1_5 Pin=K1_5-3
+Added Net: Name=W1_5
+Added Pin To Net: NetName=W1_7 Pin=K1_7-3
+Added Net: Name=W1_7

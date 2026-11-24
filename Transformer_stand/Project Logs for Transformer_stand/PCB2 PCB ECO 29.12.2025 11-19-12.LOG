@@ -1,0 +1,4 @@
+Added Pin To Net: NetName=OSC_IN Pin=X13_CORE2-10
+Add Net: Net with name "+LCR_IN" already exists
+Add Net: Net with name "-LCR_OUT" already exists
+Add Net: Net with name "DGND" already exists

@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=SENSE+ Pin=_K43-3
+Removed Pin From Net: NetName=SENSE- Pin=_K43-6
+Added Pin To Net: NetName=SENSE- Pin=_K43-3
+Added Pin To Net: NetName=SENSE+ Pin=_K43-6

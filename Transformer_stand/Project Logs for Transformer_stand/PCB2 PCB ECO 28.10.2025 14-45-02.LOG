@@ -1,0 +1,98 @@
+Added Component: Designator=D2(SOIC-16)
+Added Component: Designator=D3(SOIC-16)
+Added Component: Designator=D4(SOIC-16)
+Added Component: Designator=D5(SOIC-16)
+Added Pin To Net: NetName=IN1_INPUT Pin=D2-1
+Added Pin To Net: NetName=D1_1 Pin=D2-2
+Added Pin To Net: NetName=GEN Pin=D2-3
+Added Pin To Net: NetName=V/A- Pin=D2-4
+Added Pin To Net: NetName=V/A- Pin=D2-5
+Added Pin To Net: NetName=GEN Pin=D2-6
+Added Pin To Net: NetName=D4_1 Pin=D2-7
+Added Pin To Net: NetName=IN4_INPUT Pin=D2-8
+Added Pin To Net: NetName=IN3_INPUT Pin=D2-9
+Added Pin To Net: NetName=D3_1 Pin=D2-10
+Added Pin To Net: NetName=GEN Pin=D2-11
+Added Pin To Net: NetName=+5V_AD5252 Pin=D2-12
+Added Pin To Net: NetName=+12V Pin=D2-13
+Added Pin To Net: NetName=GEN Pin=D2-14
+Added Pin To Net: NetName=D2_1 Pin=D2-15
+Added Pin To Net: NetName=IN2_INPUT Pin=D2-16
+Added Pin To Net: NetName=IN1_INPUT Pin=D3-1
+Added Pin To Net: NetName=D1_2 Pin=D3-2
+Added Pin To Net: NetName=IN_OSC/GEN Pin=D3-3
+Added Pin To Net: NetName=V/A- Pin=D3-4
+Added Pin To Net: NetName=V/A- Pin=D3-5
+Added Pin To Net: NetName=IN_OSC/GEN Pin=D3-6
+Added Pin To Net: NetName=D4_2 Pin=D3-7
+Added Pin To Net: NetName=IN4_INPUT Pin=D3-8
+Added Pin To Net: NetName=IN3_INPUT Pin=D3-9
+Added Pin To Net: NetName=D3_2 Pin=D3-10
+Added Pin To Net: NetName=IN_OSC/GEN Pin=D3-11
+Added Pin To Net: NetName=+5V_AD5252 Pin=D3-12
+Added Pin To Net: NetName=+12V Pin=D3-13
+Added Pin To Net: NetName=IN_OSC/GEN Pin=D3-14
+Added Pin To Net: NetName=D2_2 Pin=D3-15
+Added Pin To Net: NetName=IN2_INPUT Pin=D3-16
+Added Pin To Net: NetName=IN5_INPUT Pin=D4-1
+Added Pin To Net: NetName=D1_3 Pin=D4-2
+Added Pin To Net: NetName=OSC_OUT2 Pin=D4-3
+Added Pin To Net: NetName=V/A- Pin=D4-4
+Added Pin To Net: NetName=V/A- Pin=D4-5
+Added Pin To Net: NetName=OSC_OUT2 Pin=D4-6
+Added Pin To Net: NetName=D4_3 Pin=D4-7
+Added Pin To Net: NetName=IN8_INPUT Pin=D4-8
+Added Pin To Net: NetName=IN7_INPUT Pin=D4-9
+Added Pin To Net: NetName=D3_3 Pin=D4-10
+Added Pin To Net: NetName=OSC_OUT2 Pin=D4-11
+Added Pin To Net: NetName=+5V_AD5252 Pin=D4-12
+Added Pin To Net: NetName=+12V Pin=D4-13
+Added Pin To Net: NetName=OSC_OUT2 Pin=D4-14
+Added Pin To Net: NetName=D2_3 Pin=D4-15
+Added Pin To Net: NetName=IN6_INPUT Pin=D4-16
+Added Pin To Net: NetName=IN5_INPUT Pin=D5-1
+Added Pin To Net: NetName=D1_4 Pin=D5-2
+Added Pin To Net: NetName=OSC_OUT Pin=D5-3
+Added Pin To Net: NetName=V/A- Pin=D5-4
+Added Pin To Net: NetName=V/A- Pin=D5-5
+Added Pin To Net: NetName=OSC_OUT Pin=D5-6
+Added Pin To Net: NetName=D4_4 Pin=D5-7
+Added Pin To Net: NetName=IN8_INPUT Pin=D5-8
+Added Pin To Net: NetName=IN7_INPUT Pin=D5-9
+Added Pin To Net: NetName=D3_4 Pin=D5-10
+Added Pin To Net: NetName=OSC_OUT Pin=D5-11
+Added Pin To Net: NetName=+5V_AD5252 Pin=D5-12
+Added Pin To Net: NetName=+12V Pin=D5-13
+Added Pin To Net: NetName=OSC_OUT Pin=D5-14
+Added Pin To Net: NetName=D2_4 Pin=D5-15
+Added Pin To Net: NetName=IN6_INPUT Pin=D5-16
+Add Pin To Net: Unknown Pin: Pin X4-25
+Add Pin To Net: Unknown Pin: Pin X4-26
+Add Pin To Net: Unknown Pin: Pin X4-27
+Add Pin To Net: Unknown Pin: Pin X4-28
+Add Pin To Net: Unknown Pin: Pin X4-29
+Add Pin To Net: Unknown Pin: Pin X4-30
+Add Pin To Net: Unknown Pin: Pin X4-31
+Add Pin To Net: Unknown Pin: Pin X4-32
+Add Pin To Net: Unknown Pin: Pin X4-33
+Add Pin To Net: Unknown Pin: Pin X4-34
+Add Pin To Net: Unknown Pin: Pin X4-35
+Add Pin To Net: Unknown Pin: Pin X4-36
+Add Pin To Net: Unknown Pin: Pin X4-37
+Add Pin To Net: Unknown Pin: Pin X4-38
+Add Pin To Net: Unknown Pin: Pin X4-39
+Add Pin To Net: Unknown Pin: Pin X4-40
+Add Pin To Net: Unknown Pin: Pin X4-41
+Add Pin To Net: Unknown Pin: Pin X4-42
+Add Pin To Net: Unknown Pin: Pin X4-43
+Add Pin To Net: Unknown Pin: Pin X4-44
+Add Pin To Net: Unknown Pin: Pin X4-45
+Add Pin To Net: Unknown Pin: Pin X4-46
+Add Pin To Net: Unknown Pin: Pin X4-47
+Add Pin To Net: Unknown Pin: Pin X4-48
+Add Net: Net with name "LCR+" already exists
+Add Net: Net with name "LCR-" already exists
+Added Member To Class: ClassName=UCP_s27 Member=Component D2 SPST Switches
+Added Member To Class: ClassName=UCP_s27 Member=Component D3 SPST Switches
+Added Member To Class: ClassName=UCP_s27 Member=Component D4 SPST Switches
+Added Member To Class: ClassName=UCP_s27 Member=Component D5 SPST Switches

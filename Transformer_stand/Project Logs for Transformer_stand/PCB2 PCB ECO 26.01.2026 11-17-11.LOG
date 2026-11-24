@@ -1,0 +1,90 @@
+Removed Pin From Net: NetName=DGND Pin=C1-2
+Removed Pin From Net: NetName=DGND Pin=C2-2
+Removed Pin From Net: NetName=+12V_EXT Pin=C3-1
+Removed Pin From Net: NetName=GND_EXT Pin=C3-2
+Removed Pin From Net: NetName=+12V_EXT Pin=C4-1
+Removed Pin From Net: NetName=GND_EXT Pin=C4-2
+Removed Pin From Net: NetName=DGND Pin=C5-2
+Removed Pin From Net: NetName=+12V_EXT Pin=C6-1
+Removed Pin From Net: NetName=GND_EXT Pin=C6-2
+Removed Pin From Net: NetName=DGND Pin=C7-1
+Removed Pin From Net: NetName=DGND Pin=C8-1
+Removed Pin From Net: NetName=DGND Pin=C9-1
+Removed Pin From Net: NetName=+5V Pin=C14-1
+Removed Pin From Net: NetName=DGND Pin=C14-2
+Removed Pin From Net: NetName=+5V Pin=C15-1
+Removed Pin From Net: NetName=DGND Pin=C15-2
+Removed Pin From Net: NetName=+5V Pin=C21-1
+Removed Pin From Net: NetName=-5V Pin=C21-2
+Removed Pin From Net: NetName=+5V Pin=C22-1
+Removed Pin From Net: NetName=-5V Pin=C22-2
+Removed Pin From Net: NetName=+5V Pin=C23-1
+Removed Pin From Net: NetName=-5V Pin=C23-2
+Removed Pin From Net: NetName=-5V Pin=C29-1
+Removed Pin From Net: NetName=DGND Pin=C29-2
+Removed Pin From Net: NetName=-5V Pin=C30-1
+Removed Pin From Net: NetName=DGND Pin=C30-2
+Removed Pin From Net: NetName=+3V Pin=C32-1
+Removed Pin From Net: NetName=DGND Pin=C32-2
+Removed Pin From Net: NetName=+3V Pin=C33-1
+Removed Pin From Net: NetName=DGND Pin=C33-2
+Removed Pin From Net: NetName=+3V Pin=C43-1
+Removed Pin From Net: NetName=-3V Pin=C43-2
+Removed Pin From Net: NetName=+3V Pin=C44-1
+Removed Pin From Net: NetName=-3V Pin=C44-2
+Removed Pin From Net: NetName=+3V Pin=C45-1
+Removed Pin From Net: NetName=-3V Pin=C45-2
+Removed Pin From Net: NetName=-3V Pin=C47-1
+Removed Pin From Net: NetName=DGND Pin=C47-2
+Removed Pin From Net: NetName=-3V Pin=C48-1
+Removed Pin From Net: NetName=DGND Pin=C48-2
+Removed Pin From Net: NetName=+12V Pin=C54-1
+Removed Pin From Net: NetName=DGND Pin=C54-2
+Removed Pin From Net: NetName=+12V Pin=C56-1
+Removed Pin From Net: NetName=DGND Pin=C56-2
+Removed Pin From Net: NetName=+12V Pin=C65-1
+Removed Pin From Net: NetName=-12V Pin=C65-2
+Removed Pin From Net: NetName=+12V Pin=C66-1
+Removed Pin From Net: NetName=-12V Pin=C66-2
+Removed Pin From Net: NetName=+12V Pin=C67-1
+Removed Pin From Net: NetName=-12V Pin=C67-2
+Removed Pin From Net: NetName=-12V Pin=C70-1
+Removed Pin From Net: NetName=DGND Pin=C70-2
+Removed Pin From Net: NetName=-12V Pin=C71-1
+Removed Pin From Net: NetName=DGND Pin=C71-2
+Removed Pin From Net: NetName=+12V_EXT Pin=D1-1
+Removed Pin From Net: NetName=GND_EXT Pin=D1-2
+Removed Pin From Net: NetName=DGND Pin=D1-5
+Removed Pin From Net: NetName=+12V_EXT Pin=D2-1
+Removed Pin From Net: NetName=GND_EXT Pin=D2-2
+Removed Pin From Net: NetName=DGND Pin=D2-5
+Removed Pin From Net: NetName=+12V_EXT Pin=D3-1
+Removed Pin From Net: NetName=GND_EXT Pin=D3-2
+Removed Pin From Net: NetName=DGND Pin=D3-5
+Removed Pin From Net: NetName=+5V Pin=L1-3
+Removed Pin From Net: NetName=-5V Pin=L1-4
+Removed Pin From Net: NetName=+3V Pin=L2-3
+Removed Pin From Net: NetName=-3V Pin=L2-4
+Removed Pin From Net: NetName=+12V Pin=L3-3
+Removed Pin From Net: NetName=-12V Pin=L3-4
+Removed Pin From Net: NetName=DGND Pin=R33-1
+Removed Pin From Net: NetName=DGND Pin=R34-1
+Removed Pin From Net: NetName=DGND Pin=R37-1
+Removed Pin From Net: NetName=DGND Pin=R38-2
+Removed Pin From Net: NetName=DGND Pin=R39-2
+Removed Pin From Net: NetName=DGND Pin=R40-2
+Added Component: Designator=KP1(Contact)
+Added Component: Designator=KP2(Contact)
+Added Component: Designator=KP3(Contact)
+Added Component: Designator=KP4(Contact)
+Added Component: Designator=KP5(Contact)
+Added Pin To Net: NetName=+12V_EXT Pin=KP1-1
+Added Pin To Net: NetName=+12V Pin=KP2-1
+Added Pin To Net: NetName=-12V Pin=KP3-1
+Added Pin To Net: NetName=GND_EXT Pin=KP4-1
+Added Pin To Net: NetName=DGND Pin=KP5-1
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component KP1 Contact
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component KP2 Contact
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component KP3 Contact
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component KP4 Contact
+Added Member To Class: ClassName=PORTS_CONNECTORS Member=Component KP5 Contact

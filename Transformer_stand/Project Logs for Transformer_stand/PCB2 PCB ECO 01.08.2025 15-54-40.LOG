@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=-LCR_OUT Pin=RELE22-5
+Removed Pin From Net: NetName=LCR- Pin=RELE22-6
+Removed Pin From Net: NetName=-LCR_IN Pin=RELE22-7
+Removed Pin From Net: NetName=RELE29 Pin=X10-9
+Removed Pin From Net: NetName=RELE28 Pin=X10-11
+Added Component: Designator=_K44(IM06)
+Added Component: Designator=R1_K44(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R2_K44(0603)
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.5"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kind"; Value = "Резистор"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=VD_K44(0805(LED))
+Add component (AddParameter): Name = "ClassName"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Component Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentHeigt"; Value = "0.75"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentWeigt"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Firme"; Value = "Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "INV"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "KIND"; Value = "Светодиод L-1154GD Kingbright"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Leadform"; Value = "в отверстия"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NN"; Value = "24003000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=-LCR_IN Pin=_K44-2
+Added Pin To Net: NetName=LCR- Pin=_K44-3
+Added Pin To Net: NetName=-LCR_OUT Pin=_K44-4
+Added Pin To Net: NetName=GND Pin=R1_K44-2
+Added Pin To Net: NetName=GND Pin=VD_K44-2
+Added Pin To Net: NetName=RELE28 Pin=X10-9
+Added Pin To Net: NetName=RELE29 Pin=X10-21
+Change Net Name : Old Net Name=RELE28 New Net Name=RELE29
+Change Net Name : Old Net Name=RELE29 New Net Name=RELE30
+Added Pin To Net: NetName=Net_K42_5 Pin=RELE22-5
+Added Net: Name=Net_K42_5
+Added Pin To Net: NetName=Net_K42_6 Pin=RELE22-6
+Added Net: Name=Net_K42_6
+Added Pin To Net: NetName=Net_K42_7 Pin=RELE22-7
+Added Net: Name=Net_K42_7
+Added Pin To Net: NetName=Net_K44_5 Pin=_K44-5
+Added Net: Name=Net_K44_5
+Added Pin To Net: NetName=Net_K44_6 Pin=_K44-6
+Added Net: Name=Net_K44_6
+Added Pin To Net: NetName=Net_K44_7 Pin=_K44-7
+Added Net: Name=Net_K44_7
+Added Pin To Net: NetName=Net_K44_8 Pin=_K44-8
+Added Pin To Net: NetName=Net_K44_8 Pin=R1_K44-1
+Added Net: Name=Net_K44_8
+Added Pin To Net: NetName=NetR2_K44_2 Pin=R2_K44-2
+Added Pin To Net: NetName=NetR2_K44_2 Pin=VD_K44-1
+Added Net: Name=NetR2_K44_2
+Added Pin To Net: NetName=RELE28 Pin=_K44-1
+Added Pin To Net: NetName=RELE28 Pin=R2_K44-1
+Added Pin To Net: NetName=RELE28 Pin=X10-11
+Added Net: Name=RELE28

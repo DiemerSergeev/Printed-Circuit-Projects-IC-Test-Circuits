@@ -1,0 +1,78 @@
+Removed Pin From Net: NetName=+LCR_IN Pin=_K22-6
+Removed Pin From Net: NetName=COMMON_IN Pin=_K22-7
+Removed Pin From Net: NetName=TOMEASIN+ Pin=_K23-2
+Removed Pin From Net: NetName=MPIN Pin=_K23-5
+Removed Pin From Net: NetName=RELE31 Pin=X10-2
+Change Component Designator: OldDesignator=_K37 NewDesignator=_K41
+Change Component Designator: OldDesignator=_K38 NewDesignator=_K42
+Change Component Designator: OldDesignator=_K39 NewDesignator=_K43
+Change Component Designator: OldDesignator=_K40 NewDesignator=_K44
+Change Component Designator: OldDesignator=_K41 NewDesignator=_K39
+Change Component Designator: OldDesignator=_K42 NewDesignator=_K37
+Change Component Designator: OldDesignator=_K43 NewDesignator=_K40
+Change Component Designator: OldDesignator=_K44 NewDesignator=_K38
+Change Component Designator: OldDesignator=R1_K37 NewDesignator=R1_K41
+Change Component Designator: OldDesignator=R1_K38 NewDesignator=R1_K42
+Change Component Designator: OldDesignator=R1_K39 NewDesignator=R1_K43
+Change Component Designator: OldDesignator=R1_K40 NewDesignator=R1_K44
+Change Component Designator: OldDesignator=R1_K41 NewDesignator=R1_K39
+Change Component Designator: OldDesignator=R1_K42 NewDesignator=R1_K37
+Change Component Designator: OldDesignator=R1_K43 NewDesignator=R1_K40
+Change Component Designator: OldDesignator=R1_K44 NewDesignator=R1_K38
+Change Component Designator: OldDesignator=R2_K37 NewDesignator=R2_K41
+Change Component Designator: OldDesignator=R2_K38 NewDesignator=R2_K42
+Change Component Designator: OldDesignator=R2_K39 NewDesignator=R2_K43
+Change Component Designator: OldDesignator=R2_K40 NewDesignator=R2_K44
+Change Component Designator: OldDesignator=R2_K41 NewDesignator=R2_K39
+Change Component Designator: OldDesignator=R2_K42 NewDesignator=R2_K37
+Change Component Designator: OldDesignator=R2_K43 NewDesignator=R2_K40
+Change Component Designator: OldDesignator=R2_K44 NewDesignator=R2_K38
+Change Component Designator: OldDesignator=VD_K37 NewDesignator=VD_K41
+Change Component Designator: OldDesignator=VD_K38 NewDesignator=VD_K42
+Change Component Designator: OldDesignator=VD_K39 NewDesignator=VD_K43
+Change Component Designator: OldDesignator=VD_K40 NewDesignator=VD_K44
+Change Component Designator: OldDesignator=VD_K41 NewDesignator=VD_K39
+Change Component Designator: OldDesignator=VD_K42 NewDesignator=VD_K37
+Change Component Designator: OldDesignator=VD_K43 NewDesignator=VD_K40
+Change Component Designator: OldDesignator=VD_K44 NewDesignator=VD_K38
+Added Pin To Net: NetName=COMMON_IN Pin=_K22-2
+Added Pin To Net: NetName=+LCR_IN Pin=_K22-3
+Added Pin To Net: NetName=MPIN Pin=_K23-2
+Added Pin To Net: NetName=TOMEASIN+ Pin=_K23-5
+Added Pin To Net: NetName=RELE30 Pin=X10-2
+Change Net Name : Old Net Name=Net_K37_2 New Net Name=Net_K41_2
+Change Net Name : Old Net Name=Net_K37_7 New Net Name=Net_K41_7
+Change Net Name : Old Net Name=Net_K37_8 New Net Name=Net_K41_8
+Change Net Name : Old Net Name=Net_K38_2 New Net Name=Net_K42_2
+Change Net Name : Old Net Name=Net_K38_7 New Net Name=Net_K42_7
+Change Net Name : Old Net Name=Net_K38_8 New Net Name=Net_K42_8
+Change Net Name : Old Net Name=Net_K39_2 New Net Name=Net_K43_2
+Change Net Name : Old Net Name=Net_K39_7 New Net Name=Net_K43_7
+Change Net Name : Old Net Name=Net_K39_8 New Net Name=Net_K43_8
+Change Net Name : Old Net Name=Net_K40_2 New Net Name=Net_K44_2
+Change Net Name : Old Net Name=Net_K40_7 New Net Name=Net_K44_7
+Change Net Name : Old Net Name=Net_K40_8 New Net Name=Net_K44_8
+Change Net Name : Old Net Name=Net_K41_2 New Net Name=Net_K39_2
+Change Net Name : Old Net Name=Net_K41_7 New Net Name=Net_K39_7
+Change Net Name : Old Net Name=Net_K41_8 New Net Name=Net_K39_8
+Change Net Name : Old Net Name=Net_K42_2 New Net Name=Net_K37_2
+Change Net Name : Old Net Name=Net_K42_7 New Net Name=Net_K37_7
+Change Net Name : Old Net Name=Net_K42_8 New Net Name=Net_K37_8
+Change Net Name : Old Net Name=Net_K43_2 New Net Name=Net_K40_2
+Change Net Name : Old Net Name=Net_K43_7 New Net Name=Net_K40_7
+Change Net Name : Old Net Name=Net_K43_8 New Net Name=Net_K40_8
+Change Net Name : Old Net Name=Net_K44_2 New Net Name=Net_K38_2
+Change Net Name : Old Net Name=Net_K44_7 New Net Name=Net_K38_7
+Change Net Name : Old Net Name=Net_K44_8 New Net Name=Net_K38_8
+Change Net Name : Old Net Name=NetR2_K37_2 New Net Name=NetR2_K41_2
+Change Net Name : Old Net Name=NetR2_K38_2 New Net Name=NetR2_K42_2
+Change Net Name : Old Net Name=NetR2_K39_2 New Net Name=NetR2_K43_2
+Change Net Name : Old Net Name=NetR2_K40_2 New Net Name=NetR2_K44_2
+Change Net Name : Old Net Name=NetR2_K41_2 New Net Name=NetR2_K39_2
+Change Net Name : Old Net Name=NetR2_K42_2 New Net Name=NetR2_K37_2
+Change Net Name : Old Net Name=NetR2_K43_2 New Net Name=NetR2_K40_2
+Change Net Name : Old Net Name=NetR2_K44_2 New Net Name=NetR2_K38_2
+Added Pin To Net: NetName=Net_K22_6 Pin=_K22-6
+Added Net: Name=Net_K22_6
+Added Pin To Net: NetName=Net_K22_7 Pin=_K22-7
+Added Net: Name=Net_K22_7
